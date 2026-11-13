@@ -65,7 +65,7 @@ The current shell, hero, sections, cards, gallery, neutral Tailwind color roles,
 
 Apply a dark theme on every public page, including the professional portfolio, project details, and 404. Use a neutral black-and-white foundation with blue accents and the lowercase `amsaf.` wordmark with a blue dot. Maintain the different commercial and professional purposes through hierarchy, layout, content, and navigation. Keep the professional portfolio and project details editorial on the same dark theme, distinguished by layout and hierarchy rather than a separate palette. The [Claude Design exports](#confirmed-structure-and-content) guide composition, and the [M1 route acceptance checklist](#m1-route-acceptance-checklist) governs section order and destinations.
 
-Use a compact mobile header with expandable navigation. Its disclosure is essential navigation in M2. Creative motion, mascot behavior, and other personality interactions belong in M3. The homepage preview and checklist keep their static M1 behavior.
+Use a compact mobile header with a navigation panel below the header. Creative motion, mascot behavior, and other personality interactions belong in M3. The homepage preview and checklist keep their static M1 behavior.
 
 Use Bricolage Grotesque for display, Instrument Sans for body and interface text, and JetBrains Mono for labels, self-hosted as local variable fonts. Use geometric components with restrained corner radii, a spacious hero with compact cards, and SVG icons. The [approved visual specification](#m2-approved-visual-specification) below defines the exact values. The committed PDFs are the visual references. The [typography exploration](m2-typography-exploration.md) records the compared candidates. The [M2 visual audit](m2-visual-audit.md) provides sampled colors, type estimates, and composition ideas, and labels its superseded and resolved items. Where the audit or the references disagree with this specification, this specification applies.
 
@@ -86,7 +86,7 @@ The project owner approved this specification in [AMSAF-015](BACKLOG.md#amsaf-01
 | Shape | Geometric buttons and components with restrained corner radii. These replace the reference's pill buttons. |
 | Density | Spacious hero and compact cards. |
 | Professional pages | Editorial portfolio and project details within the shared dark identity. |
-| Navigation | Compact expandable mobile navigation. |
+| Navigation | Compact mobile header with a navigation panel below the header. |
 | Assets and loading | SVG icons and performance-conscious local font hosting. |
 
 The derived color roles, scale, spacing, and states below implement these decisions. They were tested against the approved core colors.
@@ -207,7 +207,7 @@ Use Tailwind's default breakpoints: 640 (`sm`), 768 (`md`), 1024 (`lg`), and 128
 
 | Pattern | Below the breakpoint | At and above the breakpoint |
 | --- | --- | --- |
-| Commercial and portfolio headers (`lg`) | Wordmark and a 44 × 44 px menu button. Links and the WhatsApp action appear in the disclosure panel. | One row: wordmark left, links center, action right. |
+| Commercial and portfolio headers (`lg`) | Wordmark and a 44 × 44 px menu button. Links and any WhatsApp action appear in the dropdown panel. | One row with the wordmark and any action at the viewport gutters and the links centered. |
 | Service and project headers | One row at every width: wordmark and the return link. No disclosure. | Same. |
 | Homepage hero (`lg`) | Text, actions, then the illustrative preview. | Two columns: text and actions left, preview right. |
 | Section headers (`lg`) | Label, heading, then introduction. | Split: heading in the left 5/12, introduction in the right 7/12. |
@@ -219,10 +219,12 @@ Use Tailwind's default breakpoints: 640 (`sm`), 768 (`md`), 1024 (`lg`), and 128
 | Contact invitation and `/contato` | Centered, heading at most 18ch, actions wrapping. | Same, centered. |
 | Footers (`md`) | Brand line, then links, stacked. | One row: brand line left, links right. |
 
-- **Mobile disclosure.** The menu button uses the accessible name "Menu" and exposes `aria-expanded` and `aria-controls`. The panel opens below the header on `surface`, lists every link of that composition in 48 px rows, and ends with any composition action at full width. Collapsed links are hidden from the accessibility tree and tab order. The panel closes on Escape, returning focus to the button, and when a link is activated. Opening and closing are instant in M2. Any transition belongs to M3 and must respect reduced motion.
+- **Mobile navigation.** Below the desktop breakpoint, the "Menu" button opens a modal navigation panel directly below the header row. The panel uses black at 88% opacity with 12 px backdrop blur and scrolls internally on short screens. The header row shows the wordmark and a borderless "Fechar menu" button. The panel lists 48 px link rows and any composition action at full width. Focus starts on the close button. The page behind the dialog is inert and its scroll is locked. The panel slides down 24 px as it fades in over 550 ms. Escape and the close button slide it back up as it fades out over 450 ms, then return focus to the trigger. Navigation links dismiss the dialog immediately. With reduced motion, the dialog opens and closes instantly.
 - **Targets.** Interactive targets are at least 44 × 44 px for buttons and the menu button, and at least 24 px tall for inline and footer links. No layout produces horizontal overflow from 320 px.
 
 ### Components and states
+
+The standalone [Hero experiment](#experimental-hero) uses the shared header behavior and adds a sticky surface that transitions when the page scrolls.
 
 Hover and color transitions use 150 ms ease and apply to color, background, and border only. Every interactive element shows the focus ring on `:focus-visible`: a 2 px solid `focus` outline with a 2 px offset. Current location uses `aria-current`. Components have no disabled state because no approved flow needs one.
 
@@ -352,6 +354,14 @@ Highlight only “seu trabalho” in the approved hero heading using `accent` (`
 | Numbered section label wording and service category tags. | Open. Requires copy approval. Components render without them. | AMSAF-029, AMSAF-031 |
 | Official WhatsApp logo. | Not approved. Use the generic chat icon. | AMSAF-029, AMSAF-031, AMSAF-033, AMSAF-034 |
 | Bricolage Grotesque optical-size axis. It adds the display optical cut for 34.7 KiB more. | Not adopted. The approved specimens used the weight-only file. Revisit only with owner approval. | AMSAF-026 |
+
+## Experimental Hero
+
+The owner approved the mobile navigation and tablet composition on `/experimentos/hero`. This approval applies to the experiment; it does not replace the commercial homepage Hero specification.
+
+From 768 px through 1151 px, four foreground cards surround the centered headline and actions. Five smaller, softer cards add depth: two above the headline, two partly cropped at the sides, and one below the actions. Portrait spreads the layers vertically; landscape caps the card sizes to protect the reading area. The depth layer is decorative and does not take focus or intercept input. Visible foreground cards keep their existing keyboard focus treatment. Reduced motion leaves both layers static.
+
+The Hero header transitions its background, border, and blur when the page scrolls. Reduced motion removes that transition. The shared mobile panel keeps its modal state and scroll lock during the 450 ms exit. If dismissal interrupts the 550 ms entrance, the exit starts from the current offset and opacity.
 
 ## Further exploration
 

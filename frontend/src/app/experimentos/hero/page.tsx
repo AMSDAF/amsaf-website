@@ -5,10 +5,12 @@ import { HeroHeaderSurface } from "./hero-header-surface";
 import { HeroScene } from "./hero-scene";
 import "./hero.css";
 
+const supportingCopy =
+  "Crio sites que valorizam a identidade do seu negócio e fazem sua marca se destacar.";
+
 export const metadata: Metadata = {
   title: "Experimento de abertura | AMSAF",
-  description:
-    "Sites que apresentam seu negócio com o profissionalismo que ele merece.",
+  description: supportingCopy,
   robots: { index: false, follow: false },
 };
 
@@ -21,17 +23,20 @@ export default function HeroExperiment() {
       <HeroScene>
         <div className="content">
           <h1 className="headline font-display" id="hero-title">
-            Seu negócio é único.{" "}
-            <span className="block text-accent">
-              Seu site também deveria ser.
+            Seu negócio é <span className="text-accent">único.</span>{" "}
+            <span className="headline-secondary block">
+              Seu site também deve ser.
             </span>
           </h1>
-          <p className="mx-auto mt-5 max-w-[38ch] text-lede text-content-muted">
-            Sites que apresentam seu negócio com o profissionalismo que ele
-            merece.
+          <p className="mx-auto mt-5 max-w-[38ch] text-lede text-balance text-content-muted">
+            {supportingCopy}
           </p>
           <div className="actions mt-7 flex flex-wrap justify-center gap-3">
-            <ActionLink href="/#servicos" label="Ver serviços e preços" />
+            <ActionLink
+              href="/#servicos"
+              label="Ver serviços e preços"
+              variant="accent-primary"
+            />
             <ActionLink
               href="/#trabalhos"
               label="Ver trabalhos"

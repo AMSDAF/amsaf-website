@@ -214,3 +214,36 @@ Add a short dated entry when work establishes a decision, reuses an existing ass
 - **Finding.** Axe flagged the homepage project link because the accessible name omitted the visible summary. The default Prettier command reports existing Windows line-ending differences and passes with automatic line-ending detection.
 - **Approval.** On 2026-11-09, the project owner visually approved the eight public routes and both 404 scenarios at 320, 375, and 1280 px.
 - **Correction and closure.** Removed the homepage project link's title-only name override so the visible title and summary supply its accessible name. The 30-case Edge rerun found no axe violations or incomplete results, verified keyboard activation, and produced pixel-identical captures. Lint, typecheck, eight tests, and the production build passed. AMSAF-038 is Done.
+
+## 2026-11-13 — Hero experiment mobile navigation
+
+- **Finding.** In a local production build, WebKit delivered the tap and opened the native dialog, but the entrance transition could leave it at opacity 0. Disabling that transition made it visible. On close, WebKit reported no CSS `overlay` support and immediately hid the dialog after `close()`.
+- **Decision.** Reused the native dialog and the existing 240 ms opacity fade. Close and Escape keep the dialog modal through the fade, preserving the focus and scroll lock. Link activation closes immediately so navigation can proceed. Reduced motion skips both fades.
+- **Validation.** Playwright WebKit and Edge passed the production navigation checks at 320, 375, 768, 1024, and 1280 px. Desktop header captures matched the baseline at both desktop widths. Lint, typecheck, all eight tests, the production build, and `git diff --check` passed. Physical iPhone Safari verification is pending.
+
+## 2026-11-13 — Mobile navigation slide
+
+- The project owner confirmed that mobile navigation worked on a physical iPhone after the development origin was configured. The shared header now slides only the navigation panel, using the existing native dialog and animation API. Opening takes 280 ms and closing takes 240 ms. If dismissed during opening, the panel reverses from its current position.
+- Playwright WebKit and Edge passed at 320, 375, 768, 1024, and 1280 px. Checks covered repeated dismissal, focus restoration, reduced motion, scroll lock, and panel scrolling in a 230 px tall viewport. Desktop header captures matched the fade version at 1024 and 1280 px. Both browsers completed the animations over the LAN. Lint, typecheck, all eight tests, and the production build passed. The new motion awaits visual approval on the physical iPhone.
+
+## 2026-11-13 — Mobile navigation slide and fade
+
+- The Emilly portfolio header uses a 4 px translation and opacity together. The AMSAF panel now moves 8 px while fading, with a 300 ms entrance and a 260 ms exit. Dismissal during opening preserves both the current position and opacity. The native dialog stays open until the exit finishes.
+- Playwright WebKit and Edge passed at 320, 375, 768, 1024, and 1280 px, including interrupted opening, repeated dismissal, focus restoration, and reduced motion. Desktop header captures matched the baseline. Both browsers completed playback over the LAN. Lint, typecheck, all eight tests, and the production build passed. Physical iPhone visual approval is pending.
+
+## 2026-11-13 — Experimental Hero tablet composition
+
+- **Decision.** From 48rem up to the existing 72rem wide Hero breakpoint, reuse the wide layout's absolute card layer and the existing artwork and float keyframes. Offset and size each card independently, cap sizes on shorter screens, and keep the strongest crops on opposite corners. Phone, header, and wide composition styles are preserved.
+- **Validation.** Captured before and after views at 768, 820, 912, and 1024 px in portrait and at 1024 × 768 in landscape. Browser checks found no horizontal overflow at the requested widths and no tablet card overlap with the headline, copy, or actions. Edge and WebKit verified floating motion, reduced motion, card focus, and touch activation of the two actions. Lint, typecheck, eight tests, and the production build passed. Tablet visual approval is pending.
+
+## 2026-11-13 — Experimental Hero tablet depth
+
+- **Rework.** The first tablet pass left the depth layer hidden. Restored all five existing decorative cards at 48rem through just below 72rem. Two sit above the headline, two crop at the side edges, and one sits below the actions. Reused the desktop drift timing and reduced its amplitude on tablets. Phone navigation, phone layout, and wide layouts retain their existing styles.
+- **Validation.** Reviewed before and after screenshots at 768 × 1024, 820 × 1180, 912 × 1368, and 1024 × 768, with 1280 × 800 as the desktop reference. Edge and WebKit confirmed layer counts, CTA hit targets, no horizontal overflow, and static depth cards under reduced motion. Lint, typecheck, eight tests, and the production build passed. Tablet visual approval is pending.
+
+## 2026-11-13 — Approved Hero consolidation
+
+- **Approval.** The owner confirmed physical iPhone Safari navigation and approved the tablet screenshots. The earlier pending notes and interim animation timings above are superseded. The final menu slides and fades together over 24 px (550 ms in, 450 ms out). Dismissing during entry starts from the current offset and opacity. The native dialog retains focus containment and scroll lock through exit. The Hero keeps its four foreground cards and five decorative depth cards across the tablet range.
+- **Cleanup.** Removed unused grid rules from the experiment and limited the LAN hostname to the Next.js development-server phase. A dev asset accepted the configured origin (200) and rejected an unlisted origin (403). The production build manifest omits the allowlist.
+- **Validation.** Edge and WebKit checked the production Hero at 320, 375, 768, 820, 912, 1024, 1280, and 1440 px. Verified tablet layer counts, unobstructed action targets, no horizontal overflow, reduced motion, touch and keyboard operation, visible focus, focus restoration, short-menu scrolling, and interruption without a jump in offset or opacity. The CSS cleanup produced identical static captures at all eight widths. Edge also checked all eight public routes and the root 404 at 320 and 1280 px for landmarks, indexing, and overflow, plus skip-link and menu focus at 320 px. Lint, typecheck, all eight tests, build, formatting with automatic line endings, and `git diff --check` passed. Physical iPhone approval is from the owner; this consolidation did not repeat the device test.
+- **Backlog.** AMSAF-027 remains Done; this is a regression check of its shared navigation. The experiment provides scoped evidence for AMSAF-016. It does not authorize replacing the commercial homepage Hero or closing the broader M3 interaction task.

@@ -36,6 +36,8 @@ npm run format:check
 
 The build generates Next.js route types used by the standalone type check on a fresh checkout. The repository lockfile defines the dependency versions.
 
+For a physical device on the same LAN, run `npm run dev -- --hostname 0.0.0.0` and open the workstation's LAN address on port 3000. The development config allows `192.168.0.193`; update that exact hostname in [next.config.ts](frontend/next.config.ts) locally if the workstation address changes. The allowlist is omitted from production builds and starts.
+
 ## Project documentation
 
 - [Commercial offer](docs/commercial-offer.md) for approved pricing, scopes, payment and maintenance terms, and internal assumptions.

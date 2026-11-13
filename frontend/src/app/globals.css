@@ -140,3 +140,57 @@
   outline: 2px solid var(--color-focus);
   outline-offset: 2px;
 }
+
+:root:has(.site-menu[open]) {
+  overflow: hidden;
+}
+
+:root:has(.site-menu[open]) body {
+  padding-inline-end: var(--menu-scrollbar-width, 0px);
+}
+
+header:has(.site-menu[open]:modal) {
+  border-color: transparent;
+  background: transparent;
+  backdrop-filter: none;
+  transition: none;
+}
+
+.site-menu {
+  position: fixed;
+  inset: 0 auto auto 0;
+  width: 100%;
+  max-width: none;
+  max-height: 100dvh;
+  overflow: hidden;
+  background: rgb(0 0 0 / 88%);
+  backdrop-filter: blur(12px);
+  color: var(--color-content);
+  &[open] {
+    display: flex;
+    flex-direction: column;
+  }
+
+  > .site-container {
+    width: calc(
+      100% - var(--menu-scrollbar-width, 0px) - 2 * var(--site-gutter)
+    );
+    margin-inline: auto
+      calc(var(--site-gutter) + var(--menu-scrollbar-width, 0px));
+  }
+
+  &:not([open]) {
+    pointer-events: none;
+  }
+
+  &::backdrop {
+    background: transparent;
+  }
+}
+
+.site-menu-panel {
+  min-height: 0;
+  padding-inline-end: var(--menu-scrollbar-width, 0px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}

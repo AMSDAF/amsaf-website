@@ -6,6 +6,8 @@ const variantStyles = {
     "gap-2 bg-accent px-[18px] text-on-accent hover:bg-accent-hover active:bg-accent-active",
   primary:
     "border border-inverse bg-inverse px-4 text-on-inverse hover:border-inverse-hover hover:bg-inverse-hover active:border-inverse-active active:bg-inverse-active",
+  "accent-primary":
+    "border border-transparent bg-[color-mix(in_srgb,var(--color-accent)_92%,black)] px-4 text-white hover:bg-[color-mix(in_srgb,var(--color-accent)_94%,black)] active:bg-[color-mix(in_srgb,var(--color-accent)_84%,black)]",
   secondary:
     "border border-border-strong px-4 text-content hover:bg-surface-muted active:border-content-muted active:bg-surface-muted",
 };
