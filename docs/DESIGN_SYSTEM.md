@@ -357,11 +357,15 @@ Highlight only “seu trabalho” in the approved hero heading using `accent` (`
 
 ## Experimental Hero
 
-The owner approved the mobile navigation and tablet composition on `/experimentos/hero`. This approval applies to the experiment; it does not replace the commercial homepage Hero specification.
+The owner approved the mobile navigation, tablet composition, and cinematic introduction on `/experimentos/hero`. This approval applies to the experiment; it does not replace the commercial homepage Hero specification.
 
 From 768 px through 1151 px, four foreground cards surround the centered headline and actions. Five smaller, softer cards add depth: two above the headline, two partly cropped at the sides, and one below the actions. Portrait spreads the layers vertically; landscape caps the card sizes to protect the reading area. The depth layer is decorative and does not take focus or intercept input. Visible foreground cards keep their existing keyboard focus treatment. Reduced motion leaves both layers static.
 
 The Hero header transitions its background, border, and blur when the page scrolls. Reduced motion removes that transition. The shared mobile panel keeps its modal state and scroll lock during the 450 ms exit. If dismissal interrupts the 550 ms entrance, the exit starts from the current offset and opacity.
+
+The introduction leads with the existing background, then types the actual header wordmark at the center. The blue dot appears at 700 ms. At 850 ms the wordmark begins its 850 ms flight into the header. At 1.37 s the card composition begins: five depth cards approach with position, scale, and opacity changes; four foreground cards follow with staggered movement and fades. The headline and actions enter during the composition, and a temporary starfield fades out by 2.82 s. Responsive breakpoints retain the approved resting card visibility. The entrance ends in the existing layout and ambient drift.
+
+The introduction runs once per fresh visit, including a full refresh at the top of the page. Focus, pointer input, scroll, or a viewport resize during playback settles it immediately. Reduced motion and visits with a fragment or restored scroll position go straight to the resting view. A late or unavailable script leaves the content accessible through the initial CSS fallback.
 
 ## Further exploration
 

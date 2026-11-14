@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function HeroExperiment() {
   return (
-    <div className="hero-experiment-page">
+    <div className="hero-experiment-page" data-intro="pending">
       <HeroHeaderSurface>
         <CommercialHeader />
       </HeroHeaderSurface>

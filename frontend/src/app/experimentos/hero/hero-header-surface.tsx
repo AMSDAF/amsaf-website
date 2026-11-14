@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type ReactNode } from "react";
+import { playHeroIntro } from "./hero-intro";
 
 export function HeroHeaderSurface({ children }: { children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -13,8 +14,12 @@ export function HeroHeaderSurface({ children }: { children: ReactNode }) {
       surface.toggleAttribute("data-scrolled", window.scrollY > 0);
 
     syncSurface();
+    const stopIntro = playHeroIntro(surface);
     window.addEventListener("scroll", syncSurface, { passive: true });
-    return () => window.removeEventListener("scroll", syncSurface);
+    return () => {
+      stopIntro?.();
+      window.removeEventListener("scroll", syncSurface);
+    };
   }, []);
 
   return (

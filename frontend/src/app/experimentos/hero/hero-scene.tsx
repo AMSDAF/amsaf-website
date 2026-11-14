@@ -1,4 +1,13 @@
 import type { ReactNode } from "react";
+import { randomFromSeed } from "../galaxy-renderer";
+
+const random = randomFromSeed("AMSAF-hero-entrance");
+const stars = Array.from({ length: 120 }, (_, index) => ({
+  index,
+  x: Math.round(random() * 1000),
+  y: Math.round(random() * 1000),
+  opacity: 0.2 + random() * 0.6,
+}));
 
 const previews = [
   {
@@ -97,23 +106,42 @@ export function HeroScene({ children }: { children: ReactNode }) {
       id="main-content"
       tabIndex={-1}
     >
+      <svg
+        aria-hidden="true"
+        className="entrance-starfield"
+        focusable="false"
+        viewBox="0 0 1000 1000"
+        preserveAspectRatio="xMidYMid slice"
+      >
+        {stars.map(({ index, x, y, opacity }) => (
+          <circle
+            key={index}
+            cx={x}
+            cy={y}
+            r={index % 11 === 0 ? 1.25 : 0.65}
+            opacity={opacity}
+          />
+        ))}
+      </svg>
       {children}
       <div className="distant-windows" aria-hidden="true">
         {distantWindows.map(({ position, art }) => (
           <div className={`distant-window ${position}`} key={position}>
-            <div className="window-frame">
-              <div className="window-bar">
-                <span />
-                <span />
-                <span />
+            <div className="window-entrance">
+              <div className="window-frame">
+                <div className="window-bar">
+                  <span />
+                  <span />
+                  <span />
+                </div>
+                <svg
+                  className="window-art"
+                  focusable="false"
+                  viewBox="0 0 320 160"
+                >
+                  {art}
+                </svg>
               </div>
-              <svg
-                className="window-art"
-                focusable="false"
-                viewBox="0 0 320 160"
-              >
-                {art}
-              </svg>
             </div>
           </div>
         ))}
@@ -124,24 +152,26 @@ export function HeroScene({ children }: { children: ReactNode }) {
             className={`project-window ${position} window-${prominence}`}
             key={position}
           >
-            <div
-              className="window-frame"
-              role="img"
-              aria-label={label}
-              tabIndex={0}
-            >
-              <div className="window-bar">
-                <span />
-                <span />
-                <span />
-              </div>
-              <svg
-                className="window-art"
-                focusable="false"
-                viewBox="0 0 320 160"
+            <div className="window-entrance">
+              <div
+                className="window-frame"
+                role="img"
+                aria-label={label}
+                tabIndex={0}
               >
-                {art}
-              </svg>
+                <div className="window-bar">
+                  <span />
+                  <span />
+                  <span />
+                </div>
+                <svg
+                  className="window-art"
+                  focusable="false"
+                  viewBox="0 0 320 160"
+                >
+                  {art}
+                </svg>
+              </div>
             </div>
           </div>
         ))}

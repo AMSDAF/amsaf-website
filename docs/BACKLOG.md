@@ -470,6 +470,8 @@ The automated axe WCAG A/AA checks reported no violations or incomplete results 
 | -------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | AMSAF-016 — Select and validate interactions | Record the purpose and states of each selected interaction. Verify applicable pointer, touch, and keyboard use. With reduced motion, confirm that essential content, navigation, and contact remain usable. |
 
+**AMSAF-016 introduction evidence (2026-11-14).** The owner approved the cinematic introduction for `/experimentos/hero`. The [design system](DESIGN_SYSTEM.md#experimental-hero) records its purpose and states, including immediate settlement for keyboard focus, pointer or touch input, and reduced motion. See the [development log](DEV_LOG.md#2026-11-14--approved-hero-cinematic-introduction) for the regression and browser evidence. AMSAF-016 remains open for the broader M3 interaction scope.
+
 ## EPIC-04 — Configuration and Integrations (M4)
 
 | Task                                                      | Acceptance criteria                                                                                                                                                                                                                                                                |

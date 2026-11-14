@@ -40,6 +40,38 @@
   }
 }
 
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  .hero-experiment-page[data-intro="pending"] {
+    /* Fail open if hydration is unavailable. Focus also reveals the page. */
+    &:not(:focus-within) :is(.content, .distant-windows, .project-windows),
+    &:not(:focus-within)
+      .hero-experiment-header
+      header
+      .text-wordmark:not(dialog *)
+      > span {
+      animation: hero-intro-pending 4s steps(1, end) backwards;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-experiment-page[data-intro="brand"] {
+    :is(.content, .distant-windows, .project-windows) {
+      opacity: 0;
+    }
+  }
+}
+
+@keyframes hero-intro-pending {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
 .hero-experiment {
   position: relative;
   isolation: isolate;
@@ -81,10 +113,21 @@
     min-inline-size: min(100%, 9rem);
   }
 
+  .entrance-starfield {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    fill: white;
+    opacity: 0;
+    pointer-events: none;
+  }
+
   .distant-windows {
     position: absolute;
     inset: 0;
-    display: none;
+    /* Keep entrance timelines running even when a breakpoint hides a layer. */
+    visibility: hidden;
     pointer-events: none;
   }
 
@@ -264,7 +307,7 @@
     .lower-left,
     .mid-left,
     .mid-right {
-      display: none;
+      visibility: hidden;
     }
 
     .upper-left {
@@ -288,7 +331,7 @@
     }
 
     .distant-windows {
-      display: block;
+      visibility: visible;
     }
 
     .high-left {
@@ -372,7 +415,7 @@
     }
 
     .distant-windows {
-      display: block;
+      visibility: visible;
       --float-strength: 0.65;
     }
 
@@ -589,7 +632,7 @@
 
   @media (width >= 80rem) {
     .distant-windows {
-      display: block;
+      visibility: visible;
       --float-strength: 1;
     }
 
@@ -674,6 +717,93 @@
       animation: hero-window-float var(--float-duration) ease-in-out
         var(--float-phase) infinite;
     }
+
+    & {
+      /* Zero slope at both ends keeps the entrance continuous with the drift. */
+      --entrance-ease: cubic-bezier(0.38, 0, 0.28, 1);
+    }
+
+    .hero-experiment-page[data-intro="scene"] & .entrance-starfield {
+      animation: hero-starfield-entrance 1.45s ease-in-out;
+    }
+
+    .hero-experiment-page[data-intro="scene"]
+      &
+      .distant-window
+      .window-entrance {
+      animation: hero-depth-entrance 1s var(--entrance-ease)
+        var(--entrance-delay) backwards;
+    }
+
+    .high-left {
+      --entrance-delay: 150ms;
+      --entrance-x: 12%;
+      --entrance-y: 18%;
+    }
+
+    .high-right {
+      --entrance-delay: 185ms;
+      --entrance-x: -13%;
+      --entrance-y: 16%;
+    }
+
+    .mid-left {
+      --entrance-delay: 205ms;
+      --entrance-x: 21%;
+    }
+
+    .mid-right {
+      --entrance-delay: 220ms;
+      --entrance-x: -18%;
+    }
+
+    .low-center {
+      --entrance-delay: 170ms;
+      --entrance-x: 8%;
+      --entrance-y: -24%;
+    }
+
+    .hero-experiment-page[data-intro="scene"]
+      &
+      .project-window
+      .window-entrance {
+      animation: hero-foreground-entrance var(--entrance-duration)
+        var(--entrance-ease) var(--entrance-delay) backwards;
+    }
+
+    .upper-left {
+      --entrance-delay: 350ms;
+      --entrance-duration: 950ms;
+      --entrance-x: clamp(-6.5rem, -8vw, -1.5rem);
+      --entrance-y: clamp(-2rem, -3vw, -0.5rem);
+    }
+
+    .upper-right {
+      --entrance-delay: 375ms;
+      --entrance-duration: 920ms;
+      --entrance-x: clamp(1.625rem, 7vw, 5.5rem);
+      --entrance-y: clamp(-2.25rem, -3.25vw, -0.625rem);
+    }
+
+    .lower-left {
+      --entrance-delay: 405ms;
+      --entrance-duration: 900ms;
+      --entrance-x: clamp(-5rem, -6.5vw, -1.5rem);
+      --entrance-y: clamp(0.75rem, 3.5vw, 2.5rem);
+    }
+
+    .lower-right {
+      --entrance-delay: 365ms;
+      --entrance-duration: 980ms;
+      --entrance-x: clamp(1.75rem, 9vw, 7rem);
+      --entrance-y: clamp(0.75rem, 3vw, 2.25rem);
+    }
+
+    .hero-experiment-page[data-intro="scene"] & .content {
+      /* Bring in legible copy while the wordmark finishes its flight. */
+      animation: hero-content-entrance 700ms var(--entrance-ease) 450ms
+        backwards;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -684,6 +814,53 @@
     .window-frame:is(:hover, :focus-visible) {
       transform: none;
     }
+  }
+}
+
+@keyframes hero-starfield-entrance {
+  0%,
+  100% {
+    opacity: 0;
+  }
+
+  38% {
+    opacity: 0.56;
+  }
+}
+
+@keyframes hero-depth-entrance {
+  from {
+    transform: translate(var(--entrance-x), var(--entrance-y, 0%)) scale(0.86);
+    opacity: 0.12;
+  }
+
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@keyframes hero-foreground-entrance {
+  from {
+    transform: translate(var(--entrance-x), var(--entrance-y));
+    opacity: 0.12;
+  }
+
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@keyframes hero-content-entrance {
+  from {
+    translate: 0 0.5rem;
+    opacity: 0.86;
+  }
+
+  to {
+    translate: none;
+    opacity: 1;
   }
 }
 

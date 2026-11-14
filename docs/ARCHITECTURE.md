@@ -30,6 +30,8 @@ M1 uses static, typed project records with unique slugs. The portfolio listing a
 | `frontend/public/gallery/` | Local demonstration SVGs.                                                                                    |
 | `frontend/tests/`          | Node-based Vitest checks for service and project structure, indexing, and sitemap behavior.                  |
 
+The browser regression in `frontend/tests/browser/` checks the Hero introduction against `next dev` with App Router Strict Mode.
+
 Indexing is currently disabled and the canonical site URL is unset. The layout uses the indexing flag, robots disallows crawling, and the sitemap function returns no entries. When authorized for production, keep route metadata, robots, and sitemap aligned with the central policy. Include the fixed public URLs and concrete published project URLs in the production sitemap and keep previews non-indexable. Protect private resources through authorization.
 
 Each of the eight approved public route patterns uses a route layout with `SiteShell` to render the header, main landmark, and footer. The four services share a composition. Home and contact share the commercial composition. The portfolio page lives in `app/portfolio/(profile)/`. The project detail page belongs under `app/portfolio/projetos/` so their shells are siblings. The profile route group resolves to `/portfolio`.
