@@ -1,0 +1,13 @@
+{
+  "seed": "AMSAF-01",
+  "arms": 3,
+  "density": 35000,
+  "curvature": 1.5,
+  "dispersion": 0.7,
+  "scale": 1.2,
+  "rotation": -20,
+  "brightness": 1,
+  "horizontal": 0,
+  "vertical": 0,
+  "showSafeArea": true
+}

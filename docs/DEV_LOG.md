@@ -2,6 +2,22 @@
 
 Add a short dated entry when work establishes a decision, reuses an existing asset, or revisits an earlier approach. Record the effort or work performed, what was reused, the reason for decisions, and any rework or open questions. Keep task acceptance evidence in the [backlog](BACKLOG.md).
 
+## 2026-11-12 — Experimental Hero galaxy integration
+
+- The Hero experiment and the laboratory share the Canvas 2D renderer. The Hero uses a copy of the exported preset and crops the laboratory frame at a uniform scale. The title guide stays in the laboratory.
+- The Hero animates a seeded subset of particles along short segments of their original paths and caches the remaining particles and trails. Rendering pauses while the document is hidden. Reduced motion uses the original static renderer.
+
+## 2026-11-09 — Galaxy laboratory
+
+- Added a standalone Canvas 2D laboratory at `/experimentos/galaxia` for static composition review. It reuses the site's type, focus, and action styles and caps the preview at twice the CSS pixel density.
+- The seed and sliders control a deterministic renderer. The JSON export records the settings, and the PNG captures the canvas without the optional title guide. Visual approval is pending before Hero integration.
+
+## 2026-11-09 — Experimental Hero
+
+- Added a standalone composition at `/experimentos/hero` for visual review. It reuses the approved type, accent, focus and action styles. The two actions link to the existing Home sections. The route declares its own indexing metadata and sits outside the sitemap.
+- Six geometric SVG panels use CSS perspective and one brief introductory drift. Pointer movement adds parallax, and keyboard focus highlights the visible panels after the actions. Reduced motion keeps the focus and hover colors while removing movement.
+- Scoped the stylesheet to the experiment's root after the production check showed that the existing Tailwind loader emits CSS Module selectors without their expected class mappings. The experiment is pending visual approval before integration.
+
 ## 2026-11-08 — Commercial Websites detail
 
 - **AMSAF-009.** Added `/comerciais` using the shared service layout, detail component, and approved catalog record. The record supplies a scope note that makes the approved exclusions visible alongside the included deliverables.

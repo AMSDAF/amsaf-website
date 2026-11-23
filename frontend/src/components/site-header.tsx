@@ -43,7 +43,7 @@ export function SiteHeader({
       </a>
       <header className="border-b border-border bg-canvas">
         {returnLink ? (
-          <div className="site-container flex min-h-[calc(4rem-1px)] items-center justify-between gap-4 lg:min-h-[calc(4.5rem-1px)]">
+          <div className="site-container flex min-h-[calc(4rem-1px)] items-center justify-between gap-4 lg:min-h-[calc(4.5rem-1px)] lg:max-w-none">
             <SiteWordmark brand={brand} />
             <nav aria-label="Navegação principal">
               <Link
