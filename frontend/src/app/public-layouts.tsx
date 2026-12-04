@@ -33,9 +33,19 @@ export function CommercialHeader() {
   return <SiteHeader {...commercialHeader} />;
 }
 
-export function CommercialLayout({ children }: { children: ReactNode }) {
+export function CommercialLayout({
+  children,
+  headerContent,
+}: {
+  children: ReactNode;
+  headerContent?: ReactNode;
+}) {
   return (
-    <SiteShell {...commercialHeader} footerLinks={[services, work, portfolio]}>
+    <SiteShell
+      {...commercialHeader}
+      headerContent={headerContent}
+      footerLinks={[services, work, portfolio]}
+    >
       {children}
     </SiteShell>
   );

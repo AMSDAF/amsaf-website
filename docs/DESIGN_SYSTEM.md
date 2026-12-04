@@ -151,7 +151,7 @@ Fluid sizes interpolate between the 320–375 px and 1280 px values shown.
 
 | Token | Family and weight | Size (mobile → desktop) | Line height | Tracking | Use |
 | --- | --- | --- | --- | --- | --- |
-| `display-xl` | Bricolage 800 | `clamp(2.5rem, 1rem + 6vw, 5.5rem)` (40 → 88 px) | 0.98 | −0.035em | Homepage hero, contact invitation, `/contato` heading, 404 heading. |
+| `display-xl` | Bricolage 800 | `clamp(2.5rem, 1rem + 6vw, 5.5rem)` (40 → 88 px) | 0.98 | −0.035em | Historical homepage hero, contact invitation, `/contato` heading, 404 heading. |
 | `display-name` | Bricolage 800 | `clamp(3rem, 1rem + 8vw, 6.5rem)` (48 → 104 px) | 0.92 | −0.035em | Professional name on `/portfolio`. |
 | `display-lg` | Bricolage 800 | `clamp(2.5rem, 1.5rem + 4vw, 4.5rem)` (40 → 72 px) | 1 | −0.03em | Service and project detail titles. |
 | `heading` | Bricolage 700 | `clamp(2rem, 1.25rem + 3vw, 3.25rem)` (32 → 52 px) | 1.05 | −0.03em | Section headings. |
@@ -209,7 +209,7 @@ Use Tailwind's default breakpoints: 640 (`sm`), 768 (`md`), 1024 (`lg`), and 128
 | --- | --- | --- |
 | Commercial and portfolio headers (`lg`) | Wordmark and a 44 × 44 px menu button. Links and any WhatsApp action appear in the dropdown panel. | One row with the wordmark and any action at the viewport gutters and the links centered. |
 | Service and project headers | One row at every width: wordmark and the return link. No disclosure. | Same. |
-| Homepage hero (`lg`) | Text, actions, then the illustrative preview. | Two columns: text and actions left, preview right. |
+| Homepage hero before AMSAF-016 (`lg`) | Text, actions, then the illustrative preview. | Two columns: text and actions left, preview right. |
 | Section headers (`lg`) | Label, heading, then introduction. | Split: heading in the left 5/12, introduction in the right 7/12. |
 | Presence checklist (`lg`) | Below the introduction. | Right column beside the heading. |
 | Service cards | One column; two from 640. | Four columns from 1280. |
@@ -224,7 +224,7 @@ Use Tailwind's default breakpoints: 640 (`sm`), 768 (`md`), 1024 (`lg`), and 128
 
 ### Components and states
 
-The standalone [Hero experiment](#experimental-hero) uses the shared header behavior and adds a sticky surface that transitions when the page scrolls.
+The [cinematic homepage Hero](#experimental-hero), promoted from the experiment under AMSAF-016, uses the shared header behavior and a sticky surface that transitions when the page scrolls.
 
 Hover and color transitions use 150 ms ease and apply to color, background, and border only. Every interactive element shows the focus ring on `:focus-visible`: a 2 px solid `focus` outline with a 2 px offset. Current location uses `aria-current`. Components have no disabled state because no approved flow needs one.
 
@@ -345,6 +345,8 @@ Display tokens set size, line height, tracking, and weight. Pair them with `font
 
 ### Homepage hero and preview
 
+The following static preview and two-column homepage treatment is historical. On 2026-12-04, the owner approved replacing it with the [cinematic Hero](#experimental-hero) at `/`. The other commercial homepage sections retain their approved structure and treatment.
+
 Highlight only “seu trabalho” in the approved hero heading using `accent` (`#3973FF`). The illustrative browser keeps the AMSAF `surface` frame and uses a separate warm palette inside the mock site. Use cream `#F1ECE6` for the mock background, `#282119` and `#655A4E` for text, and `#D8CEC0` and `#E2D8CB` for the decorative tiles.
 
 ### Open decisions
@@ -357,9 +359,11 @@ Highlight only “seu trabalho” in the approved hero heading using `accent` (`
 
 ## Experimental Hero
 
-The owner approved the mobile navigation, tablet composition, and cinematic introduction on `/experimentos/hero`. This approval applies to the experiment; it does not replace the commercial homepage Hero specification.
+The owner approved the mobile navigation, responsive composition, cinematic introduction, static conceptual images, and final brightness refinement originally developed on `/experimentos/hero`. On 2026-12-04 the owner gave final visual approval and authorized promotion to the commercial homepage `/`. That promotion supersedes the historical static homepage Hero and preview treatment above. The experimental route is retired.
 
-From 768 px through 1151 px, four foreground cards surround the centered headline and actions. Five smaller, softer cards add depth: two above the headline, two partly cropped at the sides, and one below the actions. Portrait spreads the layers vertically; landscape caps the card sizes to protect the reading area. The depth layer is decorative and does not take focus or intercept input. Visible foreground cards keep their existing keyboard focus treatment. Reduced motion leaves both layers static.
+From 768 px through 1151 px, four foreground cards surround the centered headline and actions. Five smaller, softer cards add depth: two above the headline, two partly cropped at the sides, and one below the actions. Portrait spreads the layers vertically; landscape caps the card sizes to protect the reading area. The depth layer is decorative and does not take focus or intercept input. Both card layers are decorative and omitted from keyboard traversal and accessibility announcements. Reduced motion leaves both layers static.
+
+The owner approved the desktop composition and static conceptual-image integration. The final image treatment uses `brightness(0.9)` for Forma in `upper-left` and `brightness(0.65)` for Linha in `high-left`, `mid-right`, and `low-center`. These CSS filters apply only to the inner image. Existing frame blur, grayscale, opacity, and all scene motion remain intact. Vértice, Nexo, Casa Brasa, and Lume retain their image treatment. The [Hero handoff](HERO_CARD_DESIGN_HANDOFF.md#homepage-promotion-and-amsaf-016-completion--december-4) records the mapping, final validation, and the completed AMSAF-016 homepage promotion.
 
 The Hero header transitions its background, border, and blur when the page scrolls. Reduced motion removes that transition. The shared mobile panel keeps its modal state and scroll lock during the 450 ms exit. If dismissal interrupts the 550 ms entrance, the exit starts from the current offset and opacity.
 

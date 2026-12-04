@@ -9,7 +9,7 @@ export default defineConfig({
   use: { baseURL },
   webServer: {
     command: "npm run dev -- --hostname 127.0.0.1 --port 3130",
-    url: `${baseURL}/experimentos/hero`,
+    url: `${baseURL}/`,
     timeout: 120_000,
     env: { NODE_ENV: "development", AMSAF_BROWSER_TEST: "1" },
   },

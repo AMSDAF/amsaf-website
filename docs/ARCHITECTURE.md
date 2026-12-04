@@ -27,10 +27,12 @@ M1 uses static, typed project records with unique slugs. The portfolio listing a
 | `frontend/src/components/` | Shared site shell, hero, sections, gallery, and card. The shell receives navigation from route layouts and the card uses `next/image`. |
 | `frontend/src/config/`     | Static service, contact, professional profile, project, and scaffold content, plus centralized SEO settings. |
 | `frontend/src/types/`      | Shared content and navigation contracts.                                                                     |
-| `frontend/public/gallery/` | Local demonstration SVGs.                                                                                    |
+| `frontend/public/gallery/` | Local demonstration SVGs and optimized conceptual Hero WebP screenshots.                                                                                    |
 | `frontend/tests/`          | Node-based Vitest checks for service and project structure, indexing, and sitemap behavior.                  |
 
-The browser regression in `frontend/tests/browser/` checks the Hero introduction against `next dev` with App Router Strict Mode.
+The approved cinematic homepage Hero lives in `frontend/src/app/(home)/_components/hero/`. The homepage layout reuses `CommercialLayout` and `SiteShell` through an optional `headerContent` slot, wrapping the commercial header in the Hero surface while preserving one main landmark and the existing footer. The scene is a section within that main. A resize observer reserves the approved background gradient area independently of the longer homepage, and scoped anchor scroll margins account for the sticky header. The generic `components/hero.tsx` remains shared by other pages. Optimized conceptual screenshots remain in `frontend/public/gallery/hero/`. The former `/experimentos/hero` page was retired after promotion on 2026-12-04.
+
+The browser regression in `frontend/tests/browser/` checks the introduction on `/` against `next dev` with App Router Strict Mode, as well as the homepage landmarks, content sections, metadata, anchors, and retired-route 404s.
 
 Indexing is currently disabled and the canonical site URL is unset. The layout uses the indexing flag, robots disallows crawling, and the sitemap function returns no entries. When authorized for production, keep route metadata, robots, and sitemap aligned with the central policy. Include the fixed public URLs and concrete published project URLs in the production sitemap and keep previews non-indexable. Protect private resources through authorization.
 

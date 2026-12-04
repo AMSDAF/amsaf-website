@@ -14,6 +14,8 @@ The approved routes also include `/contato` for contact and `/portfolio/projetos
 
 The Claude Design prototype establishes the structural direction. Visual identity and interaction details are open for refinement. The AMSAF commercial homepage runs at `/`, with service details at `/landing-pages`, `/portfolios`, `/institucionais`, and `/comerciais`. The professional portfolio runs at `/portfolio` and contact guidance is available at `/contato`. The portfolio links to the approved project detail for Emilly Araújo Fotografia.
 
+The homepage now uses the owner-approved cinematic Hero, promoted under AMSAF-016. Its implementation lives in `frontend/src/app/(home)/_components/hero/`, with optimized illustrative assets in `frontend/public/gallery/hero/`. The former `/experimentos/hero` route is retired. [Implementation and QA](docs/HERO_CARD_DESIGN_HANDOFF.md#homepage-promotion-and-amsaf-016-completion--december-4) records the promotion and final homepage captures.
+
 ## Local development
 
 The Next.js application lives in `frontend/`. Use Node.js 20.9 or later and npm. [Next.js installation requirements](https://nextjs.org/docs/app/getting-started/installation)
@@ -36,7 +38,7 @@ npm run format:check
 
 The build generates Next.js route types used by the standalone type check on a fresh checkout. The repository lockfile defines the dependency versions.
 
-Run `npx playwright install chromium` once, then `npm run test:e2e` from `frontend/` to check the Hero introduction under the App Router's default React Strict Mode. The browser test starts its own development server on port 3130.
+Run `npx playwright install chromium` once, then `npm run test:e2e` from `frontend/` to check the homepage Hero introduction, shell, and anchor links under the App Router's default React Strict Mode. The browser test starts its own development server on port 3130.
 
 For a physical device on the same LAN, run `npm run dev -- --hostname 0.0.0.0` and open the workstation's LAN address on port 3000. The development config allows `192.168.0.193`; update that exact hostname in [next.config.ts](frontend/next.config.ts) locally if the workstation address changes. The allowlist is omitted from production builds and starts.
 

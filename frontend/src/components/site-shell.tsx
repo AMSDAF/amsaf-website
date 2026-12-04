@@ -5,6 +5,7 @@ import { SiteHeader, SiteWordmark, type SiteHeaderProps } from "./site-header";
 
 type SiteShellProps = SiteHeaderProps & {
   footerLinks: readonly LinkContent[];
+  headerContent?: ReactNode;
   children: ReactNode;
 };
 
@@ -29,12 +30,13 @@ function FooterNavigation({ links }: { links: readonly LinkContent[] }) {
 
 export function SiteShell({
   footerLinks,
+  headerContent,
   children,
   ...header
 }: SiteShellProps) {
   return (
     <div className="flex min-h-screen flex-col">
-      <SiteHeader {...header} />
+      {headerContent ?? <SiteHeader {...header} />}
 
       <main className="flex-1" id="main-content" tabIndex={-1}>
         {children}

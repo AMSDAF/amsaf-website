@@ -29,6 +29,8 @@ The Claude Design prototype defines the structural direction. Visual details are
 
 ## M3 — Personality and Interactivity
 
+**Status.** Done. The owner granted final approval of the cinematic Hero and authorized its promotion to `/` on 2026-12-04. AMSAF-016 records the homepage, navigation, accessibility, responsive, and interaction validation. The next pending task is AMSAF-017 in M4.
+
 **Scope.** Select and implement interactions that express Antônio Marcos's personality while keeping service discovery and contact straightforward.
 
 **Success criteria**

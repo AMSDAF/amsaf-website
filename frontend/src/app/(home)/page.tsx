@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ActionLink } from "@/components/action-link";
 import { ContentSection } from "@/components/content-section";
-import { Hero } from "@/components/hero";
+import { HomeHero } from "./_components/hero/home-hero";
 import { commercialContact } from "@/config/contact";
 import { professionalProfile } from "@/config/professional-profile";
 import { projectDetailPath, projects } from "@/config/projects";
@@ -56,61 +56,7 @@ const textLinkClass =
 export default function Home() {
   return (
     <>
-      <Hero
-        content={{
-          title: (
-            <>
-              Um site para apresentar{" "}
-              <span className="text-accent">seu trabalho</span>
-            </>
-          ),
-          description:
-            "Desenvolvo sites sob medida para profissionais, autônomos e pequenos negócios.",
-          actions: [
-            { href: "#servicos", label: "Ver serviços e preços" },
-            {
-              href: "#trabalhos",
-              label: "Ver trabalhos",
-              variant: "secondary",
-            },
-          ],
-        }}
-      >
-        <figure>
-          <div className="overflow-hidden rounded-card border border-border bg-surface">
-            <div
-              aria-hidden="true"
-              className="flex items-center gap-3 border-b border-rule px-3 py-2"
-            >
-              <div className="flex gap-1">
-                <span className="size-1.5 rounded-full bg-content-subtle" />
-                <span className="size-1.5 rounded-full bg-content-subtle" />
-                <span className="size-1.5 rounded-full bg-content-subtle" />
-              </div>
-              <span className="flex-1 rounded-control bg-canvas px-3 py-1 font-mono text-label-sm text-content-muted">
-                estudio.example
-              </span>
-            </div>
-            <div className="space-y-3 bg-[#f1ece6] p-5 text-[#282119] sm:p-6">
-              <p className="text-body-sm font-semibold">
-                Estúdio de fotografia
-              </p>
-              <p className="text-body-sm text-[#655a4e]">
-                Portfólio de ensaios
-              </p>
-              <p className="font-display text-title">Retratos em luz natural</p>
-              <div aria-hidden="true" className="mt-5 grid grid-cols-3 gap-2">
-                <div className="aspect-[3/2] rounded-tag bg-[#d8cec0]" />
-                <div className="aspect-[3/2] rounded-tag bg-[#e2d8cb]" />
-                <div className="aspect-[3/2] rounded-tag bg-[#d8cec0]" />
-              </div>
-            </div>
-          </div>
-          <figcaption className="mt-3 text-body-sm text-content-muted">
-            Exemplo ilustrativo de site
-          </figcaption>
-        </figure>
-      </Hero>
+      <HomeHero />
 
       <ContentSection
         content={{

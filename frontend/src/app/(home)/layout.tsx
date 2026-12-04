@@ -1,6 +1,19 @@
 import type { ReactNode } from "react";
-import { CommercialLayout } from "../public-layouts";
-
+import { CommercialHeader, CommercialLayout } from "../public-layouts";
+import { HeroHeaderSurface } from "./_components/hero/hero-header-surface";
+import "./_components/hero/hero.css";
 export default function HomeLayout({ children }: { children: ReactNode }) {
-  return <CommercialLayout>{children}</CommercialLayout>;
+  return (
+    <div className="hero-experiment-page" data-intro="pending">
+      <CommercialLayout
+        headerContent={
+          <HeroHeaderSurface>
+            <CommercialHeader />
+          </HeroHeaderSurface>
+        }
+      >
+        {children}
+      </CommercialLayout>
+    </div>
+  );
 }

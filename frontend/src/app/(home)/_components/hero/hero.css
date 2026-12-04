@@ -3,6 +3,17 @@
     radial-gradient(ellipse at 9% 16%, #1b1b1b 0, transparent 39%),
     radial-gradient(ellipse at 92% 83%, #161616 0, transparent 42%), #060606;
 
+  background-size: 100% var(--hero-background-height, 100svh);
+  background-repeat: no-repeat;
+
+  main > section[id] {
+    scroll-margin-block-start: 4rem;
+
+    @media (width >= 64rem) {
+      scroll-margin-block-start: 4.5rem;
+    }
+  }
+
   @media (width < 48rem) {
     min-block-size: 100svh;
   }
@@ -266,6 +277,14 @@
     display: block;
     inline-size: 100%;
     block-size: auto;
+  }
+
+  .project-window.upper-left .window-art {
+    filter: brightness(0.9);
+  }
+
+  .distant-window:is(.high-left, .mid-right, .low-center) .window-art {
+    filter: brightness(0.65);
   }
 
   .window-frame:focus-visible {
