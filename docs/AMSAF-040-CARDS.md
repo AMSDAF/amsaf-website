@@ -102,6 +102,10 @@ The authorized commit contains the complete final homepage section, its scoped s
 
 Prior AMSAF-039 product/design setup, broad backlog/roadmap restructuring, Hero handoff notes, local Impeccable configuration/runtime data, discarded prototype/list records and earlier captures remain outside the commit. Shared documents are staged by scoped content so those unrelated working-tree changes are preserved.
 
+## Subsequent authorized functional iteration
+
+The owner authorized the mobile carousel functionality after static commit `cdb702e`. See [functional implementation and verification](AMSAF-040-CAROUSEL.md). Static-stage descriptions of the initial indicator/server-only list above are historical baseline evidence; the current narrow client boundary adds synchronized position, native keyboard/snap behavior, resize handling and accessible feedback without redesign. The owner subsequently approved the functional iteration and authorized its local commit `feat(home): implement presence carousel navigation`. Entrance/scroll animation development remains separately gated.
+
 ## Acceptance state
 
-Static composition and final copy: owner-approved on 2026-12-07, with the previously approved accent preserved. AMSAF-040 remains **In progress** by explicit instruction because carousel synchronization, animations and final QA are pending. No next-stage interaction, animation, push or deployment is authorized. AMSAF-016 remains Done; device/assistive-technology limitations above still apply.
+Static composition and final copy: owner-approved on 2026-12-07, with the previously approved accent preserved. AMSAF-040 remains **In progress** by explicit instruction because entrance/scroll animation definition and final QA remain pending. The functional carousel iteration is owner-approved and its local commit is authorized separately above; animation, push and deployment remain gated. AMSAF-016 remains Done; device/assistive-technology limitations above still apply.

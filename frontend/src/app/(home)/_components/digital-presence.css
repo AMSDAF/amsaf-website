@@ -15,7 +15,7 @@
   overscroll-behavior-inline: contain;
   scrollbar-width: none;
   scroll-padding-inline: var(--site-gutter);
-  scroll-snap-type: x proximity;
+  scroll-snap-type: x mandatory;
 }
 
 .digital-presence-arguments::-webkit-scrollbar {

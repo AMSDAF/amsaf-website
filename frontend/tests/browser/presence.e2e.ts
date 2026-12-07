@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 const widths = [320, 375, 768, 820, 912, 1024, 1280, 1440];
-const captureDir = "../docs/qa/amsaf-040-final-2026-12-07";
+const captureDir = "../docs/qa/amsaf-040-carousel-2026-12-07";
 const titles = [
   "Seja encontrado.",
   "Transmita confiança.",
@@ -202,18 +202,18 @@ for (const width of [375, 820, 1440]) {
       descriptions,
     );
     if (width < 768) {
-      const list = section.getByRole("list");
-      await list.evaluate((el) =>
-        el.scrollTo({ left: el.scrollWidth, behavior: "instant" }),
-      );
-      await expect
-        .poll(() =>
-          section
-            .getByRole("listitem")
-            .last()
-            .evaluate((el) => el.getBoundingClientRect().right),
-        )
-        .toBeLessThanOrEqual(width);
+      for (const card of await section.getByRole("listitem").all()) {
+        await card.scrollIntoViewIfNeeded();
+        await expect
+          .poll(() =>
+            card.evaluate((el) => {
+              const rect = el.getBoundingClientRect();
+              return rect.left >= -1 && rect.right <= window.innerWidth + 1;
+            }),
+          )
+          .toBe(true);
+        await expect(card.locator("p")).toBeVisible();
+      }
     }
     await context.close();
   });

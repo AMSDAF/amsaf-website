@@ -377,6 +377,8 @@ The latest 2026-12-07 owner request approves the selected [Exploration 4 PDF](re
 
 Reuse canvas/surface/border/content/muted/accent-text, local fonts, site-container/gutters and the 10px card radius. Authorized local composition: centered 22ch H2 and centered lede, fixed 24px display card titles, four columns from 1280px, 2x2 from 768px, 82%-width native horizontal cards below 768px with next-card peek. Cards stretch equally within each row. Local padding is 20px mobile/desktop and 28px tablet, with 64-96px section spacing. No global token value is changed. The counter and segmented indicator are the initial static mobile foundation, not interactive controls or live state. No images, icons, shadows, browser frames, perspective, hover affordance or section animation. See [implementation evidence and pending work](AMSAF-040-CARDS.md).
 
+Functional enhancement note (2026-12-07): the owner subsequently authorized the native mobile carousel over static commit cdb702e. The visual specification above remains unchanged; “initial static indicator” describes the baseline. The current implementation synchronizes that same indicator/counter, uses native mandatory mobile snap, and adds nonvisual keyboard/live-position feedback within a narrow client boundary. The owner approved the functional enhancement and authorized its scoped local commit; entrance/scroll animations and final QA remain pending. See [functional evidence](AMSAF-040-CAROUSEL.md).
+
 ## Further exploration
 
 | Area | Status |

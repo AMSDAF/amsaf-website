@@ -1,3 +1,4 @@
+import { PresenceCarousel } from "./presence-carousel";
 import "./digital-presence.css";
 
 const presenceArguments = [
@@ -44,12 +45,7 @@ export function DigitalPresence() {
             e valorizem seu trabalho.
           </p>
         </div>
-        <ul
-          aria-label="Argumentos sobre presença digital"
-          className="digital-presence-arguments"
-          role="list"
-          tabIndex={0}
-        >
+        <PresenceCarousel titles={presenceArguments.map(({ title }) => title)}>
           {presenceArguments.map(({ title, description }, index) => (
             <li
               className="digital-presence-card rounded-card border border-border bg-surface"
@@ -67,20 +63,7 @@ export function DigitalPresence() {
               <p className="mt-3 text-body text-content-muted">{description}</p>
             </li>
           ))}
-        </ul>
-        <div aria-hidden="true" className="digital-presence-position">
-          <div className="digital-presence-segments">
-            {presenceArguments.map(({ title }, index) => (
-              <span
-                className={index === 0 ? "bg-accent" : "bg-rule"}
-                key={title}
-              />
-            ))}
-          </div>
-          <span className="shrink-0 font-mono text-label text-content-subtle">
-            01 / 04
-          </span>
-        </div>
+        </PresenceCarousel>
       </div>
     </section>
   );
