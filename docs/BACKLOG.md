@@ -327,6 +327,27 @@ The specification covers each acceptance item:
 
 **Evidence.** Edge 157 verified the exact heading and blue phrase, independent preview colors, static semantics, section order, action hierarchy, responsive layout, lack of horizontal overflow, and keyboard focus and activation of both hero links at 320, 375, 1023, 1024, and 1280 px. The hero accent measures 4.69:1 against the page and both mock text colors exceed 5.7:1 against cream. The owner approved the 1280 and 375 px captures. All eight public routes passed the M1 smoke checks at 320 and 1280 px, including link destinations, localized 404, and disabled indexing. Build, typecheck, lint, eight automated tests, Prettier with `--end-of-line auto`, and `git diff --check` passed. The default Windows format check flags existing line endings.
 
+#### AMSAF-040 — Review digital presence and arguments
+
+**Status.** In progress (static composition, accent and final copy approved; carousel synchronization, animations and final QA pending). **Dependencies.** AMSAF-039 (context/workflow), AMSAF-015/026/029 (approved foundations). AMSAF-016 is a completed regression reference, not work to reopen.
+
+**Current implementation and task packet.** The latest owner request (2026-12-07) approves the Exploration 4 concept, exact marketing copy and four-card structure. It supersedes the earlier five-item list, dividers and convergence experiments. See [current static card review](AMSAF-040-CARDS.md) and the [selected PDF](references/AMSAF-040-exploration-4.pdf). The homepage composes a route-local DigitalPresence server component with scoped CSS: centered introduction, four equal-height desktop cards, 2x2 tablet grid, proportional native horizontal mobile track with an initial segmented indicator/counter. Hero and unrelated sections remain unchanged.
+
+**Independent acceptance.**
+
+- [ ] 040-A: Presence introduction uses the newly approved exact heading and introduction, centered hierarchy, section ID, and place after the unchanged approved Hero.
+- [ ] 040-B: Four argument cards preserve the exact approved titles/descriptions, semantic list/H3 structure, restrained non-clickable appearance and approved responsive composition. This explicitly replaces the historical five-item checklist criterion.
+- [ ] 040-C: Capture all eight established widths, verify equal card heights, font loading, native mobile scrolling/next-card peek, no page overflow and Hero transition; obtain explicit owner acceptance of the rendered implementation.
+- [ ] 040-D: Apply the shared interface acceptance matrix, inspect the transition from Hero and into services, and verify Hero, navigation, section order, and indexing regressions.
+
+**Scope/blockers.** Concept, marketing copy and structure are approved by the latest attached request. The owner approved the static rendered implementation subject to highlighting “percebida.”; that adjustment is implemented and verified at all eight widths with 4.69:1 contrast and unchanged layout. The owner explicitly requires AMSAF-040 to remain In progress. This adjustment does not close task/subtask completion flags or authorize the next interaction stage. Only static visual structure, basic keyboard access and native mobile scrolling are authorized. The mobile position display is the initial 01 / 04 visual foundation; synchronization, refined carousel controls/accessibility and animation require the next approved stage. No deployment.
+
+**Final copy and authorized static commit (2026-12-07).** The final third/fourth headings are “Mostre seu valor.” and “Gere oportunidades.”, following the owner's explicit resolution of the single-line width conflict. All descriptions and the approved blue accent remain unchanged. Eight viewport captures and desktop single-line/alignment assertions are included in the current [implementation record](AMSAF-040-CARDS.md). The owner authorized a local Conventional Commit for the complete static implementation, tests and documentation only. Keep AMSAF-040 In progress for synchronization, animations and final QA; no push or deployment.
+
+**Final accent and static approval (2026-12-07).** Owner-approved static composition; only “percebida.” uses the existing `text-accent` token. Eight before/after viewport comparisons and updated screenshots confirm unchanged wrapping, heading/card dimensions and typography, no page overflow, and 4.69:1 accent/canvas contrast. Scoped Prettier/ESLint and whitespace checks passed. Hero and unrelated source files are byte-identical to the adjustment baseline. See the [final adjustment record](AMSAF-040-CARDS.md#final-accent-adjustment-and-owner-approval---2026-12-07). No carousel synchronization, animation or deployment.
+
+**Exploration 4 implementation (2026-12-07).** Evidence, deviations, local adjustments and remaining work are in [AMSAF-040-CARDS.md](AMSAF-040-CARDS.md). Eight widths and 13 final captures were inspected; initial 15 Edge E2E tests (including Hero), final 12 presence tests, three corrected integration-capture checks, lint/build/typecheck and eight unit tests passed. Independent Impeccable review returned ship for owner review only. No global token or Hero changes. Preserve earlier captures and reviews as historical evidence only.
+
 #### AMSAF-031 — Refine homepage offers and maintenance
 
 **Status.** Done. The project owner approved the desktop and mobile captures on 2026-11-09.

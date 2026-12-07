@@ -16,6 +16,10 @@ The Claude Design prototype establishes the structural direction. Visual identit
 
 The homepage now uses the owner-approved cinematic Hero, promoted under AMSAF-016. Its implementation lives in `frontend/src/app/(home)/_components/hero/`, with optimized illustrative assets in `frontend/public/gallery/hero/`. The former `/experimentos/hero` route is retired. [Implementation and QA](docs/HERO_CARD_DESIGN_HANDOFF.md#homepage-promotion-and-amsaf-016-completion--december-4) records the promotion and final homepage captures.
 
+## Digital Presence (AMSAF-040)
+
+The homepage at `/#presenca-digital` now uses the owner-approved static Digital Presence composition: a centered introduction, four flat argument cards, a 2x2 tablet grid and a native horizontal mobile track. The final card titles include “Mostre seu valor.” and “Gere oportunidades.”; “percebida.” retains the existing blue accent. Descriptions and the approved Hero are unchanged. AMSAF-040 stays In progress for carousel synchronization, animations and final QA; no publication is authorized. See the [implementation and verification record](docs/AMSAF-040-CARDS.md).
+
 ## Local development
 
 The Next.js application lives in `frontend/`. Use Node.js 20.9 or later and npm. [Next.js installation requirements](https://nextjs.org/docs/app/getting-started/installation)

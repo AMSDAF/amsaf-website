@@ -371,6 +371,12 @@ The introduction leads with the existing background, then types the actual heade
 
 The introduction runs once per fresh visit, including a full refresh at the top of the page. Focus, pointer input, scroll, or a viewport resize during playback settles it immediately. Reduced motion and visits with a fragment or restored scroll position go straight to the resting view. A late or unavailable script leaves the content accessible through the initial CSS fallback.
 
+## Digital presence - Exploration 4 local specification
+
+The latest 2026-12-07 owner request approves the selected [Exploration 4 PDF](references/AMSAF-040-exploration-4.pdf), its new exact marketing copy and four-card structure, superseding the previous checklist/list/map compositions. The owner approved the static rendered composition subject to the final “percebida.” accent, now implemented with the existing accent token; AMSAF-040 remains In progress and interaction/animation is still deferred. The older presence row in the responsive table is historical for this section. The final approved card headings are “Seja encontrado.”, “Transmita confiança.”, “Mostre seu valor.” and “Gere oportunidades.”; descriptions are unchanged. “percebida.” uses the existing accent token. Desktop headings fit naturally on one line without changing typography or spacing.
+
+Reuse canvas/surface/border/content/muted/accent-text, local fonts, site-container/gutters and the 10px card radius. Authorized local composition: centered 22ch H2 and centered lede, fixed 24px display card titles, four columns from 1280px, 2x2 from 768px, 82%-width native horizontal cards below 768px with next-card peek. Cards stretch equally within each row. Local padding is 20px mobile/desktop and 28px tablet, with 64-96px section spacing. No global token value is changed. The counter and segmented indicator are the initial static mobile foundation, not interactive controls or live state. No images, icons, shadows, browser frames, perspective, hover affordance or section animation. See [implementation evidence and pending work](AMSAF-040-CARDS.md).
+
 ## Further exploration
 
 | Area | Status |

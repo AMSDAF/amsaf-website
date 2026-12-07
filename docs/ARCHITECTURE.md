@@ -77,3 +77,11 @@ Cloudflare's current Next.js guidance is a starting point for the compatibility 
 ## Conventions
 
 Use kebab-case for filenames and directories, PascalCase for components and types, and camelCase for functions and variables. Use English and Conventional Commits for commit messages. Use `AMSAF-###` for tasks and `EPIC-##` for epic identifiers.
+
+## AMSAF-040 static argument cards
+
+The homepage composes the route-local `app/(home)/_components/digital-presence.tsx` server component and its prefixed `digital-presence.css`. Four typed content records preserve the newly approved exact marketing copy. The component reuses site-container/gutters, color, font and radius tokens; section spacing (64-96px), 22ch heading, 24px card titles and responsive padding are local. No shared-component API or global token changes are needed.
+
+CSS Grid provides four columns from 1280px and two columns from 768px, with equal heights per row. Below 768px, one auto-sized grid row with 82% columns provides native horizontal scroll, next-card visibility, proximity snapping and a keyboard-focusable named list. A decorative initial segmented 01 / 04 display is static; no client boundary, event listener, state synchronization, animation or carousel dependency is introduced. That interaction work is explicitly deferred. All four card contents are server-rendered and reachable without JavaScript.
+
+`app/experimentos/presenca-digital/page.tsx` continues to render Home directly as a review alias. The old adapter, convergence client and stylesheet remain removed; prior list/map records are historical. See docs/AMSAF-040-CARDS.md for current evidence and approval boundaries.

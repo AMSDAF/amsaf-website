@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ActionLink } from "@/components/action-link";
 import { ContentSection } from "@/components/content-section";
 import { HomeHero } from "./_components/hero/home-hero";
+import { DigitalPresence } from "./_components/digital-presence";
 import { commercialContact } from "@/config/contact";
 import { professionalProfile } from "@/config/professional-profile";
 import { projectDetailPath, projects } from "@/config/projects";
@@ -18,14 +19,6 @@ export const metadata: Metadata = {
   description:
     "Sites para profissionais e empresas, com escopo claro e propostas personalizadas.",
 };
-
-const presenceChecklist = [
-  "Explicar o que você faz a quem ainda não conhece seu trabalho.",
-  "Reunir seus serviços e, quando fizer sentido, seus preços.",
-  "Ter um endereço que as pessoas possam buscar pelo seu nome ou pela sua área.",
-  "Mostrar como falar com você ou encontrar seu endereço.",
-  "Ter um link para compartilhar na bio, no cartão ou no e-mail.",
-];
 
 const processSteps = [
   {
@@ -58,36 +51,7 @@ export default function Home() {
     <>
       <HomeHero />
 
-      <ContentSection
-        content={{
-          id: "presenca-digital",
-          title: "Sua presença digital em um endereço próprio",
-          description:
-            "Um site complementa suas redes sociais e reúne o que você faz, seus serviços e seus canais de contato.",
-        }}
-        headingLayout="beside-content"
-      >
-        <h3
-          className="max-w-[18ch] font-display text-title"
-          id="checklist-title"
-        >
-          O que vale conferir no seu site
-        </h3>
-        <ul
-          aria-labelledby="checklist-title"
-          className="mt-3 space-y-2 text-content-muted"
-          role="list"
-        >
-          {presenceChecklist.map((item) => (
-            <li
-              className="rounded-card border border-border bg-surface px-4 py-3"
-              key={item}
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
-      </ContentSection>
+      <DigitalPresence />
 
       <ContentSection
         content={{

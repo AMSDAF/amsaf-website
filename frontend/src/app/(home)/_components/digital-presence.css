@@ -1,0 +1,85 @@
+.digital-presence {
+  padding-block: clamp(4rem, 2.5rem + 5vw, 6rem);
+}
+
+.digital-presence-arguments {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 82%;
+  align-items: stretch;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+  margin-inline: calc(-1 * var(--site-gutter));
+  padding-inline: var(--site-gutter);
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: none;
+  scroll-padding-inline: var(--site-gutter);
+  scroll-snap-type: x proximity;
+}
+
+.digital-presence-arguments::-webkit-scrollbar {
+  display: none;
+}
+
+.digital-presence-arguments:focus-visible {
+  outline-offset: -2px;
+}
+
+.digital-presence-card {
+  min-width: 0;
+  padding: 1.25rem;
+  scroll-snap-align: start;
+}
+
+.digital-presence-position {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.digital-presence-segments {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  flex: 1;
+  gap: 0.25rem;
+}
+
+.digital-presence-segments > span {
+  height: 3px;
+  border-radius: var(--radius-tag);
+}
+
+@media (width >= 48rem) {
+  .digital-presence-arguments {
+    grid-auto-flow: row;
+    grid-auto-columns: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: 3rem;
+    margin-inline: 0;
+    padding-inline: 0;
+    overflow: visible;
+    scroll-snap-type: none;
+  }
+
+  .digital-presence-card {
+    padding: 1.75rem;
+  }
+
+  .digital-presence-position {
+    display: none;
+  }
+}
+
+@media (width >= 80rem) {
+  .digital-presence-arguments {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-top: 4rem;
+  }
+
+  .digital-presence-card {
+    padding: 1.25rem;
+  }
+}

@@ -2,6 +2,10 @@
 
 The Claude Design prototype defines the structural direction. Visual details are subject to refinement. The [backlog](BACKLOG.md) tracks individual tasks and completion evidence.
 
+## Digital Presence static checkpoint (AMSAF-040)
+
+The owner-approved static section, final short card headings and blue “percebida.” accent are implemented. AMSAF-040 remains In progress: carousel synchronization, animations and final QA are pending and require separate definition/authorization. The approved Hero remains unchanged and AMSAF-016 stays Done. This commit does not start publication. See [implementation evidence](AMSAF-040-CARDS.md).
+
 ## M1 — Structural Foundation
 
 **Status.** Done. Local verification is recorded in [AMSAF-014](BACKLOG.md#amsaf-014--verify-the-complete-m1-structure).
