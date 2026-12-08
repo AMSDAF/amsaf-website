@@ -136,11 +136,13 @@ for (const width of widths) {
         expect(card.height).toBeCloseTo(geometry.cards[0].height, 1);
       }
     }
-    await section.screenshot({
-      path: `${captureDir}/section-${width}.png`,
-      animations: "disabled",
-      style: "nextjs-portal { display: none; }",
-    });
+    if (process.env.AMSAF_CAPTURE_QA === "1") {
+      await section.screenshot({
+        path: `${captureDir}/section-${width}.png`,
+        animations: "disabled",
+        style: "nextjs-portal { display: none; }",
+      });
+    }
     if ([375, 820, 1440].includes(width)) {
       const sectionHeight = await section.evaluate(
         (el) => el.getBoundingClientRect().height,
@@ -158,11 +160,13 @@ for (const width of widths) {
           behavior: "instant",
         });
       });
-      await page.screenshot({
-        path: `${captureDir}/hero-transition-${width}.png`,
-        animations: "disabled",
-        style: "nextjs-portal { display: none; }",
-      });
+      if (process.env.AMSAF_CAPTURE_QA === "1") {
+        await page.screenshot({
+          path: `${captureDir}/hero-transition-${width}.png`,
+          animations: "disabled",
+          style: "nextjs-portal { display: none; }",
+        });
+      }
     }
     await list.focus();
     await expect(list).toBeFocused();
@@ -179,11 +183,13 @@ for (const width of widths) {
           cards.last().evaluate((el) => el.getBoundingClientRect().right),
         )
         .toBeLessThanOrEqual(width);
-      await section.screenshot({
-        path: `${captureDir}/mobile-last-${width}.png`,
-        animations: "disabled",
-        style: "nextjs-portal { display: none; }",
-      });
+      if (process.env.AMSAF_CAPTURE_QA === "1") {
+        await section.screenshot({
+          path: `${captureDir}/mobile-last-${width}.png`,
+          animations: "disabled",
+          style: "nextjs-portal { display: none; }",
+        });
+      }
     }
   });
 }

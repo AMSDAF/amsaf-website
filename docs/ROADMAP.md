@@ -4,7 +4,7 @@ The Claude Design prototype defines the structural direction. Visual details are
 
 ## Digital Presence checkpoint (AMSAF-040)
 
-Static composition/copy/accent and native carousel are approved and committed. The owner rejected Motion Revision 01 for imperceptibility during ordinary browsing and authorized Revision 02: expressive progressive revelation, coordinated card rhythm and recognizable feedback while preserving the approved layout and Hero. AMSAF-040 remains In progress; the owner manually reviewed and visually approved this iteration and authorized its scoped local commit. Cross-browser, physical-device and final QA remain pending. No further motion refinement, push, deployment or closure. See [Revision 02 evidence](AMSAF-040-MOTION-R02.md); earlier static/functional records retain their historical scope.
+**Done — 2026-12-08.** Static content/design, native carousel, expressive entrances, final mobile fades/directional feedback, background continuity and shared diffused desktop lighting have owner approval. Final local QA passed once: 51 Edge browser cases, eight unit tests, lint, TypeScript and production build. Existing captures/recordings were reused; no new media or unnecessary repeated manual checks. See [closure, acceptance and limitations](AMSAF-040-FINAL-QA.md). Physical-device, other-engine, real assistive-technology and sustained performance verification remain global/platform QA follow-ups. No push, deployment or unrelated section approval is implied. Earlier iteration records describe historical states.
 
 ## M1 — Structural Foundation
 

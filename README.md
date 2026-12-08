@@ -18,7 +18,7 @@ The homepage now uses the owner-approved cinematic Hero, promoted under AMSAF-01
 
 ## Digital Presence (AMSAF-040)
 
-The homepage at `/#presenca-digital` uses the owner-approved Digital Presence composition and native mobile carousel: a centered introduction, four flat argument cards, a 2x2 tablet grid and a horizontal mobile track with synchronized segments/counter, keyboard navigation, accessible feedback and resize support. The final card titles include “Mostre seu valor.” and “Gere oportunidades.”; “percebida.” retains the existing blue accent. Descriptions, visual tokens and the approved Hero are unchanged. AMSAF-040 stays In progress for entrance/scroll animation definition and final QA; no publication is authorized. See the [static implementation](docs/AMSAF-040-CARDS.md) and [approved carousel verification](docs/AMSAF-040-CAROUSEL.md).
+**AMSAF-040 is Done (2026-12-08).** The owner-approved section at `/#presenca-digital` includes final copy/accent, four desktop cards, tablet grid, accessible native mobile carousel, progressive entrances, overlapping mobile indicator/counter fades, backward-aware indicator feedback and stationary shared desktop lighting. Background continuity preserves the Hero; reduced motion and no-JS content remain supported. Final local QA passed 51 Edge browser cases, eight unit tests, lint, typecheck and production build. See [final QA, reused evidence and platform limitations](docs/AMSAF-040-FINAL-QA.md). No publication is authorized.
 
 ## Local development
 

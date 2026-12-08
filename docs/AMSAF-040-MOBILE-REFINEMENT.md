@@ -1,5 +1,7 @@
 # AMSAF-040 — Approved mobile motion refinement
 
+**Final closure — 2026-12-08:** AMSAF-040 is Done after owner approval and the [complete final local QA](AMSAF-040-FINAL-QA.md). Earlier pending/commit restrictions in this stage record are historical; platform limitations remain explicit.
+
 **Baseline:** approved Motion Revision 02, `e51e228fbf8ff33d8011693cd13097ae4bd8f373`. The owner approved the final overlapping fades and authorized the scoped local commit. AMSAF-040 remains **In progress** until final QA. No push, deployment or closure is authorized.
 
 ## Approved behavior
@@ -20,4 +22,4 @@ Reused the existing installer, observer, client boundary and interruption handli
 - The sequential-controls revision passed two focused browser checks (once-only ordered entrance/keyboard navigation and reduced motion), scoped lint/type and whitespace. After the owner's final softness request, the updated 420ms overlapping-fade entrance/keyboard-navigation case passed again; whitespace passed. No new recordings, screenshots or full E2E matrix were generated for these timing refinements. No application change was made during commit preparation.
 - Earlier compact normal/reduced recordings and independent **ship for focused owner review** verdict remain local in ignored `.impeccable/review/presence-mobile-refinement/`. They document the card/peek entrance and preceding collective controls entrance, not the final sequential fade. Owner visual approval covers the final refinement. Scratch capture frames are not committed QA artifacts.
 
-Physical iOS/Android, Safari/Firefox, real assistive technology and sustained low-end frame pacing remain unverified. Local Edge evidence is not cross-browser or frame-rate certification. Final QA remains pending.
+Physical iOS/Android, Safari/Firefox, real assistive technology and sustained low-end frame pacing remain unverified. Local Edge evidence is not cross-browser or frame-rate certification. Final local QA and closure are recorded in [the final report](AMSAF-040-FINAL-QA.md); platform limitations remain unverified.

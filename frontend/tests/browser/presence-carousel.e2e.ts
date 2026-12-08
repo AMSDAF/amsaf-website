@@ -129,11 +129,13 @@ test("native scrolling synchronizes, snaps and preserves the active card through
       await page.evaluate(() => matchMedia("(orientation: landscape)").matches),
     ).toBe(viewport.width > viewport.height);
     if (viewport.width === 667 && viewport.height === 375) {
-      await page.screenshot({
-        path: "../docs/qa/amsaf-040-motion-r02-2026-12-07/orientation-667x375.png",
-        animations: "disabled",
-        style: "nextjs-portal { display: none; }",
-      });
+      if (process.env.AMSAF_CAPTURE_QA === "1") {
+        await page.screenshot({
+          path: "../docs/qa/amsaf-040-motion-r02-2026-12-07/orientation-667x375.png",
+          animations: "disabled",
+          style: "nextjs-portal { display: none; }",
+        });
+      }
       await expectPosition(page, track, 2);
     }
   }

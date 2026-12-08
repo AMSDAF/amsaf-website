@@ -391,6 +391,12 @@ The owner rejected Revision 01 as practically imperceptible. The current directi
 
 Stationary hover visibly brightens the neutral surface/frame and numeric marker over 300ms, without lift, cursor or link treatment. Native active-segment changes grow from 20% to full width over 480ms with a 300ms color handoff. Reduced motion removes all spatial entrance/fill/pulse while retaining 80ms color feedback. Default/no-JS/failure states remain complete. Use actual normal-speed recordings to judge stage separation, rhythm and expressiveness; test success and internal review never replace owner visual approval. See [approved Revision 02 evidence](AMSAF-040-MOTION-R02.md). The owner manually reviewed and visually approved the implementation and authorized its scoped local commit. Keep AMSAF-040 In progress until cross-browser, physical-device and final QA. No further motion refinement, push or deployment.
 
+### Digital Presence — final approved contract and closure
+
+**Done (2026-12-08).** The final owner-approved section preserves the four-card layout, typography, content, blue accent and stationary hover. Mobile reveals the track/peek, then the four whole indicator bars and current/slash/total through overlapping 420ms fades; native navigation never replays entrance, and backward indicator travel mirrors only its origin. The section background continues the existing Hero light and blends into canvas. Desktop lighting is one fixed neutral field behind the group, with 16s opacity variation, resting intervals, gradual transparency and 18px diffusion; cards remain stationary. It starts after entrance and pauses offscreen/when hidden; tablet/mobile and reduced motion retain their existing behavior. Individual card lighting and floating experiments were rejected and are absent from the approved implementation.
+
+[Final local QA](AMSAF-040-FINAL-QA.md) passed 51 Edge browser cases, eight unit tests, lint/type/build. Existing visual evidence and owner approvals are reused. Physical devices, other engines, real assistive technology and sustained performance remain explicit limitations; no global visual approval or publication is inferred. Earlier stage-level pending restrictions are historical.
+
 ## Further exploration
 
 | Area | Status |

@@ -1,6 +1,8 @@
 # AMSAF-040 — Motion Revision 02
 
-**Status:** Motion Revision 02 manually reviewed and visually approved; scoped local commit authorized. AMSAF-040 stays In progress until final QA. Static `cdb702e` and carousel `7265ba1` remain preserved. No further motion refinement, push, deployment or closure.
+**Final closure — 2026-12-08:** AMSAF-040 is Done. This R02 record and its media are historical evidence; final mobile/lighting approvals, local verification and remaining platform limitations are in [the final report](AMSAF-040-FINAL-QA.md).
+
+**Status at the R02 handoff (historical):** Motion Revision 02 manually reviewed and visually approved; scoped local commit authorized. AMSAF-040 stays In progress until final QA. Static `cdb702e` and carousel `7265ba1` remain preserved. No further motion refinement, push, deployment or closure.
 
 ## Why the previous direction was replaced
 
