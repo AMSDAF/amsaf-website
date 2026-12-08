@@ -31,7 +31,14 @@ export function installPresenceMotion(
       ? [cards]
       : [cards.slice(0, 2), cards.slice(2)]
     : [];
-  const targets = [introductionTarget, ...groups.map((group) => group[0])];
+  const mobilePosition = !grid
+    ? section.querySelector<HTMLElement>(".digital-presence-position")
+    : null;
+  const targets = [
+    introductionTarget,
+    ...groups.map((group) => group[0]),
+    ...(!grid ? [track, ...(mobilePosition ? [mobilePosition] : [])] : []),
+  ];
   const eligible = new Set<HTMLElement>();
   const played = new Set<HTMLElement>();
   let hasScrolled = false;
@@ -39,6 +46,7 @@ export function installPresenceMotion(
   const animations = new Set<Animation>();
   let retired = false;
   let headingStarted: number | undefined;
+  let mobileTrackStarted: number | undefined;
   let observer: IntersectionObserver | undefined;
   const prepare = (
     target: HTMLElement,
@@ -194,6 +202,37 @@ export function installPresenceMotion(
             ),
           ),
         );
+        const mobileTrack = !grid
+          ? prepare(
+              track,
+              [
+                {
+                  opacity: 0,
+                  transform: "translateY(40px)",
+                  clipPath: "inset(0 0 30% 0)",
+                },
+                { opacity: 1, transform: "none", clipPath: "inset(0 0 0 0)" },
+              ],
+              900,
+              0,
+              "presence-mobile-track",
+            )
+          : null;
+        // Whole bars appear in reading order, then current / total; no horizontal growth.
+        const mobileControls = Array.from(
+          mobilePosition?.querySelectorAll<HTMLElement>(
+            ".digital-presence-segments > span, [data-presence-counter-part]",
+          ) ?? [],
+        ).map((part, index) => ({
+          delay: index < 4 ? index * 180 : 760 + (index - 4) * 180,
+          animation: prepare(
+            part,
+            [{ opacity: 0 }, { opacity: 1 }],
+            420,
+            0,
+            `presence-mobile-control-${index + 1}`,
+          ),
+        }));
         begin = (target) => {
           if (retired || played.has(target)) return;
           played.add(target);
@@ -202,6 +241,27 @@ export function installPresenceMotion(
             if (target === introductionTarget) {
               headingStarted = performance.now();
               introduction.forEach((animation) => animation.play());
+            } else if (target === track && mobileTrack) {
+              const now = performance.now();
+              const delay = Math.max(
+                0,
+                (headingStarted ?? now - 650) + 650 - now,
+              );
+              mobileTrackStarted = now + delay;
+              mobileTrack.effect?.updateTiming({ delay });
+              mobileTrack.play();
+            } else if (target === mobilePosition && mobileControls.length) {
+              const now = performance.now();
+              const delay = Math.max(
+                0,
+                (mobileTrackStarted ?? now - 600) + 600 - now,
+              );
+              mobileControls.forEach((part) => {
+                part.animation.effect?.updateTiming({
+                  delay: delay + part.delay,
+                });
+                part.animation.play();
+              });
             } else {
               const row = groups.findIndex((group) => group[0] === target);
               headingStarted ??= performance.now() - 650;
@@ -233,8 +293,7 @@ export function installPresenceMotion(
             threshold: 0.15,
           },
         );
-        observer.observe(introductionTarget);
-        groups.forEach((group) => observer?.observe(group[0]));
+        targets.forEach((target) => observer?.observe(target));
       } catch {
         // A failed enhancement always restores the complete server-rendered content.
         settle();

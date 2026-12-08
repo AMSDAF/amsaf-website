@@ -10,7 +10,10 @@ interface PresenceCarouselProps {
 
 export function PresenceCarousel({ children, titles }: PresenceCarouselProps) {
   const trackRef = useRef<HTMLUListElement>(null);
-  const [activeIndex, setActiveIndex] = useState(0);
+  const [{ activeIndex, direction }, setPosition] = useState({
+    activeIndex: 0,
+    direction: "forward",
+  });
   const [announcement, setAnnouncement] = useState("");
 
   useEffect(() => {
@@ -75,7 +78,7 @@ export function PresenceCarousel({ children, titles }: PresenceCarouselProps) {
             "ArrowLeft ArrowRight Home End",
           );
           track.scrollTo({ left: offsets()[retained], behavior: "instant" });
-          setActiveIndex(retained);
+          setPosition((previous) => ({ ...previous, activeIndex: retained }));
         }
         if (!mobile.matches) track.removeAttribute("aria-keyshortcuts");
         announced = retained;
@@ -89,8 +92,13 @@ export function PresenceCarousel({ children, titles }: PresenceCarouselProps) {
         resize();
         return;
       }
-      active = nearest();
-      setActiveIndex(active);
+      const next = nearest();
+      if (next !== active) {
+        // Actual active-card transitions, never keyboard intent or gesture jitter.
+        const direction = next > active ? "forward" : "backward";
+        active = next;
+        setPosition({ activeIndex: next, direction });
+      }
     };
     const settle = () => {
       clearTimeout(settleTimer);
@@ -166,7 +174,7 @@ export function PresenceCarousel({ children, titles }: PresenceCarouselProps) {
         );
         active = nearest();
         announced = active;
-        setActiveIndex(active);
+        setPosition((previous) => ({ ...previous, activeIndex: active }));
       }
     });
     const observer = new ResizeObserver(resize);
@@ -215,7 +223,11 @@ export function PresenceCarousel({ children, titles }: PresenceCarouselProps) {
         Em telas pequenas, role horizontalmente ou use as setas do teclado para
         ler os quatro argumentos.
       </p>
-      <div aria-hidden="true" className="digital-presence-position">
+      <div
+        aria-hidden="true"
+        className="digital-presence-position"
+        data-navigation-direction={direction}
+      >
         <div className="digital-presence-segments">
           {titles.map((title, index) => (
             <span
@@ -225,7 +237,13 @@ export function PresenceCarousel({ children, titles }: PresenceCarouselProps) {
           ))}
         </div>
         <span className="shrink-0 font-mono text-label text-content-subtle">
-          {`${String(activeIndex + 1).padStart(2, "0")} / ${String(titles.length).padStart(2, "0")}`}
+          <span data-presence-counter-part>
+            {String(activeIndex + 1).padStart(2, "0")}
+          </span>{" "}
+          <span data-presence-counter-part>/</span>{" "}
+          <span data-presence-counter-part>
+            {String(titles.length).padStart(2, "0")}
+          </span>
         </span>
       </div>
       <p
