@@ -1,7 +1,16 @@
 .hero-experiment-page {
   background:
-    radial-gradient(ellipse at 9% 16%, #1b1b1b 0, transparent 39%),
-    radial-gradient(ellipse at 92% 83%, #161616 0, transparent 42%), #060606;
+    radial-gradient(
+      ellipse at 9% 16%,
+      color-mix(in srgb, var(--color-accent) 24%, #060606) 0,
+      transparent 39%
+    ),
+    radial-gradient(
+      ellipse at 92% 83%,
+      color-mix(in srgb, var(--color-accent) 18%, #060606) 0,
+      transparent 42%
+    ),
+    #060606;
 
   background-size: 100% var(--hero-background-height, 100svh);
   background-repeat: no-repeat;

@@ -1,13 +1,13 @@
 .digital-presence {
   padding-block: clamp(4rem, 2.5rem + 5vw, 6rem);
-  /* Continue the Hero's lower light at its existing scale, without changing the Hero.
+  /* Continue the Hero's lower blue light at its existing scale.
      Its farthest-corner ellipse has radii 92%/83% times sqrt(2);
      its center sits 17% of the Hero height above this section's boundary. */
   background:
     radial-gradient(
       ellipse 130.1076% calc(var(--hero-background-height, 100svh) * 1.1738) at
         92% calc(var(--hero-background-height, 100svh) * -0.17),
-      #161616 0,
+      color-mix(in srgb, var(--color-accent) 18%, #060606) 0,
       transparent 42%
     ),
     linear-gradient(180deg, #060606 0%, var(--color-canvas) 72%);
@@ -181,10 +181,10 @@
     pointer-events: none;
     background: radial-gradient(
       ellipse 65% 70% at 50% 50%,
-      color-mix(in srgb, var(--color-content) 12%, transparent) 0%,
-      color-mix(in srgb, var(--color-content) 10%, transparent) 18%,
-      color-mix(in srgb, var(--color-content) 6%, transparent) 40%,
-      color-mix(in srgb, var(--color-content) 2%, transparent) 62%,
+      color-mix(in srgb, var(--color-accent) 28%, transparent) 0%,
+      color-mix(in srgb, var(--color-accent) 22%, transparent) 18%,
+      color-mix(in srgb, var(--color-accent) 11%, transparent) 40%,
+      color-mix(in srgb, var(--color-accent) 3%, transparent) 62%,
       transparent 88%
     );
     filter: blur(18px);
