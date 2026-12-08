@@ -1,0 +1,95 @@
+{
+  "1440": {
+    "card1_20pct_ms": 1446,
+    "card1_80pct_ms": 1725,
+    "card2_20pct_ms": 1646,
+    "card2_80pct_ms": 1928,
+    "card3_20pct_ms": 1848,
+    "card3_80pct_ms": 2117,
+    "card4_20pct_ms": 2042,
+    "card4_80pct_ms": 2326,
+    "accent_80pct_ms": 1556,
+    "paragraph_80pct_ms": 1375,
+    "final": {
+      "ms": 4001.5,
+      "scrollY": 1048,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "longTasks": [],
+    "shifts": []
+  },
+  "820": {
+    "card1_20pct_ms": 1222,
+    "card1_80pct_ms": 1510,
+    "card2_20pct_ms": 1425,
+    "card2_80pct_ms": 1707,
+    "card3_20pct_ms": 1665,
+    "card3_80pct_ms": 1949,
+    "card4_20pct_ms": 1870,
+    "card4_80pct_ms": 2150,
+    "accent_80pct_ms": 1331,
+    "paragraph_80pct_ms": 1156,
+    "final": {
+      "ms": 3997.900000035763,
+      "scrollY": 961,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "longTasks": [],
+    "shifts": []
+  },
+  "375": {
+    "card1_20pct_ms": 1,
+    "card1_80pct_ms": 1,
+    "card2_20pct_ms": 1,
+    "card2_80pct_ms": 1,
+    "card3_20pct_ms": 1,
+    "card3_80pct_ms": 1,
+    "card4_20pct_ms": 1,
+    "card4_80pct_ms": 1,
+    "accent_80pct_ms": 1051,
+    "paragraph_80pct_ms": 877,
+    "final": {
+      "ms": 4001.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "longTasks": [],
+    "shifts": []
+  }
+}

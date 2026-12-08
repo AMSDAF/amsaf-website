@@ -1,0 +1,45 @@
+{
+  "revision": "Motion Revision 02",
+  "baseline": "7265ba1",
+  "revisionApplicationChanges": [
+    "frontend/src\\app\\(home)\\_components\\presence-motion.ts",
+    "frontend/src\\app\\(home)\\_components\\digital-presence.css"
+  ],
+  "applicationChangesSinceApprovedCarousel": [
+    "frontend/src\\app\\(home)\\_components\\presence-carousel.tsx",
+    "frontend/src\\app\\(home)\\_components\\digital-presence.css"
+  ],
+  "newApplicationFile": "frontend/src/app/(home)/_components/presence-motion.ts",
+  "heroAndUnrelatedSourcePreserved": true,
+  "checks": {
+    "viewports": [
+      320,
+      375,
+      768,
+      820,
+      912,
+      1024,
+      1280,
+      1440
+    ],
+    "staticPixelsIdentical": true,
+    "productionBrowserCasesPassed": 40,
+    "correctedObserverFixtureRetestPassed": 1,
+    "heroDevelopmentCasesPassed": 3,
+    "distinctBrowserCasesCovered": 44,
+    "unitTestsPassed": 8,
+    "lint": "passed",
+    "typecheck": "passed",
+    "build": "passed",
+    "scopedFormatting": "passed",
+    "whitespace": "passed"
+  },
+  "motionReview": "ship for owner review only; perceptibility/rhythm/expressiveness supported by timestamped actual recordings, not owner approval or smoothness certification",
+  "limitations": [
+    "Physical devices and other engines unverified",
+    "Variable frame pacing in local headless measurements",
+    "Independent review did not continuously play MP4s; assessed actual timed frames/reports"
+  ],
+  "status": "In progress until final QA; owner-approved motion and scoped local commit authorized; no further refinement, push or deployment",
+  "ownerVisualApproval": true
+}

@@ -83,3 +83,56 @@
     padding: 1.25rem;
   }
 }
+
+/* Reading focus changes material, never the informational card's position. */
+@media (hover: hover) and (pointer: fine) and (width >= 48rem) {
+  .digital-presence-card {
+    transition:
+      border-color 300ms ease,
+      background-color 300ms ease;
+  }
+  .digital-presence-card > span {
+    transition: color 300ms ease;
+  }
+  .digital-presence-card:hover {
+    border-color: color-mix(
+      in srgb,
+      var(--color-content-muted) 45%,
+      var(--color-border)
+    );
+    background-color: var(--color-border);
+  }
+  .digital-presence-card:hover > span {
+    color: var(--color-content);
+  }
+}
+
+.digital-presence-segments > span {
+  transition: background-color 300ms ease;
+  transform-origin: left center;
+}
+.digital-presence-arguments[aria-keyshortcuts]
+  ~ .digital-presence-position
+  .bg-accent {
+  animation: presence-segment-arrival 480ms cubic-bezier(0.38, 0, 0.28, 1);
+}
+@keyframes presence-segment-arrival {
+  from {
+    transform: scaleX(0.2);
+  }
+  to {
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .digital-presence-card,
+  .digital-presence-card > span,
+  .digital-presence-segments > span {
+    transition-duration: 80ms;
+  }
+  .digital-presence-arguments[aria-keyshortcuts]
+    ~ .digital-presence-position
+    .bg-accent {
+    animation: none;
+  }
+}

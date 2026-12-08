@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { installPresenceMotion } from "./presence-motion";
 
 interface PresenceCarouselProps {
   children: ReactNode;
@@ -191,6 +192,12 @@ export function PresenceCarousel({ children, titles }: PresenceCarouselProps) {
       cancelAnimationFrame(resizeFrame);
     };
   }, [titles]);
+
+  useEffect(() => {
+    const track = trackRef.current;
+    const section = track?.closest<HTMLElement>(".digital-presence");
+    if (track && section) return installPresenceMotion(section, track);
+  }, []);
 
   return (
     <>

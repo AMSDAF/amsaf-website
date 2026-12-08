@@ -1,0 +1,8111 @@
+{
+  "method": "Actual unpaused production page, four native vertical wheel strokes /220ms, ending with introduction at120px for reading, CDP compositor screencast timestamps preserved. No QA clock pausing/scrubbing/slowing or screenshot calls during entrance; application preparation remains native.",
+  "wheelDelta": 157.28125,
+  "samples": [
+    {
+      "ms": 1.399999976158142,
+      "scrollY": 0,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(0% -4% 100%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 32)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 12.5,
+      "scrollY": 0,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(0% -4% 100%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 32)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 19.600000023841858,
+      "scrollY": 0,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(0% -4% 100%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 32)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 28.80000001192093,
+      "scrollY": 0,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(0% -4% 100%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 32)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 35,
+      "scrollY": 0,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(0% -4% 100%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 32)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 48.39999997615814,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(0% -4% 100%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 32)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 69.39999997615814,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(0% -4% 100%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 32)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 78.30000001192093,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.00162905% -4% 99.984%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 31.9957)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 85.5,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.00637535% -4% 99.9373%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 31.983)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 102.5,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.0261795% -4% 99.7426%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 31.9302)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 109.89999997615814,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.0419608% -4% 99.5874%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 31.8881)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 118.10000002384186,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.0612219% -4% 99.398%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 31.8367)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 185.19999998807907,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.374175% -4% 96.3206%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 31.0022)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 193.60000002384186,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.434557% -4% 95.7269%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 30.8412)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 202.10000002384186,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.50119% -4% 95.0716%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 30.6635)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 209.89999997615814,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.573567% -4% 94.3599%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 30.4705)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 218.30000001192093,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.652863% -4% 93.5802%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 30.259)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 226.80000001192093,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.737385% -4% 92.749%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 30.0336)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 235.60000002384186,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.829364% -4% 91.8446%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 29.7884)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 243.60000002384186,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-0.926791% -4% 90.8866%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 29.5286)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 252.89999997615814,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-1.03089% -4% 89.8629%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 29.251)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 260.39999997615814,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-1.14182% -4% 88.7721%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 28.9551)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 268.80000001192093,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-1.26118% -4% 87.5984%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 28.6369)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 276.60000002384186,
+      "scrollY": 157,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-1.38622% -4% 86.3688%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 28.3034)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 286,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-1.52006% -4% 85.0528%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 27.9465)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 293.30000001192093,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-1.65953% -4% 83.6813%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 27.5746)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 301.89999997615814,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-1.80619% -4% 82.2391%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 27.1835)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 310.10000002384186,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-1.95999% -4% 80.7268%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 26.7734)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 318.19999998807907,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-2.12081% -4% 79.1454%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 26.3445)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 326.60000002384186,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-2.29054% -4% 77.4763%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 25.8919)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 335,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-2.46705% -4% 75.7406%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 25.4212)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 343.19999998807907,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-2.64781% -4% 73.9632%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 24.9392)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 351.19999998807907,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-2.83449% -4% 72.1275%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 24.4414)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 360.30000001192093,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-3.03135% -4% 70.1917%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 23.9164)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 368.30000001192093,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-3.2238% -4% 68.2993%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 23.4032)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 377.19999998807907,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-3.43024% -4% 66.2693%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 22.8527)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 385.10000002384186,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-3.63315% -4% 64.274%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 22.3116)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 393.30000001192093,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-3.84416% -4% 62.1991%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 21.7489)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 401.60000002384186,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-4.05764% -4% 60.0998%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 21.1796)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 410.30000001192093,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-4.27031% -4% 58.0087%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 20.6125)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 418.69999998807907,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-4.48913% -4% 55.8568%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 20.029)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 426.69999998807907,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-4.69797% -4% 53.8033%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 19.4721)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 435.19999998807907,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-4.91676% -4% 51.6518%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 18.8886)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.000158432",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 443.5,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-5.12943% -4% 49.5606%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 18.3215)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.00082387",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 452,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-5.338% -4% 47.5097%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 17.7653)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.00201631",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 460.39999997615814,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-5.54955% -4% 45.4294%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 17.2012)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.00381859",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 468.60000002384186,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-5.75849% -4% 43.3748%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 16.644)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.0062403",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 476.89999997615814,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-5.95952% -4% 41.3981%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 16.1079)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.00923417",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 486,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-6.16208% -4% 39.4062%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 15.5678)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.0129812",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 493.39999997615814,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-6.35857% -4% 37.4741%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 15.0438)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.0173962",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 501.80000001192093,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-6.55347% -4% 35.5575%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 14.5241)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.0226245",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 510.60000002384186,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-6.74194% -4% 33.7043%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 14.0215)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.0285815",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 518.8000000119209,
+      "scrollY": 315,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-6.92616% -4% 31.8928%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 13.5302)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.0353658",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 529.6999999880791,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-7.10602% -4% 30.1242%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 13.0506)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.0430193",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 535.1000000238419,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-7.2856% -4% 28.3582%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 12.5717)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.0518022",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 543.5,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-7.45642% -4% 26.6785%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 12.1162)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.0613442",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 551.8999999761581,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-7.62273% -4% 25.0432%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 11.6727)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.0718818",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 560.1999999880791,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-7.78452% -4% 23.4522%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 11.2413)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.0834537",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 568,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-7.9437% -4% 21.887%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 10.8168)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.0962538",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 576.8999999761581,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-8.0965% -4% 20.3844%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 10.4093)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.110007",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 585.3999999761581,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-8.24315% -4% 18.9423%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 10.0183)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.124694",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 594.6999999880791,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-8.38899% -4% 17.5083%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 9.62936)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.140885",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 601.6999999880791,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-8.53047% -4% 16.1171%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 9.25209)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.158234",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 610.8999999761581,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-8.66605% -4% 14.7838%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 8.89052)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.176497",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 618.3000000119209,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-8.79755% -4% 13.4908%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 8.53988)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.19584",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 626.8999999761581,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-8.92503% -4% 12.2372%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 8.19992)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.216209",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 635,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-9.05006% -4% 11.0077%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 7.8665)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.237791",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 643.3000000119209,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-9.16976% -4% 9.83068%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 7.5473)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.259978",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 652,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-9.28848% -4% 8.66328%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 7.23072)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.283467",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 660.3000000119209,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-9.3994% -4% 7.5726%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.93494)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.306732",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 668.3999999761581,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-9.50815% -4% 6.50323%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.64494)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.330743",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 677,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-9.6147% -4% 5.45549%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.36081)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.355363",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 686.3000000119209,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-9.71781% -4% 4.44157%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.08585)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.38015",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 693.5,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-9.8164% -4% 3.47204%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 5.82293)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.404655",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 702,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-9.91182% -4% 2.53376%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 5.56848)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.429034",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 710.1000000238419,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.0052% -4% 1.61515%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 5.31936)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.45345",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 719,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.0945% -4% 0.737234%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 5.08128)"
+      },
+      "accentOpacity": "0",
+      "paragraphOpacity": "0.477208",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 727,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.1809% -4% -0.111891%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 4.85101)"
+      },
+      "accentOpacity": "0.000322836",
+      "paragraphOpacity": "0.500508",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 743.6000000238419,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.3461% -4% -1.73627%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 4.4105)"
+      },
+      "accentOpacity": "0.00307917",
+      "paragraphOpacity": "0.545704",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 751.6999999880791,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.4241% -4% -2.50329%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 4.2025)"
+      },
+      "accentOpacity": "0.00556258",
+      "paragraphOpacity": "0.567221",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 760.1999999880791,
+      "scrollY": 472,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.4994% -4% -3.24452%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 4.00149)"
+      },
+      "accentOpacity": "0.00883243",
+      "paragraphOpacity": "0.588062",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 770.1999999880791,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.5731% -4% -3.9691%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 3.80499)"
+      },
+      "accentOpacity": "0.0129807",
+      "paragraphOpacity": "0.608446",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 776.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.6434% -4% -4.66046%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 3.6175)"
+      },
+      "accentOpacity": "0.0179486",
+      "paragraphOpacity": "0.627875",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 785.1999999880791,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.7121% -4% -5.33593%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 3.43432)"
+      },
+      "accentOpacity": "0.0238981",
+      "paragraphOpacity": "0.646814",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 793.6999999880791,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.7769% -4% -5.97242%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 3.26172)"
+      },
+      "accentOpacity": "0.0306431",
+      "paragraphOpacity": "0.664603",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 801.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.8408% -4% -6.60159%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 3.09109)"
+      },
+      "accentOpacity": "0.0385582",
+      "paragraphOpacity": "0.682119",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 810.3999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.9018% -4% -7.20115%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.9285)"
+      },
+      "accentOpacity": "0.0474256",
+      "paragraphOpacity": "0.698735",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 818.3000000119209,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-10.9606% -4% -7.77929%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.77172)"
+      },
+      "accentOpacity": "0.0573813",
+      "paragraphOpacity": "0.71468",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 826.6999999880791,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.0179% -4% -8.34313%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.61881)"
+      },
+      "accentOpacity": "0.068615",
+      "paragraphOpacity": "0.730151",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 834.8000000119209,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.0725% -4% -8.87979%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.47328)"
+      },
+      "accentOpacity": "0.0809094",
+      "paragraphOpacity": "0.744798",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 843.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.1251% -4% -9.39661%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.33312)"
+      },
+      "accentOpacity": "0.0944406",
+      "paragraphOpacity": "0.75883",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 851.8000000119209,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.1763% -4% -9.89995%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.19662)"
+      },
+      "accentOpacity": "0.109444",
+      "paragraphOpacity": "0.772425",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 860.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.2249% -4% -10.3783%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.0669)"
+      },
+      "accentOpacity": "0.12561",
+      "paragraphOpacity": "0.78528",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 868.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.2733% -4% -10.8545%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 1.93775)"
+      },
+      "accentOpacity": "0.143813",
+      "paragraphOpacity": "0.798014",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 876.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.3172% -4% -11.2854%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 1.8209)"
+      },
+      "accentOpacity": "0.162349",
+      "paragraphOpacity": "0.809484",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 885.3000000119209,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.3608% -4% -11.7147%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 1.7045)"
+      },
+      "accentOpacity": "0.183031",
+      "paragraphOpacity": "0.820859",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 893.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.4017% -4% -12.1167%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 1.59546)"
+      },
+      "accentOpacity": "0.204677",
+      "paragraphOpacity": "0.831474",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 901.8000000119209,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.4423% -4% -12.5163%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 1.48711)"
+      },
+      "accentOpacity": "0.22865",
+      "paragraphOpacity": "0.841985",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 910.3000000119209,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.4803% -4% -12.8899%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 1.38579)"
+      },
+      "accentOpacity": "0.253569",
+      "paragraphOpacity": "0.851783",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 919.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.5167% -4% -13.2476%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 1.2888)"
+      },
+      "accentOpacity": "0.279964",
+      "paragraphOpacity": "0.861138",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 926.6999999880791,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.5515% -4% -13.5896%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 1.19604)"
+      },
+      "accentOpacity": "0.307806",
+      "paragraphOpacity": "0.870067",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 935.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.5851% -4% -13.9203%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 1.10637)"
+      },
+      "accentOpacity": "0.337403",
+      "paragraphOpacity": "0.878684",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 943.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.6168% -4% -14.232%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 1.02184)"
+      },
+      "accentOpacity": "0.367979",
+      "paragraphOpacity": "0.886801",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 951.8000000119209,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.647% -4% -14.5291%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.94126)"
+      },
+      "accentOpacity": "0.399783",
+      "paragraphOpacity": "0.894536",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 959.8999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.6761% -4% -14.8153%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.863651)"
+      },
+      "accentOpacity": "0.433104",
+      "paragraphOpacity": "0.90199",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 968.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.7038% -4% -15.0872%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.78992)"
+      },
+      "accentOpacity": "0.467426",
+      "paragraphOpacity": "0.90908",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 976.6999999880791,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.7297% -4% -15.3421%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.720793)"
+      },
+      "accentOpacity": "0.502168",
+      "paragraphOpacity": "0.915742",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 985.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.754% -4% -15.5808%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.656059)"
+      },
+      "accentOpacity": "0.537138",
+      "paragraphOpacity": "0.921999",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 993.8999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.7775% -4% -15.8121%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.593339)"
+      },
+      "accentOpacity": "0.573451",
+      "paragraphOpacity": "0.928085",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1001.8000000119209,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.7997% -4% -16.0302%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.534181)"
+      },
+      "accentOpacity": "0.610077",
+      "paragraphOpacity": "0.933856",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1010,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.8203% -4% -16.2331%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.479153)"
+      },
+      "accentOpacity": "0.646396",
+      "paragraphOpacity": "0.939258",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1018.3999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.8397% -4% -16.4237%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.427461)"
+      },
+      "accentOpacity": "0.682672",
+      "paragraphOpacity": "0.944372",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1026.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.8579% -4% -16.6023%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.379039)"
+      },
+      "accentOpacity": "0.718747",
+      "paragraphOpacity": "0.949208",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1034.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.8752% -4% -16.7729%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.332771)"
+      },
+      "accentOpacity": "0.755331",
+      "paragraphOpacity": "0.95388",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1043.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.8908% -4% -16.926%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.291258)"
+      },
+      "accentOpacity": "0.790149",
+      "paragraphOpacity": "0.958128",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1051.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9057% -4% -17.073%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.251399)"
+      },
+      "accentOpacity": "0.825633",
+      "paragraphOpacity": "0.962271",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1059.8999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9189% -4% -17.2022%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.216363)"
+      },
+      "accentOpacity": "0.858779",
+      "paragraphOpacity": "0.965979",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1067.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9314% -4% -17.3251%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.183011)"
+      },
+      "accentOpacity": "0.892388",
+      "paragraphOpacity": "0.969586",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1076.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9426% -4% -17.4359%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.15298)"
+      },
+      "accentOpacity": "0.924771",
+      "paragraphOpacity": "0.972918",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1084.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9531% -4% -17.5384%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.125182)"
+      },
+      "accentOpacity": "0.957035",
+      "paragraphOpacity": "0.976098",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1092.8999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.962% -4% -17.626%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.101423)"
+      },
+      "accentOpacity": "0.986902",
+      "paragraphOpacity": "0.978916",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1101.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9703% -4% -17.7076%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0793062)"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.981657",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1109.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9773% -4% -17.7763%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0606514)"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.984098",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1118.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9835% -4% -17.8376%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0440435)"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.986423",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1126.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9885% -4% -17.8871%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0306079)"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.988473",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1134.3999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9927% -4% -17.9283%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0194314)"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.990383",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1142.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9959% -4% -17.9594%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0110021)"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.992065",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1151.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9982% -4% -17.9821%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0048648)"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.993608",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1159.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-11.9995% -4% -17.9955%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.00121166)"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.994973",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1167.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "inset(-12% -4% -18%)",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.328e-07)"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.996151",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1176.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.997176",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1185.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.998026",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1193.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.998719",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1201.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.999264",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1210.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.999657",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1218.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.999896",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1226.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "0.999997",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1234.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1243.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1251.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1259.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1267.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1276.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1284.8999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1293.3999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1301.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1309.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1317.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1326.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1334.3999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1342.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1351.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1359.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1368.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1376.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1384.8999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1393,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1401.3999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1410.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1417.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1426.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1435.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1443.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1451.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1459.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1468.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1476.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1484.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1492.8999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1501.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1509.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1517.8999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1526.3999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1534.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1543.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1551.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1559.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1568.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1576.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1585.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1592.8999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1601.3999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1609.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1618.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1626.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1634.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1643.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1651.3999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1660.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1668,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1676.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1684.8999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1692.8999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1701.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1709.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1717.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1726.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1734.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1743,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1751.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1759.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1768,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1776.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1784.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1793,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1801.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1809.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1818,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1826.3999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1834.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1842.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1851.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1860.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1867.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1876.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1884.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1893,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1901.3999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1909.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1918.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1926.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1934.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1943,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1951.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1959.6000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1968,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1976.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1984.3999999761581,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 1993.1000000238419,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2001.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2009.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2018.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2026.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2034.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2043,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2052.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2060,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2067.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2076.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2084.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2093.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2101.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2109.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2118.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2126.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2134.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2142.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2152.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2159.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2167.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2176.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2184.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2193.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2201.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2210,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2218,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2226.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2234.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2243.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2251.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2260.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2267.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2276.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2284.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2293,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2301.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2309.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2318.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2326.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2334.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2343.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2351.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2359.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2368.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2376.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2384.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2392.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2401.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2410.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2418.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2426.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2434.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2443.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2451.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2460.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2467.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2476.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2484.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2493,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2501.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2509.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2518.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2526.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2534.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2543.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2551.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2559.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2567.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2576.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2585.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2593.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2602.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2609.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2618.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2626.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2634.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2643.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2651.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2660,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2668.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2676.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2685.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2692.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2701.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2709.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2718.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2726.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2734.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2743,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2751.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2760.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2767.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2776.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2784.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2793.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2801.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2809.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2818,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2826.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2834.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2843.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2851.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2859.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2868.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2876.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2884.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2893.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2901.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2910,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2918.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2926.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2934.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2943.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2951.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2960.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2968.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2976.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2984.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 2993.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3001.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3009.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3018,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3026.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3034.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3043.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3051.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3059.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3068.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3076.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3084.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3093.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3101.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3110.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3118.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3126.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3135.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3143.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3152,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3160.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3168,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3176.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3184.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3193.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3201.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3209.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3218.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3226.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3234.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3243.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3251.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3259.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3268.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3276.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3284.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3293.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3301.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3309.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3318.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3326.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3335.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3343.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3351.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3359.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3368.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3376.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3384.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3393.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3401.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3409.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3418.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3426.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3435.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3444.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3451.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3459.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3468.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3476.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3485,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3493.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3501.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3509.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3519,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3526.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3534.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3543.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3551.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3560,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3568.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3576.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3584.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3593.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3601.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3610,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3618.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3627.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3635,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3643.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3651.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3659.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3668.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3676.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3684.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3693.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3701.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3710,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3718.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3726.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3734.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3743.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3751.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3759.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3768.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3776.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3785.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3793.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3801.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3809.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3818.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3826.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3834.800000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3843.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3851.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3859.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3868.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3876.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3885.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3893.300000011921,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3901.600000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3909.899999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3918.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3926.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3935.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3943.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3951.5,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3960.100000023842,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3968.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3976.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3985.399999976158,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 3993.199999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "ms": 4001.699999988079,
+      "scrollY": 629,
+      "heading": {
+        "opacity": "1",
+        "clip": "none",
+        "transform": "none"
+      },
+      "accentOpacity": "1",
+      "paragraphOpacity": "1",
+      "cards": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  ],
+  "shifts": [],
+  "longTasks": [],
+  "start": 3724,
+  "animations": [
+    {
+      "id": "presence-heading",
+      "startTime": 3791.3169999956153,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1100,
+        "easing": "cubic-bezier(0.38, 0, 0.28, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "frames": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "translateY(32px)",
+          "clipPath": "inset(0px -4% 100%)",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "none",
+          "clipPath": "inset(-12% -4% -18%)",
+          "computedOffset": 1
+        }
+      ],
+      "state": "finished"
+    },
+    {
+      "id": "presence-accent",
+      "startTime": 3791.3169999956153,
+      "timing": {
+        "delay": 650,
+        "direction": "normal",
+        "duration": 900,
+        "easing": "cubic-bezier(0.38, 0, 0.28, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "frames": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "color": "rgb(110, 152, 255)",
+          "opacity": "0",
+          "computedOffset": 0
+        },
+        {
+          "offset": 0.6,
+          "easing": "linear",
+          "composite": "auto",
+          "color": "rgb(110, 152, 255)",
+          "opacity": "1",
+          "computedOffset": 0.6
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "color": "rgb(57, 115, 255)",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ],
+      "state": "finished"
+    },
+    {
+      "id": "presence-paragraph",
+      "startTime": 3791.3169999956153,
+      "timing": {
+        "delay": 360,
+        "direction": "normal",
+        "duration": 800,
+        "easing": "cubic-bezier(0.38, 0, 0.28, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "frames": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "translateY(20px)",
+          "clipPath": "inset(0px 0px 100%)",
+          "opacity": "0",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "none",
+          "clipPath": "inset(-10% 0px -15%)",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ],
+      "state": "finished"
+    }
+  ],
+  "overflow": false
+}

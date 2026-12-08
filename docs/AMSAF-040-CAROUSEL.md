@@ -72,3 +72,9 @@ The static visual approval remains valid. The owner explicitly approved this fun
 On 2026-12-07 the owner approved the mobile carousel implementation and requested the Conventional Commit `feat(home): implement presence carousel navigation`. The commit contains the three scoped application files, two browser test files, task-specific documentation/surface contract and 14 carousel verification captures. Shared README/architecture/backlog/design-system/roadmap/development-log files contribute only carousel-specific content; unrelated existing documentation restructuring, Impeccable setup and old explorations remain local. Existing verification results above apply to the unchanged approved application code; this approval step changes documentation only.
 
 AMSAF-040 remains In progress for entrance/scroll animation definition and final QA. No push, deployment or animation implementation is part of this commit. The functional commit can be identified through this file's Git history.
+
+## Subsequent motion authorization — 2026-12-07
+
+The owner approved and committed the functional carousel as `7265ba1`, then authorized its first motion iteration. Earlier animation restrictions in this record are historical. Native scrolling/snapping, position feedback, keyboard/touch and accessible server-rendered children remain the approved baseline. The new installer reuses this client boundary without rewriting its navigation effect. See [current motion record](AMSAF-040-MOTION.md). No new commit, push, deployment or task closure is authorized; manual motion validation is pending.
+
+The owner subsequently rejected the first motion pass as imperceptible. [Motion Revision 02](AMSAF-040-MOTION-R02.md) is now manually reviewed and visually approved; it preserves this native functional baseline. Its scoped local motion commit is authorized. Keep AMSAF-040 In progress until final QA; no further motion refinement, push, deployment or closure.

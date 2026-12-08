@@ -379,6 +379,18 @@ Reuse canvas/surface/border/content/muted/accent-text, local fonts, site-contain
 
 Functional enhancement note (2026-12-07): the owner subsequently authorized the native mobile carousel over static commit cdb702e. The visual specification above remains unchanged; “initial static indicator” describes the baseline. The current implementation synchronizes that same indicator/counter, uses native mandatory mobile snap, and adds nonvisual keyboard/live-position feedback within a narrow client boundary. The owner approved the functional enhancement and authorized its scoped local commit; entrance/scroll animations and final QA remain pending. See [functional evidence](AMSAF-040-CAROUSEL.md).
 
+### Digital Presence first motion iteration — rejected
+
+The 2026-12-07 request authorizes the first scoped motion pass over approved static/carousel commits. Earlier no-motion statements describe that baseline. Preserve the approved composition and static tokens. Reuse Hero arrival easing at 6–10px rather than its perspective/depth. Heading: 540ms/8px; lede: 460ms/6px with 65ms delay; blue accent: existing accent to accent-text and back over 720ms with 100ms delay. Grid cards: 500ms/10px with 70ms reading-order intervals, four across desktop and pairs per tablet row. Mobile cards remain stationary. Fine-pointer hover changes only the neutral border over 160ms, without lift, pointer cursor or CTA behavior. Active segments transition color over 180ms; counter and settled live feedback remain immediate.
+
+Entrances run once from readable defaults, without scrub, replay, layout animation or a hidden pending class. Direct fragments/restored scroll start settled. Track interaction, resize, hidden document and live reduced-motion preference settle and retire choreography. Reduced motion removes entrance/pulse and keeps 80ms color feedback plus approved instant keyboard scrolling. No-JS content stays complete. These are section-local values, not new global motion tokens. See [implementation, evidence and limits](AMSAF-040-MOTION.md). Manual motion validation remains pending; AMSAF-040 stays In progress.
+
+### Digital Presence Motion Revision 02 — owner visually approved
+
+The owner rejected Revision 01 as practically imperceptible. The current direction is expressive, coordinated revelation while preserving static identity and native behavior. Reveal the heading across its actual wrapped lines with a mask/32px approach over 1100ms; the final blue word resolves at 650ms over 900ms, briefly using accent-text before returning to approved accent. The paragraph complements the chapter at 360ms over 800ms/20px. Grid cards combine opacity, 40px approach and partial reveal over 900ms, 200ms apart; tablet rows preserve natural row-major order and actual visibility. No automatic mobile card movement or entrance.
+
+Stationary hover visibly brightens the neutral surface/frame and numeric marker over 300ms, without lift, cursor or link treatment. Native active-segment changes grow from 20% to full width over 480ms with a 300ms color handoff. Reduced motion removes all spatial entrance/fill/pulse while retaining 80ms color feedback. Default/no-JS/failure states remain complete. Use actual normal-speed recordings to judge stage separation, rhythm and expressiveness; test success and internal review never replace owner visual approval. See [approved Revision 02 evidence](AMSAF-040-MOTION-R02.md). The owner manually reviewed and visually approved the implementation and authorized its scoped local commit. Keep AMSAF-040 In progress until cross-browser, physical-device and final QA. No further motion refinement, push or deployment.
+
 ## Further exploration
 
 | Area | Status |

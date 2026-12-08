@@ -1,0 +1,34 @@
+{
+  "320": {
+    "sameSize": true,
+    "identical": true
+  },
+  "375": {
+    "sameSize": true,
+    "identical": true
+  },
+  "768": {
+    "sameSize": true,
+    "identical": true
+  },
+  "820": {
+    "sameSize": true,
+    "identical": true
+  },
+  "912": {
+    "sameSize": true,
+    "identical": true
+  },
+  "1024": {
+    "sameSize": true,
+    "identical": true
+  },
+  "1280": {
+    "sameSize": true,
+    "identical": true
+  },
+  "1440": {
+    "sameSize": true,
+    "identical": true
+  }
+}

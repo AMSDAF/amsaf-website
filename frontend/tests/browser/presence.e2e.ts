@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 const widths = [320, 375, 768, 820, 912, 1024, 1280, 1440];
-const captureDir = "../docs/qa/amsaf-040-carousel-2026-12-07";
+const captureDir = "../docs/qa/amsaf-040-motion-r02-2026-12-07";
 const titles = [
   "Seja encontrado.",
   "Transmita confiança.",
@@ -97,7 +97,9 @@ for (const width of widths) {
       expect(card.textBottom).toBeLessThan(card.bottom);
       expect(card.headingLeft).toBeCloseTo(card.descriptionLeft, 1);
       expect(card.animation).toBe("none");
-      expect(card.transition).toBe("0s");
+      expect(
+        card.transition.split(",").every((value) => value.trim() === "0.08s"),
+      ).toBe(true);
       expect(card.cursor).not.toBe("pointer");
     }
     if (width < 768) {
