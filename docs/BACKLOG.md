@@ -1,6 +1,31 @@
 # AMSAF backlog
 
-This is the source of truth for tasks, acceptance criteria, and completion evidence. Each epic maps to one [roadmap milestone](ROADMAP.md). Tasks are **Planned** unless a status and evidence are recorded. Update status and add evidence against the relevant criteria when work occurs. Use **In progress**, **Blocked**, or **Done** as appropriate.
+This is the source of truth for task status, dependencies, acceptance criteria, and completion evidence. The owner approved this restructuring on 2026-12-04. Existing IDs and historical evidence are preserved. Tasks are **Planned**, **In progress**, **Blocked**, or **Done**; reopened work returns to Planned until execution begins.
+
+## Current stage and execution order
+
+Structural M1 is Done. Shared foundations are delivered. **The homepage Hero and Digital Presence have owner visual approval; AMSAF-016 and AMSAF-040 are Done.** The base UI does not constitute a finished visual implementation. Every other section and page needs its own final review. There is no immediate publication deadline.
+
+| Phase | Task allocation | Exit gate |
+| --- | --- | --- |
+| Design | AMSAF-039 (Done), AMSAF-040 (Done), AMSAF-031 through AMSAF-038, AMSAF-041, AMSAF-045 | Individual content and visual approvals, homepage checkpoint, then global consolidation |
+| Functionality | AMSAF-018, AMSAF-042, AMSAF-019, AMSAF-020 | Authorized, persistent content and media workflows |
+| Quality Assurance | AMSAF-043, AMSAF-044, AMSAF-021 | Integrated version validated; no critical/high defects open |
+| Publication | AMSAF-017, AMSAF-022 | Reproducible preview, deployment/rollback rehearsal, then explicit launch approval |
+
+**AMSAF-040 completed (2026-12-08).** Final local QA and owner acceptance are recorded below. The next surface has not been selected; publication remains unauthorized.
+
+Historical EPIC/M identifiers retain their meaning and links; the four phases above govern current execution. M1 Done means structural acceptance, not final visual acceptance. The previous November visual approvals remain evidence of the earlier baseline, not final acceptance of the current product.
+
+## Independent interface acceptance
+
+Every interface item records four separate outcomes: **structure**, **content**, **visual approval**, and **quality**. Passing tests or using approved tokens does not grant visual approval. Record owner, date, commit or working-tree version, route/section, viewports, interaction states, captures, checks, and any accepted limitations. Missing evidence leaves the item open.
+
+Review each public surface at 320, 375, 768, 1024, 1280, and 1440 px as applicable; retain Hero regression samples at 820 and 912 px. Check reading order, contrast (4.5:1 normal text; 3:1 large text and required indicators), visible focus, applicable targets, no unintended horizontal overflow, and reduced motion where motion exists. No critical/high defects may remain open. Required product facts must be verified; optional material may be explicitly omitted.
+
+## Completed structural history
+
+
 
 ## EPIC-01 — Structural Foundation (M1)
 
@@ -204,11 +229,15 @@ Reviewed rendered headings, screenshots, and copy against the approved inventory
 - Review cross-route anchors and shared data ownership before enabling public navigation. A single globally configured shell or copied service data could produce incorrect links and inconsistent prices.
 - Approved content, pricing, and the WhatsApp destination gate page acceptance. Keep M1 local and non-indexable. [Cloudflare, authentication, persistent content and image management](ARCHITECTURE.md#technical-risks-and-validation-gates) remain later validation gates.
 
+
+## Phase 1 — Design
+
 ## EPIC-02 — Visual Identity (M2)
 
-**Status.** In progress. M1 is complete. AMSAF-025, AMSAF-015, AMSAF-026, AMSAF-027, AMSAF-028, and AMSAF-029 are done. The [approved visual specification](DESIGN_SYSTEM.md#m2-approved-visual-specification) guides the remaining M2 tasks. See the [M2 visual audit](m2-visual-audit.md), the [typography exploration](m2-typography-exploration.md), the [Claude Design references](DESIGN_SYSTEM.md#confirmed-structure-and-content), and the [approved M2 direction](DESIGN_SYSTEM.md#m2-visual-direction).
+**Status.** In progress. The current visual tasks AMSAF-031 through AMSAF-038 were reopened on 2026-12-04 following owner approval. Historical approvals below are retained with their original scope and dates. Approved identity and shared foundations remain valid; complete page compositions still require individual acceptance.
 
-### A — Visual foundations
+### Completed foundations and historical implementation
+
 
 #### AMSAF-025 — Explore typography
 
@@ -221,6 +250,7 @@ Reviewed rendered headings, screenshots, and copy against the approved inventory
 **Evidence.** On 2026-11-08, the [typography exploration](m2-typography-exploration.md) compared three OFL 1.1 systems. They are Geist with Geist Mono, Bricolage Grotesque with Instrument Sans and JetBrains Mono, and Schibsted Grotesk with IBM Plex Mono. A standalone [specimen page](specimens/typography.html) sets the approved hero and actions, Landing Pages card and prices, professional introduction, availability note, and project row on the reference dark palette. Headless Edge recorded screenshots at 1280 and 375 px, confirmed all candidate faces loaded, and found no horizontal overflow at 1280, 375, or 320 px. Every specimen text pairing measured at least 4.74:1.
 
 The record covers Portuguese diacritics, available weights and axes from the installed Next.js font data, and licences verified against the Google Fonts repository. It reports measured Latin WOFF2 payloads of 51.3, 109.3, and 74.6 KiB, the `next/font` loading approach, and proposed fallback stacks. It found two constraints. No served subset includes the reference's arrows, so they need SVG icons. Schibsted Grotesk's tabular figures widen price separators. It recommends System A, with System B as the alternative. The specimens are not imported by the application, and the public routes are unchanged. `git diff --check` passed. AMSAF-015 records the owner’s selection of System B.
+
 
 #### AMSAF-015 — Approve visual specifications
 
@@ -249,6 +279,7 @@ The specification covers each acceptance item:
 
 **Reference values and open decisions.** The audit's sampled colors and pill buttons were treated as reference only and are superseded where they differ. Six open decisions are tracked with their affected tasks. Documentation links resolved and `git diff --check` passed. The standalone specimen reproduces the desktop and mobile views from AMSAF-025. No application files changed.
 
+
 #### AMSAF-026 — Apply the approved visual foundations
 
 **Status.** Done. The project owner visually approved the implementation within the task scope on 2026-11-08.
@@ -261,7 +292,6 @@ The specification covers each acceptance item:
 
 **Review scope.** The process step labels retain their existing size in the approved body font. The display title size exceeded the current five-column layout for “Desenvolvimento” at 1280 px. AMSAF-032 owns the process hierarchy. The wordmark, mobile disclosure, page compositions, action variants, and 404 shell have separate implementation tasks.
 
-### B — Shared components
 
 #### AMSAF-027 — Refine the wordmark and responsive header
 
@@ -278,6 +308,7 @@ The specification covers each acceptance item:
 **Checks.** Lint, typecheck, eight automated tests, production build, `git diff --check`, and Prettier with `--end-of-line auto` passed. The default Prettier command flags existing CRLF files in this Windows checkout.
 
 **Visual review.** From `frontend/`, run `npm run build` and `npm run start`. In Edge, use responsive widths 320, 375, 1024, and 1280 px on `/`, `/portfolio`, `/landing-pages`, and `/portfolio/projetos/emilly-araujo-fotografia`. Review both disclosure states on the first two routes below 1024 px.
+
 
 #### AMSAF-028 — Refine shared footers
 
@@ -297,6 +328,7 @@ The specification covers each acceptance item:
 
 **Visual review.** From `frontend/`, run `npm run build` and `npm run start`. In Edge responsive mode at 320, 375, 1024, and 1280 px, open `/`, `/portfolio`, `/landing-pages`, and `/portfolio/projetos/emilly-araujo-fotografia` at `http://localhost:3000`. Scroll to the footer, then Tab through the wordmark and links to check order and focus.
 
+
 #### AMSAF-029 — Define shared action and section treatments
 
 **Status.** Done. The project owner visually approved the shared action and section treatments on 2026-11-08.
@@ -313,11 +345,10 @@ The specification covers each acceptance item:
 
 **M1 regression.** At 320 and 1280 px, all eight public routes passed checks for content, link destinations, focus, and horizontal overflow. Main content text matched the AMSAF-028 baseline byte for byte. The localized 404 and disabled indexing checks passed.
 
-### C — Commercial pages
 
 #### AMSAF-030 — Refine the homepage hero, preview, and checklist
 
-**Status.** Done. The project owner approved the corrected desktop and mobile captures on 2026-11-08.
+**Status.** Done (historical implementation). **2026-12-04 scope note.** The former Hero and preview were superseded by AMSAF-016; this task does not approve the current checklist. Its remaining final review is AMSAF-040. **Historical status.** Done. The project owner approved the corrected desktop and mobile captures on 2026-11-08.
 
 **Dependencies.** AMSAF-029.
 
@@ -327,7 +358,20 @@ The specification covers each acceptance item:
 
 **Evidence.** Edge 157 verified the exact heading and blue phrase, independent preview colors, static semantics, section order, action hierarchy, responsive layout, lack of horizontal overflow, and keyboard focus and activation of both hero links at 320, 375, 1023, 1024, and 1280 px. The hero accent measures 4.69:1 against the page and both mock text colors exceed 5.7:1 against cream. The owner approved the 1280 and 375 px captures. All eight public routes passed the M1 smoke checks at 320 and 1280 px, including link destinations, localized 404, and disabled indexing. Build, typecheck, lint, eight automated tests, Prettier with `--end-of-line auto`, and `git diff --check` passed. The default Windows format check flags existing line endings.
 
-#### AMSAF-040 — Review digital presence and arguments
+
+### AMSAF-039 — Establish Impeccable context and independent acceptance
+
+**Status.** Done (2026-12-04). **Dependencies.** Owner-approved restructuring; AMSAF-015 and AMSAF-026 through AMSAF-029.
+
+**Acceptance.** Use installed Impeccable init/document workflows to capture confirmed product facts in root PRODUCT.md (product schema 1), existing visual tokens and components in root DESIGN.md (canonical headings/frontmatter), and its schema-2 sidecar. Define precedence and a per-surface workflow without inventing identity or approving unfinished UI. Verify that the installed loader resolves both records from the application. Record genuine open decisions without inventing answers. Prepare AMSAF-040 without implementation.
+
+**Implementation.** Context is transcribed from the owner-approved reassessment, README, commercial offer, design system, current tokens/components, and Hero handoff. The owner's explicit approval supplies the confirmed product round; no product or identity choices are reopened. No creative metaphor or synthetic color ramp is introduced. Optional new-surface buildPath remains unset pending an explicit preference; Live injection and account configuration are outside this documentation-only execution.
+
+**Completion evidence (2026-12-04).** Installed Impeccable 4.13.2 `context --target frontend` resolved root PRODUCT.md and DESIGN.md with platform web and loaded their product/visual content. `design-lookup --target frontend accent` returned actual frontmatter colors, component mappings and the schema-2 sidecar excerpts. `doctor --json --target frontend` found no missing/schema/context-path errors; its sole finding was design-md-sprawl (context uses a section map for this detailed file), which does not block recognition or loading. PRODUCT.md uses product-schema 1; DESIGN.md uses the eight canonical sections and only extracted visual primitives. FRONTEND_WORKFLOW.md defines precedence, per-surface workflow and acceptance. AMSAF-040.md records the current implementation, copy, requirements, dependencies and open composition without implementing it.
+
+**Checks and boundaries.** New context/workflow/preparation files pass scoped Prettier. Documentation integrity checks verified all 45 unique task IDs, preserved original M1 and historical evidence, independent subtask records, current phase allocation and local file destinations. All 84 tracked frontend files remain byte-identical, with no new frontend changes; whitespace validation passed. No application build/browser QA is claimed for this documentation-only task. No unresolved product/design decision blocks the context record. Optional buildPath remains deliberately unset; Live/source instrumentation and new creative language are deferred, not prerequisites for completion. No deployment, Graphify regeneration, staging, commit or push occurred.
+
+### AMSAF-040 — Review digital presence and arguments
 
 **Final closure (2026-12-08).** The owner approved the final mobile motion and shared diffused lighting, then authorized final QA and closure. The current complete suite passed once: 51 serial Edge browser cases, eight unit tests, lint, TypeScript and production build; no retries, skips, new screenshots/videos or application redesign. Existing visual evidence was reused, including all eight widths. A/B/C/D are accepted for this section; physical-device, other-engine, real assistive-technology and sustained performance checks remain documented global/platform follow-ups, not verified claims. See [final QA and limitations](AMSAF-040-FINAL-QA.md). No section blocker was found. No push or deployment is authorized.
 
@@ -358,13 +402,36 @@ The specification covers each acceptance item:
 
 **Exploration 4 implementation (2026-12-07).** Evidence, deviations, local adjustments and remaining work are in [AMSAF-040-CARDS.md](AMSAF-040-CARDS.md). Eight widths and 13 final captures were inspected; initial 15 Edge E2E tests (including Hero), final 12 presence tests, three corrected integration-capture checks, lint/build/typecheck and eight unit tests passed. Independent Impeccable review returned ship for owner review only. No global token or Hero changes. Preserve earlier captures and reviews as historical evidence only.
 
+**Historical list iteration (2026-12-07; superseded by Exploration 4).** The new owner instruction supersedes the previous experimental convergence direction and its production-edit restriction for this scoped homepage implementation. Preserve the prior prototype as historical evidence only. Current decisions, screenshots and validation are in [AMSAF-040-STATIC.md](AMSAF-040-STATIC.md).
+
+**Historical prototype authorization and evidence (2026-12-04; superseded on 2026-12-07).** The owner rejected Editorial Convergence and approved original desktop Direction 02 / mobile Direction 01 for an isolated browser prototype. `/experimentos/presenca-digital` reuses the current homepage layout and server composition, replacing only this section inside the experiment. Production `/`, Hero and adjacent components are not edited. One five-item semantic list supports a wide-screen convergence map and narrow-screen editorial passages. Container width, not a device label, selects the map. The [review record](AMSAF-040-PROTOTYPE.md) documents captures, motion, checks and limitations. No final visual approval, production replacement, commit, push or deployment is authorized. All four acceptance subtasks remain open.
+
+### Reopened visual work
+
+
 #### AMSAF-031 — Refine homepage offers and maintenance
 
-**Status.** Done. The project owner approved the desktop and mobile captures on 2026-11-09.
+**Status.** Planned (reopened 2026-12-04 by owner approval).
 
-**Dependencies.** AMSAF-029.
+**Dependencies.** AMSAF-039; approved commercial offer and shared foundations.
 
-**Acceptance.** Verify all four service cards show the catalog scope, approved starting price, custom proposal context, optional maintenance price and terms, and distinct details and WhatsApp actions. Review numbering, scope rows, price separation and action wrapping on desktop and mobile. Any separate maintenance treatment must keep each monthly price clearly associated with its service.
+**Current acceptance.** 031-A service comparison/cards; 031-B optional maintenance panel and association with each monthly price. Each requires independent owner visual approval; preserve all four scopes, eight prices, proposal context, details links and WhatsApp.
+
+**Independent tracking.** Each named subtask is Planned, with structure implemented, content pending final review, visual approval pending, and current quality evidence pending. Update each subtask separately using the [acceptance matrix](FRONTEND_WORKFLOW.md#acceptance-record); the parent remains open until every subtask is accepted.
+
+**Reopening reason.** Earlier implementation and November visual approvals are retained below as historical evidence. They do not constitute final approval of the current product.
+
+| Subtask | Surface | Status | Final content / visual / quality |
+| --- | --- | --- | --- |
+| AMSAF-031-A | Service cards and comparison | Planned | Pending / Pending / Pending |
+| AMSAF-031-B | Optional maintenance | Planned | Pending / Pending / Pending |
+
+##### Historical delivery and evidence
+**Historical status.** Done. The project owner approved the desktop and mobile captures on 2026-11-09.
+
+**Historical dependencies.** AMSAF-029.
+
+**Historical acceptance.** Verify all four service cards show the catalog scope, approved starting price, custom proposal context, optional maintenance price and terms, and distinct details and WhatsApp actions. Review numbering, scope rows, price separation and action wrapping on desktop and mobile. Any separate maintenance treatment must keep each monthly price clearly associated with its service.
 
 **Implementation.** The homepage reuses the catalog, BRL formatter, split `ContentSection`, and shared `ActionLink` variants. Each card uses numbered scope rows and a dashed price divider, with its monthly amount directly below its starting price. The cards use one column below 640 px, two from 640 px, and four from 1280 px. The existing maintenance terms appear in a shared panel below the grid. Section labels and category tags remain pending copy approval. The WhatsApp action uses the approved generic chat icon.
 
@@ -374,13 +441,31 @@ The specification covers each acceptance item:
 
 **Visual review.** Serve the production build from `frontend/` with `npm run build` and `npm run start`. Open `/#servicos` in Edge at 375 and 1280 px. Review the cards and maintenance panel in the supplied captures and tab through the two actions in each card.
 
+
 #### AMSAF-032 — Refine homepage work, process, and developer sections
 
-**Status.** Done. The project owner visually approved the desktop and mobile captures on 2026-11-09.
+**Status.** Planned (reopened 2026-12-04 by owner approval).
 
-**Dependencies.** AMSAF-029.
+**Dependencies.** AMSAF-039; AMSAF-041 for final verified profile/project material.
 
-**Acceptance.** Verify the sole approved case study has a deliberate text-led treatment and working detail link. Verify the existing process sequence has visible step hierarchy and the developer introduction retains verified profile copy and its portfolio link. Review wide and narrow compositions using available content, including the absence of approved project imagery and a developer portrait.
+**Current acceptance.** 032-A selected work (#trabalhos); 032-B process (#como-funciona); 032-C developer introduction (#sobre). Each has its own approval and captures. Preserve the single verified project, five process stages, and professional portfolio destination.
+
+**Independent tracking.** Each named subtask is Planned, with structure implemented, content pending final review, visual approval pending, and current quality evidence pending. Update each subtask separately using the [acceptance matrix](FRONTEND_WORKFLOW.md#acceptance-record); the parent remains open until every subtask is accepted.
+
+**Reopening reason.** Earlier implementation and November visual approvals are retained below as historical evidence. They do not constitute final approval of the current product.
+
+| Subtask | Surface | Status | Final content / visual / quality |
+| --- | --- | --- | --- |
+| AMSAF-032-A | Selected work | Planned | Pending / Pending / Pending |
+| AMSAF-032-B | Process | Planned | Pending / Pending / Pending |
+| AMSAF-032-C | Developer introduction | Planned | Pending / Pending / Pending |
+
+##### Historical delivery and evidence
+**Historical status.** Done. The project owner visually approved the desktop and mobile captures on 2026-11-09.
+
+**Historical dependencies.** AMSAF-029.
+
+**Historical acceptance.** Verify the sole approved case study has a deliberate text-led treatment and working detail link. Verify the existing process sequence has visible step hierarchy and the developer introduction retains verified profile copy and its portfolio link. Review wide and narrow compositions using available content, including the absence of approved project imagery and a developer portrait.
 
 **Implementation.** The homepage uses a text-led linked card for Emilly Araújo Fotografia. The title and summary sit side by side from 1024 px and stack below that width. The existing ordered process list uses the display numeral token, compact body-size titles, and one, two, or five columns with vertical rules in the wide layout. The developer introduction uses the existing `ContentSection` composition and secondary `ActionLink`, with the verified copy and action grouped beside the heading on wide screens. The layouts use the approved text and omit image placeholders and unapproved labels.
 
@@ -390,13 +475,32 @@ The specification covers each acceptance item:
 
 **Visual review.** The supplied `amsaf-032-1280.png` and `amsaf-032-375.png` show the three sections in order. To reproduce, serve the production build from `frontend/` and open `/#trabalhos` in Edge at 1280 and 375 px.
 
+
 #### AMSAF-033 — Refine the shared service detail layout
 
-**Status.** Done. The project owner visually approved all four service pages on desktop and mobile on 2026-11-09.
+**Status.** Planned (reopened 2026-12-04 by owner approval).
 
-**Dependencies.** AMSAF-027, AMSAF-028, AMSAF-029.
+**Dependencies.** AMSAF-031; AMSAF-027/028/029.
 
-**Acceptance.** Use the Landing Pages export for the route label, title, numbered scope rows, service selector, return link, and price/contact hierarchy. Verify all four routes use `ServiceDetail`, mark the current service, and match the corresponding catalog scope, prices, optional maintenance, and contact destination. Verify the summary sits beside the details at wide widths and follows them at narrow widths and in reading order. Keep the commercial-only scope note on `/comerciais`.
+**Current acceptance.** 033-A /landing-pages; 033-B /portfolios; 033-C /institucionais; 033-D /comerciais. Review and approve each route independently, including selector state, scope, price, maintenance, contact and commercial-only exclusions.
+
+**Independent tracking.** Each named subtask is Planned, with structure implemented, content pending final review, visual approval pending, and current quality evidence pending. Update each subtask separately using the [acceptance matrix](FRONTEND_WORKFLOW.md#acceptance-record); the parent remains open until every subtask is accepted.
+
+**Reopening reason.** Earlier implementation and November visual approvals are retained below as historical evidence. They do not constitute final approval of the current product.
+
+| Subtask | Surface | Status | Final content / visual / quality |
+| --- | --- | --- | --- |
+| AMSAF-033-A | /landing-pages | Planned | Pending / Pending / Pending |
+| AMSAF-033-B | /portfolios | Planned | Pending / Pending / Pending |
+| AMSAF-033-C | /institucionais | Planned | Pending / Pending / Pending |
+| AMSAF-033-D | /comerciais | Planned | Pending / Pending / Pending |
+
+##### Historical delivery and evidence
+**Historical status.** Done. The project owner visually approved all four service pages on desktop and mobile on 2026-11-09.
+
+**Historical dependencies.** AMSAF-027, AMSAF-028, AMSAF-029.
+
+**Historical acceptance.** Use the Landing Pages export for the route label, title, numbered scope rows, service selector, return link, and price/contact hierarchy. Verify all four routes use `ServiceDetail`, mark the current service, and match the corresponding catalog scope, prices, optional maintenance, and contact destination. Verify the summary sits beside the details at wide widths and follows them at narrow widths and in reading order. Keep the commercial-only scope note on `/comerciais`.
 
 **Implementation.** Updated `ServiceDetail` for all four routes. The catalog selector uses two columns below 640 px, then wraps as needed, and marks the current route with `aria-current` and a blue bottom indicator. The existing route path serves as a monospace label. The scope list keeps its semantics and gains decorative row numbers. The price summary uses the existing BRL formatter, a dashed divider, and the full-width contact `ActionLink` with the approved generic chat icon. The 3:2 layout starts at 1024 px and the summary follows the details in DOM order at every width. The shared return link, footer, catalog, and commercial-only scope note are retained.
 
@@ -404,13 +508,30 @@ The specification covers each acceptance item:
 
 **Visual review.** Full-page Edge captures for `/landing-pages`, `/portfolios`, `/institucionais`, and `/comerciais` are supplied at 375 and 1280 px.
 
+
 #### AMSAF-034 — Refine contact and the homepage contact invitation
 
-**Status.** Done. The project owner visually approved the contact page and homepage invitation on desktop and mobile on 2026-11-09.
+**Status.** Planned (reopened 2026-12-04 by owner approval).
 
-**Dependencies.** AMSAF-027, AMSAF-028, AMSAF-029.
+**Dependencies.** AMSAF-039; AMSAF-027/028/029.
 
-**Acceptance.** Verify the two surfaces share the approved centered contact hierarchy with a prominent WhatsApp action using the approved destination. Confirm the homepage retains its guidance link to `/contato` and the contact page keeps its guidance and single primary action. Verify keyboard access and wrapping at narrow widths.
+**Current acceptance.** 034-A homepage invitation (#contato); 034-B /contato. Independent approvals; preserve guidance, approved WhatsApp and the homepage guidance link; no form.
+
+**Independent tracking.** Each named subtask is Planned, with structure implemented, content pending final review, visual approval pending, and current quality evidence pending. Update each subtask separately using the [acceptance matrix](FRONTEND_WORKFLOW.md#acceptance-record); the parent remains open until every subtask is accepted.
+
+**Reopening reason.** Earlier implementation and November visual approvals are retained below as historical evidence. They do not constitute final approval of the current product.
+
+| Subtask | Surface | Status | Final content / visual / quality |
+| --- | --- | --- | --- |
+| AMSAF-034-A | Homepage contact invitation | Planned | Pending / Pending / Pending |
+| AMSAF-034-B | /contato | Planned | Pending / Pending / Pending |
+
+##### Historical delivery and evidence
+**Historical status.** Done. The project owner visually approved the contact page and homepage invitation on desktop and mobile on 2026-11-09.
+
+**Historical dependencies.** AMSAF-027, AMSAF-028, AMSAF-029.
+
+**Historical acceptance.** Verify the two surfaces share the approved centered contact hierarchy with a prominent WhatsApp action using the approved destination. Confirm the homepage retains its guidance link to `/contato` and the contact page keeps its guidance and single primary action. Verify keyboard access and wrapping at narrow widths.
 
 **Implementation.** The existing contact `Hero` variant centers the `/contato` heading, guidance, and action. The homepage invitation opts into the centered `ContentSection` layout and wraps its action and guidance link as space allows. Both surfaces use the approved display and lede measures, spacing tokens, and contact `ActionLink` with the generic chat icon. Heading levels, named landmarks, copy, and destinations are preserved.
 
@@ -418,15 +539,33 @@ The specification covers each acceptance item:
 
 **Visual review.** Full-page `/contato` captures and homepage invitation captures are supplied at 375 and 1280 px.
 
-### D — Professional pages
 
 #### AMSAF-035 — Refine the professional portfolio
 
-**Status.** Done. The project owner visually approved the professional portfolio on desktop and mobile on 2026-11-09.
+**Status.** Planned (reopened 2026-12-04 by owner approval).
 
-**Dependencies.** AMSAF-027, AMSAF-028, AMSAF-029.
+**Dependencies.** AMSAF-039 and AMSAF-041.
 
-**Acceptance.** Adapt the portfolio export's large name, split introduction, section rows and rules, and closing return to services to the approved dark palette. Preserve anchors and verify the skills and experience availability notes, the sole approved project row and its detail link, and the return to `/#servicos`. Check the stacked reading order at mobile widths. Use verified data for tags, dates, or stacks when available.
+**Current acceptance.** 035-A introduction; 035-B skills; 035-C experience/education; 035-D projects; 035-E return to commercial services; final whole-page approval. Replace preparation states only with verified content or approved final omission decisions.
+
+**Independent tracking.** Each named subtask is Planned, with structure implemented, content pending final review, visual approval pending, and current quality evidence pending. Update each subtask separately using the [acceptance matrix](FRONTEND_WORKFLOW.md#acceptance-record); the parent remains open until every subtask is accepted.
+
+**Reopening reason.** Earlier implementation and November visual approvals are retained below as historical evidence. They do not constitute final approval of the current product.
+
+| Subtask | Surface | Status | Final content / visual / quality |
+| --- | --- | --- | --- |
+| AMSAF-035-A | Professional introduction | Planned | Pending / Pending / Pending |
+| AMSAF-035-B | Skills | Planned | Pending / Pending / Pending |
+| AMSAF-035-C | Experience and education | Planned | Pending / Pending / Pending |
+| AMSAF-035-D | Projects | Planned | Pending / Pending / Pending |
+| AMSAF-035-E | Return to services and final page | Planned | Pending / Pending / Pending |
+
+##### Historical delivery and evidence
+**Historical status.** Done. The project owner visually approved the professional portfolio on desktop and mobile on 2026-11-09.
+
+**Historical dependencies.** AMSAF-027, AMSAF-028, AMSAF-029.
+
+**Historical acceptance.** Adapt the portfolio export's large name, split introduction, section rows and rules, and closing return to services to the approved dark palette. Preserve anchors and verify the skills and experience availability notes, the sole approved project row and its detail link, and the return to `/#servicos`. Check the stacked reading order at mobile widths. Use verified data for tags, dates, or stacks when available.
 
 **Implementation.** Reused the professional `Hero` variant for the large two-line name and placed the verified introduction alongside it from 1024 px. The opt-in editorial `ContentSection` layout uses full-width rules, monospace headings, and a 1:3 split from 768 px. The availability notes and sole approved project remain in reading order. The project link gains a decorative arrow and the closing surface reuses the primary `ActionLink` to return to services. Profile data, anchors, and the professional shell are retained.
 
@@ -434,13 +573,29 @@ The specification covers each acceptance item:
 
 **Visual review.** Full-page `/portfolio` captures are supplied at 375 and 1280 px.
 
+
 #### AMSAF-036 — Refine shared project details
 
-**Status.** Done. The project owner visually approved the project detail page on desktop and mobile on 2026-11-09.
+**Status.** Planned (reopened 2026-12-04 by owner approval).
 
-**Dependencies.** AMSAF-027, AMSAF-028, AMSAF-029.
+**Dependencies.** AMSAF-041 and approved professional patterns from AMSAF-035.
 
-**Acceptance.** Apply the professional visual patterns to the shared detail composition. Verify the approved project renders its title, summary and case content, omits absent optional material, and returns to `/portfolio#projetos`. Check narrow and wide widths and confirm unknown slugs still return HTTP 404.
+**Current acceptance.** 036-A /portfolio/projetos/emilly-araujo-fotografia, including title, summary, case and return. Approve whole-page composition; render only verified available optional sections; unknown slugs remain 404.
+
+**Independent tracking.** Each named subtask is Planned, with structure implemented, content pending final review, visual approval pending, and current quality evidence pending. Update each subtask separately using the [acceptance matrix](FRONTEND_WORKFLOW.md#acceptance-record); the parent remains open until every subtask is accepted.
+
+**Reopening reason.** Earlier implementation and November visual approvals are retained below as historical evidence. They do not constitute final approval of the current product.
+
+| Subtask | Surface | Status | Final content / visual / quality |
+| --- | --- | --- | --- |
+| AMSAF-036-A | Emilly case and final project-detail page | Planned | Pending / Pending / Pending |
+
+##### Historical delivery and evidence
+**Historical status.** Done. The project owner visually approved the project detail page on desktop and mobile on 2026-11-09.
+
+**Historical dependencies.** AMSAF-027, AMSAF-028, AMSAF-029.
+
+**Historical acceptance.** Apply the professional visual patterns to the shared detail composition. Verify the approved project renders its title, summary and case content, omits absent optional material, and returns to `/portfolio#projetos`. Check narrow and wide widths and confirm unknown slugs still return HTTP 404.
 
 **Implementation.** The shared detail route reuses the professional split `Hero` with the M2 detail title and lede. The case description and optional sections use the existing editorial `ContentSection` layout. The case row stacks below 768 px and uses the 1:3 label-to-content split from that width. The title and summary split from 1024 px. The closing surface reuses the primary `ActionLink` and matches the portfolio's return band. The project record, optional content conditions, header and footer, destinations, and route handling are retained.
 
@@ -448,15 +603,30 @@ The specification covers each acceptance item:
 
 **Visual review.** Full-page captures of `/portfolio/projetos/emilly-araujo-fotografia` are supplied at 375 and 1280 px.
 
-### E — Fallback and final validation
 
 #### AMSAF-037 — Align the 404 page with the commercial shell
 
-**Status.** Done. On 2026-11-09, the project owner visually approved both 404 scenarios on desktop and mobile.
+**Status.** Planned (reopened 2026-12-04 by owner approval).
 
-**Dependencies.** AMSAF-027, AMSAF-028, AMSAF-029.
+**Dependencies.** AMSAF-039; approved shared shell.
 
-**Acceptance.** Verify an unknown top-level URL and unknown project slug retain HTTP 404, Brazilian Portuguese fallback copy, and a visible home recovery action in the dark commercial shell. Check exactly one main landmark, skip-link focus transfer, and usable navigation on mobile and desktop.
+**Current acceptance.** 037-A unknown top-level URL; 037-B unknown project slug. Independently verify HTTP 404, localized recovery, one main, keyboard navigation and final visual approval.
+
+**Independent tracking.** Each named subtask is Planned, with structure implemented, content pending final review, visual approval pending, and current quality evidence pending. Update each subtask separately using the [acceptance matrix](FRONTEND_WORKFLOW.md#acceptance-record); the parent remains open until every subtask is accepted.
+
+**Reopening reason.** Earlier implementation and November visual approvals are retained below as historical evidence. They do not constitute final approval of the current product.
+
+| Subtask | Surface | Status | Final content / visual / quality |
+| --- | --- | --- | --- |
+| AMSAF-037-A | Unknown top-level URL | Planned | Pending / Pending / Pending |
+| AMSAF-037-B | Unknown project slug | Planned | Pending / Pending / Pending |
+
+##### Historical delivery and evidence
+**Historical status.** Done. On 2026-11-09, the project owner visually approved both 404 scenarios on desktop and mobile.
+
+**Historical dependencies.** AMSAF-027, AMSAF-028, AMSAF-029.
+
+**Historical acceptance.** Verify an unknown top-level URL and unknown project slug retain HTTP 404, Brazilian Portuguese fallback copy, and a visible home recovery action in the dark commercial shell. Check exactly one main landmark, skip-link focus transfer, and usable navigation on mobile and desktop.
 
 **Implementation.** The existing root fallback renders its localized recovery hero inside `CommercialLayout`. The shared shell provides the single main landmark, skip link, wordmark, navigation, mobile disclosure, and footer. The fallback metadata, recovery destination, and routing behavior are retained.
 
@@ -466,13 +636,25 @@ The specification covers each acceptance item:
 
 The automated axe WCAG A/AA checks reported no violations or incomplete results for either fallback at 320 and 1280 px, including the expanded mobile menu at 320 px.
 
+
 #### AMSAF-038 — Verify the complete M2 visual identity
 
-**Status.** Done. Visual approval and the accessibility retest are recorded below.
+**Status.** Planned (reopened 2026-12-04 by owner approval).
 
-**Dependencies.** AMSAF-030 through AMSAF-037.
+**Dependencies.** AMSAF-031 through AMSAF-037; AMSAF-040; AMSAF-041; AMSAF-045.
 
-**Acceptance.** Review a local production build at 320, 375, and 1280 px on every public route and the 404. Record screenshots and results by route and width, including readable hierarchy, contrast (4.5:1 for normal text and 3:1 for large text and required control indicators), visible focus, navigation target sizing, mobile disclosure behavior, and absence of unintended horizontal overflow. Recheck the [M1 route acceptance checklist](DESIGN_SYSTEM.md#m1-route-acceptance-checklist), approved prices and verified content, WhatsApp destination, landmarks, links and anchors, 404 status, and disabled indexing. Run the README checks and record evidence and any blockers in the backlog.
+**Current acceptance.** Global visual consolidation across all eight public route patterns, every published project and both 404 cases. Every individual acceptance must already pass. Review cross-page consistency and retain captures; no pending surface may be hidden by a global sign-off. This remains the global task, distinct from the homepage-only AMSAF-045.
+
+**Independent tracking.** Each named subtask is Planned, with structure implemented, content pending final review, visual approval pending, and current quality evidence pending. Update each subtask separately using the [acceptance matrix](FRONTEND_WORKFLOW.md#acceptance-record); the parent remains open until every subtask is accepted.
+
+**Reopening reason.** Earlier implementation and November visual approvals are retained below as historical evidence. They do not constitute final approval of the current product.
+
+##### Historical delivery and evidence
+**Historical status.** Done. Visual approval and the accessibility retest are recorded below.
+
+**Historical dependencies.** AMSAF-030 through AMSAF-037.
+
+**Historical acceptance.** Review a local production build at 320, 375, and 1280 px on every public route and the 404. Record screenshots and results by route and width, including readable hierarchy, contrast (4.5:1 for normal text and 3:1 for large text and required control indicators), visible focus, navigation target sizing, mobile disclosure behavior, and absence of unintended horizontal overflow. Recheck the [M1 route acceptance checklist](DESIGN_SYSTEM.md#m1-route-acceptance-checklist), approved prices and verified content, WhatsApp destination, landmarks, links and anchors, 404 status, and disabled indexing. Run the README checks and record evidence and any blockers in the backlog.
 
 **Evidence.** On 2026-11-09, Edge 157 checked the local production build. The eight approved routes returned HTTP 200 and the two fallback URLs returned HTTP 404. The checks verified M1 structure, catalog scopes and prices, verified project copy, header, footer, and main link destinations, representative anchor and WhatsApp activation, single main and H1, skip-link focus transfer, keyboard focus, navigation target sizes, disclosure behavior, dark appearance under both system preferences, and absence of horizontal overflow. All eight public routes matched the AMSAF-037 main text baseline. Metadata, robots, and the empty sitemap still disable indexing. The lowest measured control indicator contrast was 3.27:1. Axe reported no text contrast violations in the tested states.
 
@@ -495,13 +677,30 @@ The automated axe WCAG A/AA checks reported no violations or incomplete results 
 
 **Visual approval.** On 2026-11-09, the project owner visually approved all eight public routes and both 404 scenarios at 320, 375, and 1280 px. The review archive contains 30 full-page Edge captures organized by width, with overview images for all three widths.
 
+
+### AMSAF-041 — Consolidate professional and case-study content
+
+**Status.** Planned. **Dependencies.** AMSAF-003; existing profile/project records.
+
+**Acceptance.** Inventory introduction, skills, experience, education, and every case field. For each, record verified approved content, explicit final omission, or a required-input blocker. Preserve the sole approved project and never invent technologies, metrics, testimonials, imagery, dates or links. Record final treatment of preparation notes; preserve M1's approved omission history. Final outputs gate AMSAF-032-A/C, AMSAF-035 and AMSAF-036.
+
+### AMSAF-045 — Consolidate the complete homepage visual experience
+
+**Status.** Planned. **Dependencies.** AMSAF-040; AMSAF-031-A/B; AMSAF-032-A/B/C; AMSAF-034-A. AMSAF-016 remains Done.
+
+**Acceptance.** Confirm each homepage unit has its own explicit approval before reviewing the full scroll. Review Hero-to-presence, presence-to-offers, work, process, about, contact and footer transitions, rhythm, density, hierarchy and continuity at all six standard widths plus Hero's 820/912 px regressions. Verify all anchors, prices, contact and portfolio destinations. Record full-page captures and explicit homepage-wide owner acceptance. Shared header/footer approval is scoped to those components; confirm their integration without treating it as approval of the sections. Do not redesign or reopen Hero. This checkpoint feeds, and does not replace, AMSAF-038.
+
+## Completed interaction history
+
 ## EPIC-03 — Personality and Interactivity (M3)
 
-| Task                                         | Acceptance criteria                                                                                                                                                                                         |
-| -------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| AMSAF-016 — Select and validate interactions | Record the purpose and states of each selected interaction. Verify applicable pointer, touch, and keyboard use. With reduced motion, confirm that essential content, navigation, and contact remain usable. |
+### AMSAF-016 — Select and validate interactions
 
-**AMSAF-016 status (2026-12-04). Done.** The owner granted final visual approval and authorized promotion to `/`. The approved scene, optimized assets, header surface, and cinematic introduction now serve the homepage through reused route-local components. The former `/experimentos/hero` page is removed; it and the requested `/experimento` URL return 404. The single main/banner/H1, original homepage metadata, six subsequent sections, footer, anchor destinations, service/portfolio/contact links, decorative cards, and reduced-motion behavior passed review. At 320, 375, 768, 820, 912, 1024, 1280, and 1440 px, visible card geometry matched the approved experiment within 0.1 px and the remaining section HTML and dimensions matched the old homepage. Lint, eight unit tests, three E2E tests using installed Edge, typecheck, production build, scoped formatting, and whitespace checks passed. Full-page captures and detailed evidence are in the [homepage promotion record](HERO_CARD_DESIGN_HANDOFF.md#homepage-promotion-and-amsaf-016-completion--december-4). This pass used local Edge viewport/touch emulation. Physical-device, other-engine, Cloudflare deployment, and a full new axe audit were not repeated. Historical records below remain available. Next pending task is **AMSAF-017 — Validate Cloudflare and public configuration**, which remains planned.
+**Status.** Done. Final approval on 2026-12-04 takes precedence over the intermediate open states preserved below. No reopening or redesign is authorized.
+
+**Original acceptance.** Record the purpose and states of each selected interaction. Verify applicable pointer, touch, and keyboard use. With reduced motion, confirm that essential content, navigation, and contact remain usable.
+
+**AMSAF-016 status (2026-12-04). Done.** The owner granted final visual approval and authorized promotion to `/`. The approved scene, optimized assets, header surface, and cinematic introduction now serve the homepage through reused route-local components. The former `/experimentos/hero` page is removed; it and the requested `/experimento` URL return 404. The single main/banner/H1, original homepage metadata, six subsequent sections, footer, anchor destinations, service/portfolio/contact links, decorative cards, and reduced-motion behavior passed review. At 320, 375, 768, 820, 912, 1024, 1280, and 1440 px, visible card geometry matched the approved experiment within 0.1 px and the remaining section HTML and dimensions matched the old homepage. Lint, eight unit tests, three E2E tests using installed Edge, typecheck, production build, scoped formatting, and whitespace checks passed. Full-page captures and detailed evidence are in the [homepage promotion record](HERO_CARD_DESIGN_HANDOFF.md#homepage-promotion-and-amsaf-016-completion--december-4). This pass used local Edge viewport/touch emulation. Physical-device, other-engine, Cloudflare deployment, and a full new axe audit were not repeated. Historical records below remain available. The approved restructuring now places AMSAF-017 in Publication. Next actionable task: **AMSAF-040 — Review digital presence and checklist**, after AMSAF-039.
 
 **AMSAF-016 refinement evidence (2026-12-04, before promotion).** Ready for final approval and closure. The owner approved the desktop Hero composition and conceptual image integration. The requested final CSS brightness adjustments are complete, with Forma at `0.9` and the three Linha depth images at `0.65`. Eight viewport samples (320, 375, 768, 820, 912, 1024, 1280, 1440 px) retained geometry, card mapping, depth effects, readable copy, accessible CTAs, and no horizontal overflow or measured layout shift. Reduced motion passed at all eight widths. Production entrance and drift passed at 375, 820, and 1440 px. Lint, eight unit tests, production build, typecheck, two existing introduction E2E tests using installed Edge, formatting, and whitespace checks passed. See the [final implementation evidence and screenshots](HERO_CARD_DESIGN_HANDOFF.md#final-brightness-refinement-and-closure-readiness--december-4). This pass used headless Edge and did not repeat physical-device or other-engine validation. The task remains open for the owner's final approval of the refinement.
 
@@ -511,23 +710,86 @@ The automated axe WCAG A/AA checks reported no violations or incomplete results 
 
 **AMSAF-016 introduction evidence (2026-11-14).** The owner approved the cinematic introduction for `/experimentos/hero`. The [design system](DESIGN_SYSTEM.md#experimental-hero) records its purpose and states, including immediate settlement for keyboard focus, pointer or touch input, and reduced motion. See the [development log](DEV_LOG.md#2026-11-14--approved-hero-cinematic-introduction) for the regression and browser evidence. AMSAF-016 remains open for the broader M3 interaction scope.
 
+
+## Phase 2 — Functionality
+
 ## EPIC-04 — Configuration and Integrations (M4)
 
-| Task                                                      | Acceptance criteria                                                                                                                                                                                                                                                                |
-| --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| AMSAF-017 — Validate Cloudflare and public configuration  | Document a repeatable non-indexable preview. Verify the public routes, metadata, assets, WhatsApp configuration, and the server capabilities needed by the panel. Document the production domain and index-enablement procedure. Smoke-test each enabled optional integration.     |
-| AMSAF-018 — Decide authentication, persistence, and media | Record provider and data ownership decisions, or explicit blockers, for each [technical risk](ARCHITECTURE.md#technical-risks-and-validation-gates). Capture preview evidence for session handling, durable reads and writes, and image delivery before the panel depends on them. |
+Historical milestone retained. AMSAF-018 now owns the minimal runtime proofs needed before the panel. AMSAF-017 is in Publication; it is not a prerequisite for beginning Design or for minimal feasibility work under AMSAF-018.
+
+### AMSAF-018 — Decide authentication, persistence, and media
+
+**Status.** Planned. **Dependencies.** Agreed editable-content needs and the existing architecture risk inventory.
+
+**Acceptance.** Record provider and data ownership decisions, or explicit blockers, for each [technical risk](ARCHITECTURE.md#technical-risks-and-validation-gates). Capture preview evidence for session handling, durable reads and writes, and image delivery before the panel depends on them.
+
+Record provider, operator policy, session lifecycle, durable storage, media limits and validation, data ownership, migrations/recovery, and publication/cache behavior. Verify minimal representative operations on the selected target runtime in a non-indexable test preview before AMSAF-019/020 rely on it. This limited feasibility proof is not launch preparation or authorization to deploy now. Unresolved providers are explicit decisions, not fabricated defaults.
+
+### AMSAF-042 — Define administrative workflows and UI acceptance
+
+**Status.** Planned. **Dependencies.** AMSAF-039 and confirmed editable fields; final acceptance incorporates AMSAF-018 constraints.
+
+**Acceptance.** Review sign-in/out, authorization, editing, publication and media flows and loading, empty, success, error and recovery states. Approve a concrete field/permission matrix and independent interface acceptance for each flow before implementation. No panel redesign or provider choice is implied by documenting these requirements.
 
 ## EPIC-05 — Administrative Panel (M5)
 
-| Task                                                  | Acceptance criteria                                                                                                                                                                                                                 |
-| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| AMSAF-019 — Protect administrative access             | Verify sign-in and sign-out for an authorized operator. Verify that unauthenticated and unauthorized users are denied protected reads and writes via both UI and direct requests.                                                   |
-| AMSAF-020 — Enable approved content and media changes | Edit an agreed content field, redeploy, and verify the public result according to the documented publication and cache behavior. Verify upload validation, image replacement, removal, and recovery after a failed media operation. |
+Historical milestone retained; implementation follows AMSAF-018 and AMSAF-042 rather than all publication preparation.
+
+
+### AMSAF-019 — Protect administrative access
+
+**Status.** Planned. **Dependencies.** AMSAF-018 and AMSAF-042.
+
+**Acceptance.** Verify sign-in and sign-out for an authorized operator. Verify that unauthenticated and unauthorized users are denied protected reads and writes via both UI and direct requests.
+
+
+### AMSAF-020 — Enable approved content and media changes
+
+**Status.** Planned. **Dependencies.** AMSAF-019 and AMSAF-042.
+
+**Acceptance.** Edit an agreed content field, redeploy, and verify the public result according to the documented publication and cache behavior. Verify upload validation, image replacement, removal, and recovery after a failed media operation.
+
+
+## Phase 3 — Quality Assurance
 
 ## EPIC-06 — Quality and Launch (M6)
 
-| Task                                     | Acceptance criteria                                                                                                                                                                                                           |
-| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| AMSAF-021 — Verify release readiness     | Record passing lint, build, type-check, and test results. Record responsive, accessibility, performance, and end-to-end results against agreed launch criteria. Exercise documented deployment and rollback steps in preview. |
-| AMSAF-022 — Launch and verify production | Record launch approval and smoke checks for the public routes, approved content, WhatsApp, admin access controls, canonical URLs, robots, and sitemap behavior on the authorized production domain.                           |
+Historical milestone retained across this phase and Publication. Deploy/rollback rehearsal moves from AMSAF-021 to AMSAF-017; no original release requirement is discarded.
+
+### AMSAF-043 — Verify complete user journeys
+
+**Status.** Planned. **Dependencies.** AMSAF-038 and AMSAF-020.
+
+**Acceptance.** Execute a route/state matrix for all service selectors and returns, homepage anchors, WhatsApp destinations, professional project listing/detail returns, both 404 paths, operator access and content/media changes. Record expected and actual results, keyboard/touch paths and direct-request authorization checks. Add repeatable E2E coverage for critical behavior beyond the current Hero-focused suite. No critical/high defect remains open.
+
+### AMSAF-044 — Verify accessibility, responsiveness, and performance
+
+**Status.** Planned. **Dependencies.** AMSAF-038 and AMSAF-020; coordinate journey evidence with AMSAF-043.
+
+**Acceptance.** Apply the independent interface matrix to all public routes and administrative states. Verify Chromium, Firefox and Safari/WebKit, and record at least one physical mobile check. Combine automated accessibility results with manual keyboard/focus review; resolve violations and incomplete findings or record justified accepted limitations. Agree performance budgets and mobile lab conditions before measurement; record loading, layout stability and interaction results, and distinguish laboratory measurements from unavailable field data. Never infer global quality from the eight catalog/SEO unit tests alone.
+
+### AMSAF-021 — Verify release readiness
+
+**Status.** Planned. **Dependencies.** AMSAF-043 and AMSAF-044.
+
+**Acceptance.** Record passing lint, build, standalone typecheck after route-type generation, tests, relevant E2E and format checks. Consolidate responsive, accessibility, performance, verified-content and authorization evidence for the exact candidate version. No critical/high defect remains; smaller exceptions require owner acceptance. Deploy/rollback rehearsal from the original criteria is retained under AMSAF-017 and must pass before AMSAF-022.
+
+**Historical acceptance.** Record passing lint, build, type-check, and test results. Record responsive, accessibility, performance, and end-to-end results against agreed launch criteria. Exercise documented deployment and rollback steps in preview.
+
+## Phase 4 — Publication
+
+### AMSAF-017 — Validate Cloudflare and public configuration
+
+**Status.** Planned. **Dependencies.** AMSAF-021, including prior global visual acceptance and functional runtime decisions in AMSAF-018.
+
+**Acceptance.** Document a repeatable non-indexable preview. Verify the public routes, metadata, assets, WhatsApp configuration, and the server capabilities needed by the panel. Document the production domain and index-enablement procedure. Smoke-test each enabled optional integration.
+
+Validate the complete candidate in the selected Cloudflare runtime, including authenticated operations, durable edits, media, bindings and cache behavior. Exercise reproducible deploy and rollback steps transferred from AMSAF-021. Decide the retained laboratories' publication treatment without breaking Hero reuse. Compare the deployed candidate with approved evidence. Preview stays non-indexable. Domain and index enablement require explicit authorization. No immediate publication deadline is assumed.
+
+### AMSAF-022 — Launch and verify production
+
+**Status.** Planned. **Dependencies.** AMSAF-017 and explicit owner launch/domain/indexing authorization.
+
+**Acceptance.** Record launch approval and smoke checks for the public routes, approved content, WhatsApp, admin access controls, canonical URLs, robots, and sitemap behavior on the authorized production domain.
+
+Record the deployed version, smoke-test results, approved indexing state and recovery outcome. Do not infer launch permission from completion of Design, AMSAF-016, or this restructuring.

@@ -110,7 +110,7 @@ test("keeps the homepage landmarks, content sections and anchor destinations", a
   );
 
   for (const [label, id] of [
-    ["Ver serviços e preços", "servicos"],
+    ["Ver serviços", "servicos"],
     ["Ver trabalhos", "trabalhos"],
   ]) {
     await page

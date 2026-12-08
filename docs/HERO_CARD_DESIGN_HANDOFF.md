@@ -279,4 +279,4 @@ Normal-motion production checks at 375, 820, and 1440 px observed `brand → sce
 
 The checks used a local production build. Physical devices, Safari/WebKit, Firefox, Cloudflare deployment, and a complete new axe audit were outside this validation pass. No remaining implementation blocker was found for this promotion. Existing Vite configuration-format and console-color warnings remain. No commit, push, dependency addition, source-image edit, or remote deployment was performed.
 
-**Next pending task. AMSAF-017 — Validate Cloudflare and public configuration.** Its preview/runtime, canonical-domain, and publication checks remain planned. This promotion does not start that task or authorize public indexing.
+**Historical next-task reference (superseded by the approved 2026-12-04 restructuring).** The promotion originally pointed to AMSAF-017 — Validate Cloudflare and public configuration. That task is now in Publication, after visual completeness, functionality and QA. The next actionable task is AMSAF-040, after completed AMSAF-039. This does not reopen AMSAF-016, change Hero approval, start publication work or authorize public indexing.

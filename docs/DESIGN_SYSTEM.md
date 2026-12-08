@@ -1,5 +1,11 @@
 # AMSAF design system
 
+## Current approval scope and tool context
+
+The owner-approved reassessment on 2026-12-04 preserves identity/tokens and shared-component approvals but requires independent final review for all other sections/pages. **The homepage Hero has final section-level approval; AMSAF-016 remains Done. The Digital Presence static composition is approved with its final requested accent implemented; AMSAF-040 remains In progress by owner instruction.** November page/capture approvals are historical baseline evidence. AMSAF-031 through AMSAF-038 are reopened. AMSAF-040 is next; AMSAF-045 consolidates the homepage, and AMSAF-038 remains the global public visual checkpoint. No redesign is implied.
+
+Root [PRODUCT.md](../PRODUCT.md) records confirmed product truth. Root [DESIGN.md](../DESIGN.md) and [.impeccable/design.json](../.impeccable/design.json) are synchronized portable tool context extracted from approved requirements and current source. This file retains detailed approval provenance and constraints. On disagreement, report and reconcile the derived context against explicit owner decisions; never silently replace approved identity. See [workflow and acceptance](FRONTEND_WORKFLOW.md).
+
 ## Confirmed structure and content
 
 The committed Claude Design exports establish the structural direction below. They provide hierarchy and navigation context. Example copy, prices, claims, media, palettes, typography, spacing, and interaction behavior need separate approval.
@@ -10,7 +16,7 @@ The committed Claude Design exports establish the structural direction below. Th
 | [Landing Pages product detail](references/P%C3%A1gina%20de%20produto%20%28%20landing-pages%29.pdf) | `/landing-pages`. Header and return to services → product selector → introduction, audience, base scope and customization, with starting-price and WhatsApp summary → footer with professional portfolio link.                               |
 | [Professional portfolio](references/Portf%C3%B3lio%20profissional%20%28%20portfolio%29.pdf)        | `/portfolio`. Professional section navigation → introduction → skills → experience and education → software projects → return to commercial services.                                                                                        |
 
-Four dedicated product pages are required for M1. The Landing Pages export provides the shared product-detail structure. The service slugs are approved in the [public route map](ARCHITECTURE.md#approved-public-routes). The Portfolios product is a commercial service with its own route. The M1 checklist below specifies the approved treatment of the homepage preview and checklist.
+Four dedicated product pages are required for M1. The Landing Pages export provides the shared product-detail structure. The service slugs are approved in the [public route map](ARCHITECTURE.md#approved-public-routes). The Portfolios product is a commercial service with its own route. The M1 checklist below preserves the historical static treatment. The preview was superseded by AMSAF-016; the current presence/checklist final review is AMSAF-040.
 
 - The commercial homepage at `/` explains the four service categories, their standard scopes, and approved starting prices. It presents customized proposals and recurring maintenance as options. Use the [commercial offer](commercial-offer.md#confirmed-prices-and-baseline-scopes) for the homepage and service pages, and format prices for Brazilian Portuguese.
 - The professional portfolio at `/portfolio` presents Antônio Marcos and verified work. Its purpose is distinct from the Portfolios service.
@@ -199,7 +205,7 @@ Fluid sizes interpolate between the 320–375 px and 1280 px values shown.
 | `radius-control` | `0.375rem` (6 px) | Buttons, menu button, skip link, service selector items. |
 | `radius-card` | `0.625rem` (10 px) | Cards, price summary, mobile navigation panel, illustrative preview window. |
 
-Borders are 1 px. Rules separate editorial rows and scope rows at full width. The price divider is a 1 px dashed `rule`. Do not use pill shapes, shadows, or gradients.
+Borders are 1 px. Rules separate editorial rows and scope rows at full width. The price divider is a 1 px dashed `rule`. For shared foundations, do not introduce pill shapes, shadows, or gradients. The final approved cinematic Hero is a scoped exception: preserve its existing depth, shadows and gradients under AMSAF-016; do not generalize those effects to other sections.
 
 ### Responsive layout
 
@@ -345,7 +351,7 @@ Display tokens set size, line height, tracking, and weight. Pair them with `font
 
 ### Homepage hero and preview
 
-The following static preview and two-column homepage treatment is historical. On 2026-12-04, the owner approved replacing it with the [cinematic Hero](#experimental-hero) at `/`. The other commercial homepage sections retain their approved structure and treatment.
+The following static preview and two-column homepage treatment is historical. On 2026-12-04, the owner approved replacing it with the [cinematic Hero](#experimental-hero) at `/`. The other commercial homepage sections retain their implemented structure, but their final composition and visual approval remain pending individual review under the 2026-12-04 reassessment.
 
 Highlight only “seu trabalho” in the approved hero heading using `accent` (`#3973FF`). The illustrative browser keeps the AMSAF `surface` frame and uses a separate warm palette inside the mock site. Use cream `#F1ECE6` for the mock background, `#282119` and `#655A4E` for text, and `#D8CEC0` and `#E2D8CB` for the decorative tiles.
 

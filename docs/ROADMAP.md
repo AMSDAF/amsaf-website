@@ -1,6 +1,19 @@
 # AMSAF roadmap
 
-The Claude Design prototype defines the structural direction. Visual details are subject to refinement. The [backlog](BACKLOG.md) tracks individual tasks and completion evidence.
+The Claude Design prototype defines structural direction. The owner-approved 2026-12-04 reassessment makes Design, Functionality, Quality Assurance and Publication the operational phases. M1–M6 below remain historical scope references; their numbering no longer mandates publication preparation before visual completeness. The [backlog](BACKLOG.md) owns current task status and acceptance.
+
+## Current development stage and phases
+
+M1 structure and shared foundations are delivered. The homepage Hero has final section-level visual approval; AMSAF-016 stays Done. The Digital Presence static composition is approved with the final requested accent implemented; AMSAF-040 is Done following final local QA on 2026-12-08. Other sections/pages need individual review. There is no immediate publication deadline.
+
+| Phase | Tasks | Exit gate |
+| --- | --- | --- |
+| Design | 039 (Done), 040 (Done), 031–038 (reopened), 041, 045 | Per-surface acceptance, homepage checkpoint 045, then global 038 |
+| Functionality | 018, 042, 019, 020 | Runtime/provider proofs, reviewed panel workflows, secure persistent editing/media |
+| Quality Assurance | 043, 044, 021 | Journeys, accessibility/responsiveness/performance and candidate checks |
+| Publication | 017, 022 | Reproducible preview and rollback, then explicit launch authorization |
+
+**AMSAF-040 is Done.** Its final local QA is complete; the next surface requires planning selection. Other sections, integrated QA and publication retain their independent gates.
 
 ## Digital Presence checkpoint (AMSAF-040)
 
@@ -33,7 +46,7 @@ The Claude Design prototype defines the structural direction. Visual details are
 
 ## M3 — Personality and Interactivity
 
-**Status.** Done. The owner granted final approval of the cinematic Hero and authorized its promotion to `/` on 2026-12-04. AMSAF-016 records the homepage, navigation, accessibility, responsive, and interaction validation. The next pending task is AMSAF-017 in M4.
+**Status.** Done. The owner granted final approval of the cinematic Hero and authorized its promotion to `/` on 2026-12-04. AMSAF-016 records the homepage, navigation, accessibility, responsive, and interaction validation. The historical next-task reference to AMSAF-017 is superseded: AMSAF-040 is next, and AMSAF-017 belongs to Publication. This does not reopen AMSAF-016 or make unreviewed pages complete.
 
 **Scope.** Select and implement interactions that express Antônio Marcos's personality while keeping service discovery and contact straightforward.
 
@@ -44,7 +57,9 @@ The Claude Design prototype defines the structural direction. Visual details are
 
 ## M4 — Configuration and Integrations
 
-**Scope.** Configure the canonical URL and WhatsApp destination, validate the Cloudflare runtime, and make decisions on authentication, content storage, and media delivery. Assess optional integrations separately.
+**Current mapping.** AMSAF-018 belongs to Functionality and validates only the runtime/provider capabilities needed before the panel. Complete environment, domain, preview and optional integration validation belongs to AMSAF-017 in Publication. The following original scope and criteria remain historical requirements, allocated between those tasks.
+
+**Historical scope.** Configure the canonical URL and WhatsApp destination, validate the Cloudflare runtime, and make decisions on authentication, content storage, and media delivery. Assess optional integrations separately.
 
 **Success criteria**
 
@@ -54,7 +69,7 @@ The Claude Design prototype defines the structural direction. Visual details are
 
 ## M5 — Administrative Panel
 
-**Scope.** Build a protected panel for approved content and media workflows once M4 validates the integration choices.
+**Scope.** Build a protected panel in Functionality after AMSAF-018 validates the integration choices and AMSAF-042 accepts the workflows. It does not wait for publication preparation in AMSAF-017.
 
 **Success criteria**
 
@@ -63,6 +78,8 @@ The Claude Design prototype defines the structural direction. Visual details are
 - A preview exercise verifies upload validation, image replacement and removal, and recovery from a failed media operation.
 
 ## M6 — Quality and Launch
+
+**Current mapping.** AMSAF-043/044/021 complete Quality Assurance. AMSAF-017 then rehearses deployment/rollback and validates the publication environment. AMSAF-022 requires explicit launch approval. The original combined criteria below remain traceable across those phases.
 
 **Scope.** Validate the public routes and admin flow, review launch content, and release to the authorized production domain.
 

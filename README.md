@@ -12,13 +12,19 @@ AMSAF is Antônio Marcos's independent developer identity and the name of his of
 
 The approved routes also include `/contato` for contact and `/portfolio/projetos/[slug]` for project details. WhatsApp is the primary contact channel. The site uses no contact forms, artificial scarcity, or manipulative sales tactics. Public content is in Brazilian Portuguese. Project documentation and technical conventions are in English.
 
-The Claude Design prototype establishes the structural direction. Visual identity and interaction details are open for refinement. The AMSAF commercial homepage runs at `/`, with service details at `/landing-pages`, `/portfolios`, `/institucionais`, and `/comerciais`. The professional portfolio runs at `/portfolio` and contact guidance is available at `/contato`. The portfolio links to the approved project detail for Emilly Araújo Fotografia.
+The Claude Design prototype establishes structural direction. Preserve the approved identity and Hero; other sections and pages require individual final visual review. The AMSAF commercial homepage runs at `/`, with service details at `/landing-pages`, `/portfolios`, `/institucionais`, and `/comerciais`. The professional portfolio runs at `/portfolio` and contact guidance is available at `/contato`. The portfolio links to the approved project detail for Emilly Araújo Fotografia.
 
 The homepage now uses the owner-approved cinematic Hero, promoted under AMSAF-016. Its implementation lives in `frontend/src/app/(home)/_components/hero/`, with optimized illustrative assets in `frontend/public/gallery/hero/`. The former `/experimentos/hero` route is retired. [Implementation and QA](docs/HERO_CARD_DESIGN_HANDOFF.md#homepage-promotion-and-amsaf-016-completion--december-4) records the promotion and final homepage captures.
 
 ## Digital Presence (AMSAF-040)
 
 **AMSAF-040 is Done (2026-12-08).** The owner-approved section at `/#presenca-digital` includes final copy/accent, four desktop cards, tablet grid, accessible native mobile carousel, progressive entrances, overlapping mobile indicator/counter fades, backward-aware indicator feedback and stationary shared desktop lighting. Background continuity preserves the Hero; reduced motion and no-JS content remain supported. Final local QA passed 51 Edge browser cases, eight unit tests, lint, typecheck and production build. See [final QA, reused evidence and platform limitations](docs/AMSAF-040-FINAL-QA.md). No publication is authorized.
+
+## Current development stage
+
+Structure and shared foundations are delivered; the base UI is not the final visual product. The homepage Hero has final section-level approval, and AMSAF-016 remains Done. The Digital Presence static composition is approved with its final accent verified; AMSAF-040 is Done following owner-approved final local QA on 2026-12-08. The approved order is **Design → Functionality → Quality Assurance → Publication**, with no immediate publication deadline. AMSAF-031 through AMSAF-038 are reopened; AMSAF-017 and AMSAF-022 belong to Publication. AMSAF-039 is completed; **AMSAF-040 is Done** with the Exploration 4 static argument cards at `/#presenca-digital`, reused by `/experimentos/presenca-digital`. The approved new marketing copy replaces the old checklist. The final static composition, native carousel, motion and ambient lighting are owner-approved; local QA and closure are recorded in [the final report](docs/AMSAF-040-FINAL-QA.md). See the [Exploration 4 review](docs/AMSAF-040-CARDS.md).
+
+Use [PRODUCT.md](PRODUCT.md) and [DESIGN.md](DESIGN.md) for Impeccable context, the [detailed design system](docs/DESIGN_SYSTEM.md) for approval provenance, and the [frontend workflow](docs/FRONTEND_WORKFLOW.md) for independent section acceptance. See the [AMSAF-040 preparation](docs/AMSAF-040.md). Current task status lives in the backlog; historical evidence is preserved.
 
 ## Local development
 

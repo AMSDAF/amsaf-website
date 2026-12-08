@@ -1,0 +1,633 @@
+{
+  "shifts": [],
+  "longTasks": [
+    60,
+    65
+  ],
+  "gaps": [
+    2.600000000000364,
+    8.399999999999636,
+    8.300000000000182,
+    8.399999999999636,
+    8.300000000000182,
+    8.399999999999636,
+    8.300000000000182,
+    8.199999999999818,
+    8.400000000000546,
+    8.399999999999636,
+    8.5,
+    16.600000000000364,
+    8.199999999999818,
+    8.300000000000182,
+    8.5,
+    8.199999999999818,
+    16.699999999999818,
+    8.300000000000182,
+    8.800000000000182,
+    7.899999999999636,
+    16.699999999999818,
+    8.300000000000182,
+    8.400000000000546,
+    8.199999999999818,
+    8.399999999999636,
+    8.300000000000182,
+    8.399999999999636,
+    8.300000000000182,
+    8.400000000000546,
+    8.199999999999818,
+    8.5,
+    8.099999999999454,
+    8.600000000000364,
+    8.199999999999818,
+    8.400000000000546,
+    8.399999999999636,
+    8.199999999999818,
+    8.400000000000546,
+    8.299999999999272,
+    8.300000000000182,
+    8.300000000000182,
+    8.399999999999636,
+    8.400000000000546,
+    8.300000000000182,
+    8.299999999999272,
+    8.400000000000546,
+    16.5,
+    8.5,
+    16.5,
+    66.69999999999982,
+    16.699999999999818,
+    8.5,
+    8.199999999999818,
+    8.400000000000546,
+    16.800000000000182,
+    8.199999999999818,
+    8.199999999999818,
+    8.5,
+    8.199999999999818,
+    41.69999999999982,
+    8.400000000000546,
+    8.300000000000182,
+    8.599999999999454,
+    8.100000000000364,
+    8.399999999999636,
+    8.199999999999818,
+    8.400000000000546,
+    8.199999999999818,
+    8.600000000000364,
+    66.59999999999945,
+    58.30000000000018,
+    300.10000000000036,
+    208.29999999999927,
+    116.60000000000036,
+    16.699999999999818,
+    41.600000000000364
+  ],
+  "start": 6645.399999976158,
+  "frames": [
+    {
+      "elapsed": 1868.6000000238419,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 540,
+          "state": "finished"
+        },
+        {
+          "id": "presence-accent",
+          "time": 708.4440000019968,
+          "state": "running"
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 525,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-1",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-2",
+          "time": 570.0000000000001,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-3",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-4",
+          "time": 570.0000000000001,
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "elapsed": 2443.199999988079,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 540,
+          "state": "finished"
+        },
+        {
+          "id": "presence-accent",
+          "time": 820,
+          "state": "finished"
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 525,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-1",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-2",
+          "time": 570.0000000000001,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-3",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-4",
+          "time": 570.0000000000001,
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "elapsed": 3013.399999976158,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 540,
+          "state": "finished"
+        },
+        {
+          "id": "presence-accent",
+          "time": 820,
+          "state": "finished"
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 525,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-1",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-2",
+          "time": 570.0000000000001,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-3",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-4",
+          "time": 570.0000000000001,
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "elapsed": 3722.800000011921,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 540,
+          "state": "finished"
+        },
+        {
+          "id": "presence-accent",
+          "time": 820,
+          "state": "finished"
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 525,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-1",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-2",
+          "time": 570.0000000000001,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-3",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-4",
+          "time": 570.0000000000001,
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "elapsed": 4342.100000023842,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 540,
+          "state": "finished"
+        },
+        {
+          "id": "presence-accent",
+          "time": 820,
+          "state": "finished"
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 525,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-1",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-2",
+          "time": 570.0000000000001,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-3",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-4",
+          "time": 570.0000000000001,
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "elapsed": 4974.899999976158,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 540,
+          "state": "finished"
+        },
+        {
+          "id": "presence-accent",
+          "time": 820,
+          "state": "finished"
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 525,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-1",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-2",
+          "time": 570.0000000000001,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-3",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-4",
+          "time": 570.0000000000001,
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "elapsed": 5504.600000023842,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 540,
+          "state": "finished"
+        },
+        {
+          "id": "presence-accent",
+          "time": 820,
+          "state": "finished"
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 525,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-1",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-2",
+          "time": 570.0000000000001,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-3",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-4",
+          "time": 570.0000000000001,
+          "state": "finished"
+        }
+      ]
+    },
+    {
+      "elapsed": 6959.5,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 540,
+          "state": "finished"
+        },
+        {
+          "id": "presence-accent",
+          "time": 820,
+          "state": "finished"
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 525,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-1",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-2",
+          "time": 570.0000000000001,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-3",
+          "time": 500,
+          "state": "finished"
+        },
+        {
+          "id": "presence-card-4",
+          "time": 570.0000000000001,
+          "state": "finished"
+        }
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "id": "presence-heading",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 540,
+        "easing": "cubic-bezier(0.38, 0, 0.28, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "frames": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "translateY(8px)",
+          "opacity": "0.88",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "none",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "id": "presence-accent",
+      "timing": {
+        "delay": 100,
+        "direction": "normal",
+        "duration": 720,
+        "easing": "cubic-bezier(0.38, 0, 0.28, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "frames": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "color": "rgb(57, 115, 255)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 0.45,
+          "easing": "linear",
+          "composite": "auto",
+          "color": "rgb(110, 152, 255)",
+          "computedOffset": 0.45
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "color": "rgb(57, 115, 255)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "id": "presence-paragraph",
+      "timing": {
+        "delay": 65,
+        "direction": "normal",
+        "duration": 460,
+        "easing": "cubic-bezier(0.38, 0, 0.28, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "frames": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "translateY(6px)",
+          "opacity": "0.9",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "none",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "id": "presence-card-1",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 500,
+        "easing": "cubic-bezier(0.38, 0, 0.28, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "frames": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "translateY(10px)",
+          "opacity": "0.86",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "none",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "id": "presence-card-2",
+      "timing": {
+        "delay": 70,
+        "direction": "normal",
+        "duration": 500,
+        "easing": "cubic-bezier(0.38, 0, 0.28, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "frames": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "translateY(10px)",
+          "opacity": "0.86",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "none",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "id": "presence-card-3",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 500,
+        "easing": "cubic-bezier(0.38, 0, 0.28, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "frames": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "translateY(10px)",
+          "opacity": "0.86",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "none",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "id": "presence-card-4",
+      "timing": {
+        "delay": 70,
+        "direction": "normal",
+        "duration": 500,
+        "easing": "cubic-bezier(0.38, 0, 0.28, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "frames": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "translateY(10px)",
+          "opacity": "0.86",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "none",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ]
+    }
+  ],
+  "overflow": false
+}

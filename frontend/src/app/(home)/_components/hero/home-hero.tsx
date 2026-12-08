@@ -18,7 +18,7 @@ export function HomeHero() {
         <div className="actions mt-7 flex flex-wrap justify-center gap-3">
           <ActionLink
             href="/#servicos"
-            label="Ver serviços e preços"
+            label="Ver serviços"
             variant="accent-primary"
           />
           <ActionLink

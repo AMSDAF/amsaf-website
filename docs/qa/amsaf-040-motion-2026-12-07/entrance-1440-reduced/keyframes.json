@@ -1,0 +1,117 @@
+{
+  "method": "WAAPI playback paused only by QA instrumentation; original keyframes/easing rendered at deterministic currentTime. Live video/report retained separately.",
+  "frames": [
+    {
+      "clockMs": 0,
+      "animations": [],
+      "heading": {
+        "opacity": "1",
+        "transform": "none"
+      },
+      "cardOpacity": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "clockMs": 70,
+      "animations": [],
+      "heading": {
+        "opacity": "1",
+        "transform": "none"
+      },
+      "cardOpacity": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "clockMs": 140,
+      "animations": [],
+      "heading": {
+        "opacity": "1",
+        "transform": "none"
+      },
+      "cardOpacity": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "clockMs": 250,
+      "animations": [],
+      "heading": {
+        "opacity": "1",
+        "transform": "none"
+      },
+      "cardOpacity": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "clockMs": 400,
+      "animations": [],
+      "heading": {
+        "opacity": "1",
+        "transform": "none"
+      },
+      "cardOpacity": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "clockMs": 600,
+      "animations": [],
+      "heading": {
+        "opacity": "1",
+        "transform": "none"
+      },
+      "cardOpacity": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "clockMs": 720,
+      "animations": [],
+      "heading": {
+        "opacity": "1",
+        "transform": "none"
+      },
+      "cardOpacity": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "clockMs": 900,
+      "animations": [],
+      "heading": {
+        "opacity": "1",
+        "transform": "none"
+      },
+      "cardOpacity": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  ]
+}

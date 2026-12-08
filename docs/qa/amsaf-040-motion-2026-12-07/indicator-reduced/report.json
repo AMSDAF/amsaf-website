@@ -1,0 +1,237 @@
+{
+  "method": "Native horizontal scroll to second snap; actual CSS segment transitions paused only for deterministic inspection.",
+  "reduced": true,
+  "frames": [
+    {
+      "clockMs": 0,
+      "counter": "02 / 04",
+      "scrollLeft": 293,
+      "segments": [
+        {
+          "color": "rgb(57, 115, 255)",
+          "active": false
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": true
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        }
+      ],
+      "animations": [
+        {
+          "duration": 80,
+          "property": "background-color"
+        },
+        {
+          "duration": 80,
+          "property": "background-color"
+        }
+      ]
+    },
+    {
+      "clockMs": 30,
+      "counter": "02 / 04",
+      "scrollLeft": 293,
+      "segments": [
+        {
+          "color": "rgb(47, 68, 119)",
+          "active": false
+        },
+        {
+          "color": "rgb(52, 89, 181)",
+          "active": true
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        }
+      ],
+      "animations": [
+        {
+          "duration": 80,
+          "property": "background-color"
+        },
+        {
+          "duration": 80,
+          "property": "background-color"
+        }
+      ]
+    },
+    {
+      "clockMs": 60,
+      "counter": "02 / 04",
+      "scrollLeft": 293,
+      "segments": [
+        {
+          "color": "rgb(43, 45, 53)",
+          "active": false
+        },
+        {
+          "color": "rgb(56, 112, 247)",
+          "active": true
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        }
+      ],
+      "animations": [
+        {
+          "duration": 80,
+          "property": "background-color"
+        },
+        {
+          "duration": 80,
+          "property": "background-color"
+        }
+      ]
+    },
+    {
+      "clockMs": 80,
+      "counter": "02 / 04",
+      "scrollLeft": 293,
+      "segments": [
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        },
+        {
+          "color": "rgb(57, 115, 255)",
+          "active": true
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        }
+      ],
+      "animations": [
+        {
+          "duration": 80,
+          "property": "background-color"
+        },
+        {
+          "duration": 80,
+          "property": "background-color"
+        }
+      ]
+    },
+    {
+      "clockMs": 120,
+      "counter": "02 / 04",
+      "scrollLeft": 293,
+      "segments": [
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        },
+        {
+          "color": "rgb(57, 115, 255)",
+          "active": true
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        }
+      ],
+      "animations": [
+        {
+          "duration": 80,
+          "property": "background-color"
+        },
+        {
+          "duration": 80,
+          "property": "background-color"
+        }
+      ]
+    },
+    {
+      "clockMs": 180,
+      "counter": "02 / 04",
+      "scrollLeft": 293,
+      "segments": [
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        },
+        {
+          "color": "rgb(57, 115, 255)",
+          "active": true
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        }
+      ],
+      "animations": [
+        {
+          "duration": 80,
+          "property": "background-color"
+        },
+        {
+          "duration": 80,
+          "property": "background-color"
+        }
+      ]
+    },
+    {
+      "clockMs": 260,
+      "counter": "02 / 04",
+      "scrollLeft": 293,
+      "segments": [
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        },
+        {
+          "color": "rgb(57, 115, 255)",
+          "active": true
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        },
+        {
+          "color": "rgb(42, 42, 45)",
+          "active": false
+        }
+      ],
+      "animations": [
+        {
+          "duration": 80,
+          "property": "background-color"
+        },
+        {
+          "duration": 80,
+          "property": "background-color"
+        }
+      ]
+    }
+  ]
+}

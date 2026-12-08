@@ -1,0 +1,159 @@
+{
+  "method": "Isolated production Edge normal preference; Hero unchanged in both paths. Control finishes only presence WAAPI immediately via QA instrumentation. Two visits each; no screenshots/video/throttling.",
+  "results": [
+    {
+      "width": 1440,
+      "disablePresence": true,
+      "run": 1,
+      "maxGapMs": 166.79999999999927,
+      "p95GapMs": 25,
+      "slowFrames": [
+        {
+          "at": 193.20000001192057,
+          "gap": 166.79999999999927
+        },
+        {
+          "at": 293.20000001192057,
+          "gap": 100
+        },
+        {
+          "at": 401.6000000119211,
+          "gap": 108.40000000000055
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "disablePresence": true,
+      "run": 2,
+      "maxGapMs": 141.69999999999982,
+      "p95GapMs": 16.600000000000364,
+      "slowFrames": [
+        {
+          "at": 192.80000000000018,
+          "gap": 141.69999999999982
+        },
+        {
+          "at": 926.3000000000002,
+          "gap": 41.69999999999982
+        },
+        {
+          "at": 1059.6999999999998,
+          "gap": 125
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "disablePresence": false,
+      "run": 1,
+      "maxGapMs": 124.99999999999955,
+      "p95GapMs": 8.5,
+      "slowFrames": [
+        {
+          "at": 194.5999999880787,
+          "gap": 124.99999999999955
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "disablePresence": false,
+      "run": 2,
+      "maxGapMs": 16.799999999999272,
+      "p95GapMs": 8.5,
+      "slowFrames": []
+    },
+    {
+      "width": 375,
+      "disablePresence": true,
+      "run": 1,
+      "maxGapMs": 100.19999999999982,
+      "p95GapMs": 41.899999999999636,
+      "slowFrames": [
+        {
+          "at": 95.00000001192075,
+          "gap": 58.399999999999636
+        },
+        {
+          "at": 170.00000001192075,
+          "gap": 75
+        },
+        {
+          "at": 253.30000001192093,
+          "gap": 83.30000000000018
+        },
+        {
+          "at": 353.50000001192075,
+          "gap": 100.19999999999982
+        },
+        {
+          "at": 895.3000000119209,
+          "gap": 41.899999999999636
+        },
+        {
+          "at": 1153.4000000119213,
+          "gap": 41.30000000000018
+        },
+        {
+          "at": 1453.5000000119207,
+          "gap": 41.599999999999454
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "disablePresence": true,
+      "run": 2,
+      "maxGapMs": 42.19999999999982,
+      "p95GapMs": 16.700000000000728,
+      "slowFrames": [
+        {
+          "at": 1339.599999976158,
+          "gap": 42.19999999999982
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "disablePresence": false,
+      "run": 1,
+      "maxGapMs": 33.599999999999454,
+      "p95GapMs": 25.099999999999454,
+      "slowFrames": []
+    },
+    {
+      "width": 375,
+      "disablePresence": false,
+      "run": 2,
+      "maxGapMs": 57.900000000000546,
+      "p95GapMs": 41.69999999999982,
+      "slowFrames": [
+        {
+          "at": 78,
+          "gap": 49.899999999999636
+        },
+        {
+          "at": 253,
+          "gap": 49.80000000000018
+        },
+        {
+          "at": 319.8000000000002,
+          "gap": 41.69999999999982
+        },
+        {
+          "at": 703.1000000000004,
+          "gap": 57.900000000000546
+        },
+        {
+          "at": 845,
+          "gap": 41.19999999999982
+        },
+        {
+          "at": 1186.6000000000004,
+          "gap": 41.70000000000073
+        }
+      ]
+    }
+  ]
+}

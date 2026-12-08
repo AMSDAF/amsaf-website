@@ -1,0 +1,349 @@
+{
+  "method": "WAAPI playback paused only by QA instrumentation; original keyframes/easing rendered at deterministic currentTime. Live video/report retained separately.",
+  "frames": [
+    {
+      "clockMs": 0,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 0
+        },
+        {
+          "id": "presence-accent",
+          "time": 0
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 0
+        },
+        {
+          "id": "presence-card-1",
+          "time": 0
+        },
+        {
+          "id": "presence-card-2",
+          "time": 0
+        },
+        {
+          "id": "presence-card-3",
+          "time": 0
+        },
+        {
+          "id": "presence-card-4",
+          "time": 0
+        }
+      ],
+      "heading": {
+        "opacity": "0.88",
+        "transform": "matrix(1, 0, 0, 1, 0, 8)"
+      },
+      "cardOpacity": [
+        "0.86",
+        "0.86",
+        "0.86",
+        "0.86"
+      ]
+    },
+    {
+      "clockMs": 70,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 70
+        },
+        {
+          "id": "presence-accent",
+          "time": 70
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 70
+        },
+        {
+          "id": "presence-card-1",
+          "time": 70
+        },
+        {
+          "id": "presence-card-2",
+          "time": 70
+        },
+        {
+          "id": "presence-card-3",
+          "time": 70
+        },
+        {
+          "id": "presence-card-4",
+          "time": 70
+        }
+      ],
+      "heading": {
+        "opacity": "0.885846",
+        "transform": "matrix(1, 0, 0, 1, 0, 7.61026)"
+      },
+      "cardOpacity": [
+        "0.868109",
+        "0.86",
+        "0.868109",
+        "0.86"
+      ]
+    },
+    {
+      "clockMs": 140,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 140
+        },
+        {
+          "id": "presence-accent",
+          "time": 140
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 140
+        },
+        {
+          "id": "presence-card-1",
+          "time": 140
+        },
+        {
+          "id": "presence-card-2",
+          "time": 140
+        },
+        {
+          "id": "presence-card-3",
+          "time": 140
+        },
+        {
+          "id": "presence-card-4",
+          "time": 140
+        }
+      ],
+      "heading": {
+        "opacity": "0.908827",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.07822)"
+      },
+      "cardOpacity": [
+        "0.899967",
+        "0.868109",
+        "0.899967",
+        "0.868109"
+      ]
+    },
+    {
+      "clockMs": 250,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 250
+        },
+        {
+          "id": "presence-accent",
+          "time": 250
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 250
+        },
+        {
+          "id": "presence-card-1",
+          "time": 250
+        },
+        {
+          "id": "presence-card-2",
+          "time": 250
+        },
+        {
+          "id": "presence-card-3",
+          "time": 250
+        },
+        {
+          "id": "presence-card-4",
+          "time": 250
+        }
+      ],
+      "heading": {
+        "opacity": "0.96116",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.58934)"
+      },
+      "cardOpacity": [
+        "0.962677",
+        "0.92606",
+        "0.962677",
+        "0.92606"
+      ]
+    },
+    {
+      "clockMs": 400,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 400
+        },
+        {
+          "id": "presence-accent",
+          "time": 400
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 400
+        },
+        {
+          "id": "presence-card-1",
+          "time": 400
+        },
+        {
+          "id": "presence-card-2",
+          "time": 400
+        },
+        {
+          "id": "presence-card-3",
+          "time": 400
+        },
+        {
+          "id": "presence-card-4",
+          "time": 400
+        }
+      ],
+      "heading": {
+        "opacity": "0.993518",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.432151)"
+      },
+      "cardOpacity": [
+        "0.995749",
+        "0.98584",
+        "0.995749",
+        "0.98584"
+      ]
+    },
+    {
+      "clockMs": 600,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 600
+        },
+        {
+          "id": "presence-accent",
+          "time": 600
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 600
+        },
+        {
+          "id": "presence-card-1",
+          "time": 600
+        },
+        {
+          "id": "presence-card-2",
+          "time": 600
+        },
+        {
+          "id": "presence-card-3",
+          "time": 600
+        },
+        {
+          "id": "presence-card-4",
+          "time": 600
+        }
+      ],
+      "heading": {
+        "opacity": "1",
+        "transform": "none"
+      },
+      "cardOpacity": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "clockMs": 720,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 720
+        },
+        {
+          "id": "presence-accent",
+          "time": 720
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 720
+        },
+        {
+          "id": "presence-card-1",
+          "time": 720
+        },
+        {
+          "id": "presence-card-2",
+          "time": 720
+        },
+        {
+          "id": "presence-card-3",
+          "time": 720
+        },
+        {
+          "id": "presence-card-4",
+          "time": 720
+        }
+      ],
+      "heading": {
+        "opacity": "1",
+        "transform": "none"
+      },
+      "cardOpacity": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "clockMs": 900,
+      "animations": [
+        {
+          "id": "presence-heading",
+          "time": 900
+        },
+        {
+          "id": "presence-accent",
+          "time": 900
+        },
+        {
+          "id": "presence-paragraph",
+          "time": 900
+        },
+        {
+          "id": "presence-card-1",
+          "time": 900
+        },
+        {
+          "id": "presence-card-2",
+          "time": 900
+        },
+        {
+          "id": "presence-card-3",
+          "time": 900
+        },
+        {
+          "id": "presence-card-4",
+          "time": 900
+        }
+      ],
+      "heading": {
+        "opacity": "1",
+        "transform": "none"
+      },
+      "cardOpacity": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  ]
+}

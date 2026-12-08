@@ -1,0 +1,65 @@
+{
+  "environment": "Windows desktop, installed Edge headless, production Next build on localhost:3143, no CPU/network throttling; one browser context at a time; no simultaneous tests/screenshots/video. 1500ms per case, not a physical-device or statistical benchmark.",
+  "results": [
+    {
+      "width": 1440,
+      "reduced": false,
+      "frames": 143,
+      "maxGapMs": 159.10000000000036,
+      "p95GapMs": 8.5,
+      "longTasks": [],
+      "layoutShifts": [],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "reduced": true,
+      "frames": 181,
+      "maxGapMs": 17.800000000000182,
+      "p95GapMs": 8.5,
+      "longTasks": [],
+      "layoutShifts": [],
+      "overflow": false
+    },
+    {
+      "width": 820,
+      "reduced": false,
+      "frames": 145,
+      "maxGapMs": 133.39999999999964,
+      "p95GapMs": 8.5,
+      "longTasks": [],
+      "layoutShifts": [],
+      "overflow": false
+    },
+    {
+      "width": 820,
+      "reduced": true,
+      "frames": 182,
+      "maxGapMs": 8.600000000000364,
+      "p95GapMs": 8.400000000000546,
+      "longTasks": [],
+      "layoutShifts": [],
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "reduced": false,
+      "frames": 162,
+      "maxGapMs": 166.69999999999982,
+      "p95GapMs": 8.5,
+      "longTasks": [],
+      "layoutShifts": [],
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "reduced": true,
+      "frames": 182,
+      "maxGapMs": 8.5,
+      "p95GapMs": 8.5,
+      "longTasks": [],
+      "layoutShifts": [],
+      "overflow": false
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T18:41:55.838076+00:00",
+  "title": "Design System: AMSAF",
+  "extensions": {
+    "motion": [
+      {
+        "name": "shared-color-transition",
+        "value": "150ms ease",
+        "purpose": "Existing color, background and border state changes."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Existing shared ActionLink variant; excerpt for documentation, not page approval.",
+      "html": "<a class=\"ds-button-primary\" href=\"#\">Ver portfólio profissional</a>",
+      "css": ".ds-button-primary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;border-radius:var(--radius-control,6px);font:600 15px/1.25 Instrument Sans, sans-serif;text-decoration:none;transition:color 150ms ease,background-color 150ms ease,border-color 150ms ease;background:var(--color-inverse,#f4f5f1);color:var(--color-on-inverse,#0d0d0d);border:1px solid var(--color-inverse,#f4f5f1);padding:0 16px;}.ds-button-primary:hover{background:var(--color-inverse-hover,#fff);border-color:var(--color-inverse-hover,#fff);}.ds-button-primary:active{background:var(--color-inverse-active,#dcddd8);border-color:var(--color-inverse-active,#dcddd8);}.ds-button-primary:focus-visible{outline:2px solid var(--color-focus,#3973ff);outline-offset:2px;}"
+    },
+    {
+      "name": "Contact action",
+      "kind": "button",
+      "refersTo": "button-contact",
+      "description": "Existing shared ActionLink variant; excerpt for documentation, not page approval.",
+      "html": "<a class=\"ds-button-contact\" href=\"#\"><svg aria-hidden=\"true\" focusable=\"false\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.5-4A8.5 8.5 0 1 1 21 11.5Z\"/></svg>Falar pelo WhatsApp</a>",
+      "css": ".ds-button-contact{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;border-radius:var(--radius-control,6px);font:600 15px/1.25 Instrument Sans, sans-serif;text-decoration:none;transition:color 150ms ease,background-color 150ms ease,border-color 150ms ease;background:var(--color-accent,#3973ff);color:var(--color-on-accent,#0d0d0d);padding:0 18px;gap:8px;}.ds-button-contact:hover{background:var(--color-accent-hover,#5a8bff);}.ds-button-contact:active{background:var(--color-accent-active,#4a7eff);}.ds-button-contact:focus-visible{outline:2px solid var(--color-focus,#3973ff);outline-offset:2px;}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Existing shared ActionLink variant; excerpt for documentation, not page approval.",
+      "html": "<a class=\"ds-button-secondary\" href=\"#\">Ver detalhes</a>",
+      "css": ".ds-button-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;border-radius:var(--radius-control,6px);font:600 15px/1.25 Instrument Sans, sans-serif;text-decoration:none;transition:color 150ms ease,background-color 150ms ease,border-color 150ms ease;background:transparent;color:var(--color-content,#f4f5f1);border:1px solid var(--color-border-strong,#6a6c67);padding:0 16px;}.ds-button-secondary:hover{background:var(--color-surface-muted,#1a1a1d);}.ds-button-secondary:active{background:var(--color-surface-muted,#1a1a1d);border-color:var(--color-content-muted,#9d9f9a);}.ds-button-secondary:focus-visible{outline:2px solid var(--color-focus,#3973ff);outline-offset:2px;}"
+    },
+    {
+      "name": "Navigation link",
+      "kind": "nav",
+      "description": "Existing shared navigation-link treatment.",
+      "html": "<a class=\"ds-nav\" href=\"#\">Serviços</a>",
+      "css": ".ds-nav{display:inline-flex;align-items:center;min-height:44px;color:var(--color-content-muted,#9d9f9a);font:500 15px/1.4 Instrument Sans,sans-serif;text-decoration:none;}.ds-nav:hover,.ds-nav:active{color:var(--color-content,#f4f5f1);}.ds-nav:focus-visible{outline:2px solid var(--color-focus,#3973ff);outline-offset:2px;}"
+    },
+    {
+      "name": "Static checklist row",
+      "kind": "card",
+      "description": "Existing AMSAF-040 row; base implementation, visual approval pending.",
+      "html": "<div class=\"ds-checklist\">Explicar o que você faz a quem ainda não conhece seu trabalho.</div>",
+      "css": ".ds-checklist{border-radius:var(--radius-card,10px);border:1px solid var(--color-border,#1f1f21);background:var(--color-surface,#141416);color:var(--color-content-muted,#9d9f9a);padding:12px 16px;font:400 16px/1.6 Instrument Sans,sans-serif;}"
+    },
+    {
+      "name": "Hero accent-primary action",
+      "kind": "button",
+      "description": "Existing ActionLink accent-primary, preserved under AMSAF-016; not a new contact fill.",
+      "html": "<a class=\"ds-accent-primary\" href=\"#servicos\">Ver serviços e preços</a>",
+      "css": ".ds-accent-primary{display:inline-flex;min-height:44px;min-width:44px;align-items:center;justify-content:center;border:1px solid transparent;border-radius:var(--radius-control,6px);padding:0 16px;background:color-mix(in srgb,var(--color-accent,#3973ff) 92%,black);color:#fff;font:600 15px/1.25 Instrument Sans,sans-serif;text-decoration:none;transition:color 150ms ease,background-color 150ms ease,border-color 150ms ease;}.ds-accent-primary:hover{background:color-mix(in srgb,var(--color-accent,#3973ff) 94%,black);}.ds-accent-primary:active{background:color-mix(in srgb,var(--color-accent,#3973ff) 84%,black);}.ds-accent-primary:focus-visible{outline:2px solid var(--color-focus,#3973ff);outline-offset:2px;}"
+    }
+  ],
+  "narrative": {
+    "overview": "This is a scan-mode record of the existing approved dark AMSAF identity, not a redesign or approval of complete pages. It transcribes frontend/src/app/globals.css and the shared components against docs/DESIGN_SYSTEM.md. Current owner decisions and repository instructions prevail; docs/DESIGN_SYSTEM.md retains detailed approval provenance and constraints. Keep this portable snapshot and its sidecar synchronized when an approved token changes; report contradictions instead of inventing a replacement.\n\nThe approved identity combines dark neutral surfaces, one blue accent, display/body/mono roles, restrained geometric corners, a spacious Hero, compact cards and editorial professional pages. Only the homepage Hero has final section-level approval. Other section/page compositions remain under independent review.\n\nNo creative metaphor, new color ramp, new component, or new visual rejection is established here.",
+    "keyCharacteristics": [
+      "Dark identity across public routes.",
+      "Local display, body and monospace fonts.",
+      "Shared geometric primitives with visible interaction states.",
+      "Approved cinematic Hero preserved as a scoped exception."
+    ],
+    "rules": [],
+    "dos": [
+      "Do preserve approved identity, content and the Done status of AMSAF-016.",
+      "Do use accent-text for small blue text and retain visible focus.",
+      "Do verify each authorized surface in rendered mobile, tablet and desktop views."
+    ],
+    "donts": [
+      "Don't treat shared component approval or base UI as final page approval.",
+      "Don't promote conceptual Hero screenshots into verified portfolio claims.",
+      "Don't add new inputs, palettes, shadows, imagery, copy claims or motion without an approved task/decision."
+    ]
+  }
+}

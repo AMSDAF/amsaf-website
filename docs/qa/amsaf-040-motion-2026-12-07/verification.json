@@ -1,0 +1,20 @@
+{
+  "baseline": "7265ba1",
+  "existingSourceFilesChanged": [
+    "frontend/src\\app\\(home)\\_components\\presence-carousel.tsx",
+    "frontend/src\\app\\(home)\\_components\\digital-presence.css"
+  ],
+  "newApplicationFile": "frontend/src/app/(home)/_components/presence-motion.ts",
+  "heroAndUnrelatedSourcePreserved": true,
+  "checks": {
+    "e2eFullSuite": 36,
+    "additionalPassedCases": 2,
+    "unit": 8,
+    "lint": "passed",
+    "typecheck": "passed",
+    "build": "passed",
+    "scopedPrettier": "passed",
+    "gitDiffCheck": "passed"
+  },
+  "status": "In progress; awaiting owner motion validation; nothing staged or committed"
+}

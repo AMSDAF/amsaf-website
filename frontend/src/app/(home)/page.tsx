@@ -4,15 +4,10 @@ import { ActionLink } from "@/components/action-link";
 import { ContentSection } from "@/components/content-section";
 import { HomeHero } from "./_components/hero/home-hero";
 import { DigitalPresence } from "./_components/digital-presence";
+import { ServicesShowcase } from "./_components/services-showcase";
 import { commercialContact } from "@/config/contact";
 import { professionalProfile } from "@/config/professional-profile";
 import { projectDetailPath, projects } from "@/config/projects";
-import {
-  serviceMaintenanceNote,
-  serviceProposalNote,
-  services,
-} from "@/config/services";
-import { formatBrl } from "@/lib/format-brl";
 
 export const metadata: Metadata = {
   title: "AMSAF | Desenvolvimento de sites",
@@ -53,81 +48,7 @@ export default function Home() {
 
       <DigitalPresence />
 
-      <ContentSection
-        content={{
-          id: "servicos",
-          title: "Serviços e preços",
-          description: serviceProposalNote,
-        }}
-        headingLayout="split"
-      >
-        <ul
-          className="mt-10 grid gap-4 sm:grid-cols-2 lg:mt-14 lg:gap-5 xl:grid-cols-4"
-          role="list"
-        >
-          {services.map((service) => (
-            <li
-              className="flex flex-col rounded-card border border-border bg-surface p-5 sm:p-6"
-              key={service.route}
-            >
-              <h3 className="max-w-[18ch] font-display text-title">
-                {service.label}
-              </h3>
-              <p className="mt-3 text-body text-content-muted">
-                {service.summary}
-              </p>
-              <ol className="my-4" role="list">
-                {service.baseScope.map((item, index) => (
-                  <li
-                    className="flex items-baseline gap-3 border-t border-rule py-3 text-body text-content"
-                    key={item}
-                  >
-                    <span
-                      aria-hidden="true"
-                      className="shrink-0 font-mono text-label text-content-subtle"
-                    >
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ol>
-              {service.scopeNote && (
-                <p className="mb-4 text-body-sm text-content-muted">
-                  {service.scopeNote}
-                </p>
-              )}
-              <div className="mt-auto border-t border-dashed border-rule pt-4">
-                <p className="text-body-sm text-content-muted">A partir de</p>
-                <p className="mt-2 font-display text-price wrap-anywhere proportional-nums xl:[font-size:2.625rem]">
-                  {formatBrl(service.startingPriceInCentavos)}
-                </p>
-                <p className="mt-2 text-body-sm text-content-muted">
-                  Manutenção opcional de{" "}
-                  {formatBrl(service.monthlyMaintenanceInCentavos)} por mês
-                </p>
-                <div className="mt-4 flex flex-wrap gap-3 *:grow">
-                  <ActionLink
-                    aria-label={`Ver detalhes de ${service.label}`}
-                    href={service.route}
-                    label="Ver detalhes"
-                    variant="secondary"
-                  />
-                  <ActionLink {...service.contact} variant="contact" />
-                </div>
-              </div>
-            </li>
-          ))}
-        </ul>
-        <div className="mt-4 rounded-card border border-border bg-surface p-5 sm:p-6 lg:mt-5 lg:grid lg:grid-cols-12 lg:items-baseline">
-          <h3 className="max-w-[18ch] font-display text-title lg:col-span-5">
-            Depois da publicação
-          </h3>
-          <p className="mt-3 max-w-[65ch] text-body-sm text-content-muted lg:col-span-7 lg:mt-0">
-            {serviceMaintenanceNote}
-          </p>
-        </div>
-      </ContentSection>
+      <ServicesShowcase />
 
       <ContentSection
         content={{ id: "trabalhos", title: "Trabalhos selecionados" }}

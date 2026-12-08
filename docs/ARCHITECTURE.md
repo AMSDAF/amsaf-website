@@ -2,9 +2,9 @@
 
 ## Scope and baseline
 
-AMSAF is one Next.js application in `frontend/`, with project documentation at the repository root and in `docs/`. The commercial homepage, product pages, contact page, professional portfolio and project details are public routes within that application. Start with static, typed content. A protected administrative panel and persistent editing follow the integration decisions in M4. A separate backend, generic CMS, theme system, and plugin platform are outside the current scope.
+AMSAF is one Next.js application in `frontend/`, with project documentation at the repository root and in `docs/`. The commercial homepage, product pages, contact page, professional portfolio and project details are public routes within that application. Start with static, typed content. A protected administrative panel and persistent editing follow AMSAF-018 runtime/provider proofs and AMSAF-042 workflow acceptance in Functionality. Full publication preparation follows later in AMSAF-017. A separate backend, generic CMS, theme system, and plugin platform are outside the current scope.
 
-The inherited baseline is Next.js 16.4.1 with App Router and Turbopack, React and React DOM 19.3.0, TypeScript 5.9.3 in strict mode, Tailwind CSS and its Turbopack loader at 4.3.3, Vitest 3.2.4, and npm. See [package.json](../frontend/package.json) and [package-lock.json](../frontend/package-lock.json). The `@/*` alias resolves to `frontend/src/*`.
+The current application uses Next.js App Router/Turbopack, React/React DOM, strict TypeScript, Tailwind CSS, Vitest and Playwright with npm. The manifest currently declares Next.js `^16.4.6`, React/React DOM `19.3.0`, Vitest `^5.1.1` and Playwright `1.65.0`; exact installed/resolved versions are owned by [package-lock.json](../frontend/package-lock.json), not this narrative. See [package.json](../frontend/package.json) for scripts and constraints. The `@/*` alias resolves to `frontend/src/*`.
 
 ## Approved public routes
 
@@ -19,7 +19,7 @@ The inherited baseline is Next.js 16.4.1 with App Router and Turbopack, React an
 | `/portfolio`                 | Antônio Marcos's professional profile and verified project listing.  |
 | `/portfolio/projetos/[slug]` | Shared project detail structure backed by a project-specific record. |
 
-M1 uses static, typed project records with unique slugs. The portfolio listing and detail route read the same records. The build prerenders a detail page for each approved slug, and unknown slugs return HTTP 404. Each detail presents its project-specific content and renders optional technologies, decisions, results, links, and images when the record provides them. Hosting and persistence decisions remain in M4.
+M1 uses static, typed project records with unique slugs. The portfolio listing and detail route read the same records. The build prerenders a detail page for each approved slug, and unknown slugs return HTTP 404. Each detail presents its project-specific content and renders optional technologies, decisions, results, links, and images when the record provides them. Persistence/provider decisions belong to AMSAF-018; full hosting/publication verification belongs to AMSAF-017.
 
 | Location                   | Current responsibility                                                                                       |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------ |
@@ -54,7 +54,7 @@ Each of the four service routes passes its catalog record to `ServiceDetail` ins
 
 - Replace the template-specific copy, navigation, gallery examples, and metadata with AMSAF content in M1. Review the shell and component contracts for reuse across the homepage, product details, contact page, professional portfolio, and project details. The inherited package name remains `portfolio-foundation`.
 - Keep public copy in Brazilian Portuguese and document approved visual choices in M2. Existing styles provide a neutral scaffold.
-- Reassess the inherited hosting and service assumptions in M4. Vercel was a template possibility. Cloudflare is the deployment target to validate. Authentication, content and media providers, and optional analytics or search integrations remain undecided. None of these integrations are configured in the repository.
+- Reassess inherited service assumptions in AMSAF-018 (Functionality) and full hosting configuration in AMSAF-017 (Publication). Vercel was a template possibility. Cloudflare is the deployment target to validate. Authentication, content and media providers, and optional analytics or search integrations remain undecided. None of these integrations are configured in the repository.
 
 ## Technical risks and validation gates
 
@@ -65,7 +65,7 @@ Each of the four service routes passes its catalog record to `ServiceDetail` ins
 | Persistent content storage | Decide editable fields, schema, source of truth, publication and cache behavior, migrations, and recovery. Verify authorized writes, survival across redeploys, public reads, and cache refresh. Treat bundled static configuration as an initial content source.                                                                                                              |
 | Image management           | Local SVGs exercise bundled assets only. Choose storage, delivery and optimization, upload limits and validation, access controls, alt text handling, and replacement and deletion rules. Verify representative uploads and `next/image` behavior on the target runtime. Test recovery from partial failures that could leave broken references or orphaned files.             |
 
-Cloudflare's current Next.js guidance is a starting point for the compatibility check. Record the selected path and evidence in M4 before relying on it for M5. [Cloudflare Next.js deployment guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/)
+Consult Cloudflare's current Next.js guidance when executing the compatibility task. Record minimal target-runtime capability proofs in AMSAF-018 before AMSAF-019/020 depend on them; keep full preview/domain/deploy/rollback validation in AMSAF-017 after QA. A technical proof is not launch authorization. [Cloudflare Next.js deployment guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/)
 
 ## Dependency rules
 
@@ -77,6 +77,12 @@ Cloudflare's current Next.js guidance is a starting point for the compatibility 
 ## Conventions
 
 Use kebab-case for filenames and directories, PascalCase for components and types, and camelCase for functions and variables. Use English and Conventional Commits for commit messages. Use `AMSAF-###` for tasks and `EPIC-##` for epic identifiers.
+
+
+## Documentation and development gates
+
+The four phases in docs/ROADMAP.md govern execution; M1–M6 remain historical references. PRODUCT.md owns the confirmed product summary; DESIGN.md is the synchronized machine-readable visual context and docs/DESIGN_SYSTEM.md retains detailed approval provenance. docs/BACKLOG.md owns task states and independent acceptance; docs/FRONTEND_WORKFLOW.md defines the per-surface record. Do not infer final page approval from structural completion or shared primitives. AMSAF-016 remains Done. AMSAF-040 is Done after owner-approved static, functional, motion and lighting stages and final local QA. See AMSAF-040-FINAL-QA.md for accepted scope and platform limitations. Only its final local commit is authorized; no push or deployment.
+
 
 ## AMSAF-040 presence section and mobile carousel
 
