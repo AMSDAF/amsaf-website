@@ -1,5 +1,16 @@
 .digital-presence {
   padding-block: clamp(4rem, 2.5rem + 5vw, 6rem);
+  /* Continue the Hero's lower light at its existing scale, without changing the Hero.
+     Its farthest-corner ellipse has radii 92%/83% times sqrt(2);
+     its center sits 17% of the Hero height above this section's boundary. */
+  background:
+    radial-gradient(
+      ellipse 130.1076% calc(var(--hero-background-height, 100svh) * 1.1738) at
+        92% calc(var(--hero-background-height, 100svh) * -0.17),
+      #161616 0,
+      transparent 42%
+    ),
+    linear-gradient(180deg, #060606 0%, var(--color-canvas) 72%);
 }
 
 .digital-presence-arguments {
@@ -142,5 +153,48 @@
     ~ .digital-presence-position
     .bg-accent {
     animation: none;
+  }
+}
+
+/* One fixed field around the group; only its light intensity changes. */
+@keyframes presence-shared-light {
+  0%,
+  12%,
+  88%,
+  100% {
+    opacity: 0.08;
+  }
+  48% {
+    opacity: 0.8;
+  }
+}
+@media (width >= 80rem) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .digital-presence-arguments {
+    position: relative;
+    isolation: isolate;
+  }
+  .digital-presence-arguments::before {
+    content: "";
+    position: absolute;
+    inset: -3rem 0;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(
+      ellipse 65% 70% at 50% 50%,
+      color-mix(in srgb, var(--color-content) 12%, transparent) 0%,
+      color-mix(in srgb, var(--color-content) 10%, transparent) 18%,
+      color-mix(in srgb, var(--color-content) 6%, transparent) 40%,
+      color-mix(in srgb, var(--color-content) 2%, transparent) 62%,
+      transparent 88%
+    );
+    filter: blur(18px);
+    opacity: 0;
+  }
+  .digital-presence[data-light-ready] .digital-presence-arguments::before {
+    animation: presence-shared-light 16s ease-in-out infinite;
+    animation-play-state: paused;
+  }
+  .digital-presence[data-light-running] .digital-presence-arguments::before {
+    animation-play-state: running;
   }
 }

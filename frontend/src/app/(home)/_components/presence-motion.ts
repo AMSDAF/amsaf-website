@@ -4,6 +4,7 @@ const entranceEase = "cubic-bezier(0.38, 0, 0.28, 1)";
 export function installPresenceMotion(
   section: HTMLElement,
   track: HTMLElement,
+  onSettled?: () => void,
 ) {
   const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
   if (
@@ -13,8 +14,10 @@ export function installPresenceMotion(
     document.hidden ||
     !("IntersectionObserver" in window) ||
     typeof section.animate !== "function"
-  )
+  ) {
+    onSettled?.();
     return;
+  }
   const heading = section.querySelector<HTMLElement>("h2");
   const paragraph = section.querySelector<HTMLElement>(
     ".digital-presence-introduction p",
@@ -22,7 +25,10 @@ export function installPresenceMotion(
   const introductionTarget = section.querySelector<HTMLElement>(
     ".digital-presence-introduction",
   );
-  if (!heading || !introductionTarget) return;
+  if (!heading || !introductionTarget) {
+    onSettled?.();
+    return;
+  }
   const cards = Array.from(track.children) as HTMLElement[];
   const grid = window.matchMedia("(width >= 48rem)").matches;
   const columns = window.matchMedia("(width >= 80rem)").matches ? 4 : 2;
@@ -67,7 +73,10 @@ export function installPresenceMotion(
     animation.currentTime = 0;
     animations.add(animation);
     animation.finished.then(
-      () => animations.delete(animation),
+      () => {
+        animations.delete(animation);
+        if (!animations.size) onSettled?.();
+      },
       () => animations.delete(animation),
     );
     return animation;
@@ -78,6 +87,7 @@ export function installPresenceMotion(
     window.removeEventListener("scroll", firstScroll);
     for (const animation of animations) animation.cancel();
     animations.clear();
+    onSettled?.();
   };
   const wheel = (event: WheelEvent) => {
     // Ordinary vertical browsing must not erase the chapter as cards pass the pointer.
@@ -120,8 +130,10 @@ export function installPresenceMotion(
         window.scrollY > 0 ||
         preference.matches ||
         document.hidden
-      )
+      ) {
+        onSettled?.();
         return;
+      }
       try {
         const introduction = [
           prepare(
@@ -301,6 +313,7 @@ export function installPresenceMotion(
     },
     () => {
       /* Font failure leaves default content intact. */
+      onSettled?.();
     },
   );
 
