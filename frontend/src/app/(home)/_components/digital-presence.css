@@ -108,13 +108,17 @@
   .digital-presence-card:hover {
     border-color: color-mix(
       in srgb,
-      var(--color-content-muted) 45%,
-      var(--color-border)
+      var(--color-accent-text) 60%,
+      var(--color-rule)
     );
-    background-color: var(--color-border);
+    background-color: color-mix(
+      in srgb,
+      var(--color-accent) 9%,
+      var(--color-surface)
+    );
   }
   .digital-presence-card:hover > span {
-    color: var(--color-content);
+    color: var(--color-accent-text);
   }
 }
 
