@@ -51,11 +51,18 @@ export function CommercialLayout({
   );
 }
 
-export function ServiceLayout({ children }: { children: ReactNode }) {
+export function ServiceLayout({
+  children,
+  headerContent,
+}: {
+  children: ReactNode;
+  headerContent?: ReactNode;
+}) {
   return (
     <SiteShell
       brand={commercialBrand}
       returnLink={returnToServices}
+      headerContent={headerContent}
       footerLinks={[portfolio]}
     >
       {children}

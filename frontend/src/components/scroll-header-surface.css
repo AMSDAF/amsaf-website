@@ -1,0 +1,31 @@
+.site-scroll-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+
+  header {
+    border-color: transparent;
+    background: transparent;
+    backdrop-filter: blur(0);
+    transition:
+      background-color 180ms ease,
+      border-color 180ms ease,
+      backdrop-filter 180ms ease;
+  }
+
+  &[data-scrolled] header {
+    border-color: #ffffff16;
+    background: rgb(6 6 6 / 88%);
+    backdrop-filter: blur(8px);
+  }
+
+  nav ul {
+    color: var(--color-content);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    header {
+      transition: none;
+    }
+  }
+}

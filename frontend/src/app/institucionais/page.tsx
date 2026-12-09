@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { ServiceDetail } from "@/components/service-detail";
+import { EditorialServicePage } from "@/components/editorial-service-page";
+import { institutionalServiceEditorial } from "@/config/service-editorial";
 import { institutionalWebsitesService } from "@/config/services";
 
 export const metadata: Metadata = {
@@ -8,5 +9,10 @@ export const metadata: Metadata = {
 };
 
 export default function InstitutionalWebsitesPage() {
-  return <ServiceDetail service={institutionalWebsitesService} />;
+  return (
+    <EditorialServicePage
+      service={institutionalWebsitesService}
+      editorial={institutionalServiceEditorial}
+    />
+  );
 }

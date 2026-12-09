@@ -1,0 +1,319 @@
+import Image from "next/image";
+import Link from "next/link";
+import type { ReactNode } from "react";
+import { ActionLink } from "@/components/action-link";
+import { ServiceHeroMotion } from "@/components/service-hero-motion";
+import type { EditorialServicePageProps } from "@/config/service-editorial";
+import {
+  serviceMaintenanceNote,
+  serviceProposalNote,
+  services,
+} from "@/config/services";
+import { formatBrl } from "@/lib/format-brl";
+import "./editorial-service-page.css";
+
+function EditorialSection({
+  id,
+  title,
+  introduction,
+  children,
+}: {
+  id: string;
+  title: string;
+  introduction?: string;
+  children: ReactNode;
+}) {
+  return (
+    <section
+      id={id}
+      aria-labelledby={`${id}-title`}
+      className="service-editorial-section"
+    >
+      <div className={`site-container service-editorial-split`}>
+        <div>
+          <h2 id={`${id}-title`} className="service-editorial-heading">
+            {title}
+          </h2>
+          {introduction && (
+            <p className="service-editorial-description">{introduction}</p>
+          )}
+        </div>
+        <div className="service-editorial-sectionBody">{children}</div>
+      </div>
+    </section>
+  );
+}
+
+export function EditorialServicePage({
+  service,
+  editorial,
+}: EditorialServicePageProps) {
+  return (
+    <div className="service-editorial-page">
+      <div className="site-container">
+        <ServiceHeroMotion>
+          <div className="service-editorial-heroTop">
+            <nav
+              aria-label="Caminho da página"
+              className="service-editorial-breadcrumb"
+            >
+              <ol role="list">
+                <li>
+                  <Link href="/">Início</Link>
+                </li>
+                <li>
+                  <Link href="/#servicos">Serviços</Link>
+                </li>
+                <li aria-current="page">{service.label}</li>
+              </ol>
+            </nav>
+            <p className="service-editorial-serviceLabel">{service.label}</p>
+          </div>
+          <h1 id="service-title" className="service-editorial-heroTitle">
+            {editorial.headline} <span>{editorial.headlineAccent}</span>
+          </h1>
+          <div className="service-editorial-heroBottom">
+            <div>
+              <p className="service-editorial-lede">{editorial.introduction}</p>
+              <div className="service-editorial-actions">
+                <ActionLink
+                  href="#para-quem"
+                  label="Explore as possibilidades"
+                  variant="accent-primary"
+                />
+                <ActionLink
+                  href={service.contact.href}
+                  label="Converse sobre seu projeto"
+                  variant="secondary"
+                />
+              </div>
+            </div>
+          </div>
+        </ServiceHeroMotion>
+      </div>
+
+      <EditorialSection
+        id="para-quem"
+        title={editorial.audienceTitle}
+        introduction={service.audience}
+      >
+        <ul className="service-editorial-rows" role="list">
+          {editorial.audience.map((item) => (
+            <li key={item.title} className="service-editorial-audienceRow">
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+            </li>
+          ))}
+        </ul>
+      </EditorialSection>
+
+      <section
+        id="beneficios"
+        aria-labelledby="beneficios-title"
+        className={`service-editorial-section service-editorial-benefits`}
+      >
+        <div className="site-container">
+          <h2 id="beneficios-title" className="service-editorial-benefitsTitle">
+            {editorial.benefitsTitle} <span>{editorial.benefitsAccent}</span>
+          </h2>
+          <div className="service-editorial-equalSplit">
+            <p className="service-editorial-lede">
+              {editorial.benefitsIntroduction}
+            </p>
+            <div className="service-editorial-benefitDetail">
+              <h3>{editorial.benefit.title}</h3>
+              <p>{editorial.benefit.description}</p>
+              <div className="service-editorial-day" aria-hidden="true">
+                <div />
+                <span>00:00</span>
+                <span>06:00</span>
+                <span>12:00</span>
+                <span>18:00</span>
+                <span>23:59</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="demonstracao"
+        aria-labelledby="demonstracao-title"
+        className="service-editorial-section"
+      >
+        <div className="site-container">
+          <div className="service-editorial-equalSplit">
+            <h2 id="demonstracao-title" className="service-editorial-heading">
+              {editorial.demonstration.title}
+            </h2>
+            <p className="service-editorial-description">
+              {editorial.demonstration.description}
+            </p>
+          </div>
+          <div className="service-editorial-demoGrid">
+            <ul className="service-editorial-demoFeatures" role="list">
+              {editorial.demonstration.features.map((item) => (
+                <li key={item.title}>
+                  <h3>{item.title}</h3>
+                  <p>{item.description}</p>
+                </li>
+              ))}
+            </ul>
+            <figure className="service-editorial-preview">
+              <div className="service-editorial-previewBar" aria-hidden="true">
+                <span />
+                <span />
+                <span />
+              </div>
+              <Image
+                src={editorial.demonstration.src}
+                alt={editorial.demonstration.alt}
+                width={1774}
+                height={887}
+                sizes="(min-width: 1024px) 65vw, (min-width: 768px) 70vw, 100vw"
+              />
+              <figcaption>{editorial.demonstration.caption}</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <EditorialSection
+        id="escopo"
+        title={editorial.scopeTitle}
+        introduction={service.summary}
+      >
+        <div className="service-editorial-scopeBlock">
+          <h3>O que está incluído</h3>
+          <ul className="service-editorial-scopeList" role="list">
+            {service.baseScope.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+          {service.scopeNote && <p>{service.scopeNote}</p>}
+        </div>
+        <div className="service-editorial-scopeBlock">
+          <h3>Além do essencial</h3>
+          <p>{serviceProposalNote}</p>
+          <p>
+            Novas páginas, funcionalidades e reformulações são avaliadas e
+            orçadas separadamente.
+          </p>
+        </div>
+        <p className="service-editorial-scopeConclusion">
+          A estrutura do seu site é definida de acordo com o que sua empresa
+          precisa comunicar, <span>hoje e no futuro.</span>
+        </p>
+      </EditorialSection>
+
+      <EditorialSection
+        id="investimento"
+        title={editorial.investmentTitle}
+        introduction={serviceProposalNote}
+      >
+        <div className="service-editorial-priceCard">
+          <h3>Desenvolvimento personalizado</h3>
+          <p className="service-editorial-priceLabel">A partir de</p>
+          <p className="service-editorial-price">
+            {formatBrl(service.startingPriceInCentavos)}
+          </p>
+          <p>
+            Investimento no desenvolvimento do seu site, considerando o escopo
+            base do serviço.
+          </p>
+          <div className="service-editorial-priceNote">
+            <p>{serviceProposalNote}</p>
+            <p className="service-editorial-maintenance">
+              Manutenção opcional:{" "}
+              {formatBrl(service.monthlyMaintenanceInCentavos)} por mês
+            </p>
+            <p>{serviceMaintenanceNote}</p>
+          </div>
+          <ActionLink
+            href={service.contact.href}
+            label="Solicitar proposta personalizada"
+            variant="contact"
+          />
+        </div>
+      </EditorialSection>
+
+      <EditorialSection
+        id="duvidas"
+        title="Perguntas frequentes."
+        introduction="Esclareça as principais dúvidas antes de conversar sobre seu projeto."
+      >
+        <dl className="service-editorial-questions">
+          {editorial.questions.map((item) => (
+            <div key={item.title}>
+              <dt>{item.title}</dt>
+              <dd>{item.description}</dd>
+            </div>
+          ))}
+        </dl>
+      </EditorialSection>
+
+      <section
+        className="service-editorial-section"
+        aria-labelledby="service-contact-title"
+      >
+        <div className={`site-container service-editorial-equalSplit`}>
+          <h2
+            id="service-contact-title"
+            className="service-editorial-closingTitle"
+          >
+            {editorial.closingTitle} <span>{editorial.closingAccent}</span>
+          </h2>
+          <div className="service-editorial-closingCopy">
+            <p>
+              Conte sobre sua empresa, seus objetivos e o que deseja construir.
+              A conversa é o primeiro passo para definir a solução que
+              representa seu negócio.
+            </p>
+            <ActionLink {...service.contact} variant="contact" />
+          </div>
+        </div>
+      </section>
+
+      <section
+        className="service-editorial-section"
+        aria-labelledby="other-services-title"
+      >
+        <div className="site-container">
+          <div className="service-editorial-equalSplit">
+            <h2 id="other-services-title" className="service-editorial-heading">
+              Encontre a solução ideal para o seu negócio.
+            </h2>
+            <p className="service-editorial-description">
+              Explore outras possibilidades de desenvolvimento de acordo com
+              seus objetivos.
+            </p>
+          </div>
+          <ul className="service-editorial-otherServices" role="list">
+            {services
+              .filter(({ route }) => route !== service.route)
+              .map((item) => (
+                <li key={item.route}>
+                  <Link href={item.route}>
+                    <h3>{item.label}</h3>
+                    <p>{item.summary}</p>
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.5"
+                    >
+                      <path d="M5 12h14m-6-6 6 6-6 6" />
+                    </svg>
+                  </Link>
+                </li>
+              ))}
+          </ul>
+          <Link href="/#servicos" className="service-editorial-allServices">
+            Conheça todas as soluções <span aria-hidden="true">→</span>
+          </Link>
+        </div>
+      </section>
+    </div>
+  );
+}
