@@ -92,6 +92,7 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
       "Ao estabelecer um espaço próprio na internet, sua empresa ganha um canal permanente de divulgação, facilitando sua descoberta nos mecanismos de busca e criando oportunidades para novas relações comerciais, independentemente do horário.",
   },
   demonstration: {
+    url: "https://altera.amsaf.com.br/",
     title: "Conheça um site institucional",
     titleAccent: "na prática.",
     description:

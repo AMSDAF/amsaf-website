@@ -441,3 +441,25 @@ TypeScript, scoped ESLint and formatting passed. Essential Edge checks and actua
 ### 2026-12-09 - Benefits visual approval and commit
 
 The owner tested each device type, visually approved the Benefits section and authorized its local commit. This checkpoint includes the approved paragraphs, desktop heading width, readable timeline labels, mobile-only typography/spacing, finite scroll entrance, synchronized one-pass timeline and the preceding owner-requested homepage-blue consistency correction. Existing TypeScript, scoped ESLint, formatting and essential motion checks passed; no application source changed after validation. The independent route migration and other unrelated working-tree changes remain excluded. No backlog update, push or publication is authorized.
+
+### 2026-12-09 - Institutional Demonstration selection
+
+Refined only Demonstration: approved introductory paragraph, brand-blue “na prática.” accent, preserved browser frame, removed caption and added the right-aligned external CTA. A reusable typed option structure supports independent image records and an optional URL. The four native radio controls retain the first selection by default and expose visible focus/selected states. All options temporarily use the existing Altera illustration; no asset or destination was invented. Until a URL is supplied, the CTA remains disabled with a preparation notice. Below desktop, DOM order places the preview before controls and the CTA after the interface.
+
+Selection waits for image readiness and uses a finite 260ms incoming fade over the opaque prior frame. Motion review identified a dimming pulse in the initial simultaneous fade; the revised transition preserves coverage and completes the latest rapid selection. Reduced motion settles immediately, including preference changes during playback. No autoplay, scroll entrance, ambient effect, dependency or other-section change.
+
+TypeScript, scoped ESLint and formatting passed. Essential local Edge checks at 1365/820/390px covered responsive order, keyboard/touch selection, rapid changes, reduced motion, unchanged frame dimensions, no overflow and unavailable CTA behavior. Physical-device and cross-browser verification remain outside this limited check. Visual approval is pending; no commit or backlog update.
+
+### 2026-12-09 - Demonstration editorial refinement
+
+Replaced the selected option's rounded border/tint with a minimal blue vertical indicator and accent-text typography. Uniform horizontal rules separate controls, vertically centered against the browser frame on desktop. The approved introduction now follows the heading. A footer inside the frame places “Projeto demonstrativo” opposite the external CTA; it wraps naturally on mobile. The frame, including its footer, precedes the controls below desktop. The URL remains absent and the CTA disabled. Existing radio selection, independent preview data, image transition and reduced-motion handling are unchanged.
+
+TypeScript, scoped ESLint, formatting and essential local Edge checks at 1365/820/390px passed, including desktop centering, keyboard selection, reduced motion, stable preview dimensions and no horizontal overflow. Rendered desktop/tablet/mobile compositions were inspected. No other section, new effect, asset, dependency, backlog update or commit; owner visual approval remains pending.
+
+### 2026-12-09 - Institutional Demonstration final consolidation
+
+The owner approved and committed the final selection interface and screenshots in `a3d6b68`, then the responsive entrances and refined diffuse blue field in `2ac6587`. The final header copy, four independently mapped 1600x800 screenshots, shared homepage home image, integrated browser footer, native radio selection and image dissolve are approved. Historical pending states above describe those earlier iterations.
+
+Configured the owner-provided custom domain `https://altera.amsaf.com.br/` for both the homepage Services preview link and the dedicated institutional Demonstration CTA. Reused their existing new-tab anchors, accessible labels, external icons and noopener/noreferrer protection. No hover, entrance, light, responsive, selection or layout code changed. DNS activation is pending; no temporary pages.dev URL or reachability-based failure is introduced.
+
+Reused the existing TypeScript, scoped ESLint, formatting and essential local Edge validations: 1365/820/390 layouts, viewport-triggered finite entrances, blue resolve, sequential controls, stable 2:1 frame, zero recorded layout shifts, keyboard selection, reduced-motion initial/live settlement and no overflow. Source review confirms the two final URLs and existing external-link attributes. No full QA, new evidence, DNS probe, backlog update, push or deployment. This scoped finalization commit is owner-authorized; the independent route migration and unrelated pending documentation remain excluded.

@@ -79,7 +79,7 @@ export const servicesShowcaseContent: {
       id: "institutional",
       name: "Site Institucional",
       href: "/institucionais",
-      demoUrl: "/gallery/services/altera-home.webp", // Local image overlay; external URL pending.
+      demoUrl: "https://altera.amsaf.com.br/",
       headline: "Fortaleça a identidade da sua empresa.",
       headlineAccent: "identidade",
       description:

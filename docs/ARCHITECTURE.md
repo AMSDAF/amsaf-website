@@ -6,6 +6,14 @@ AMSAF is one Next.js application in `frontend/`, with project documentation at t
 
 The current application uses Next.js App Router/Turbopack, React/React DOM, strict TypeScript, Tailwind CSS, Vitest and Playwright with npm. The manifest currently declares Next.js `^16.4.6`, React/React DOM `19.3.0`, Vitest `^5.1.1` and Playwright `1.65.0`; exact installed/resolved versions are owned by [package-lock.json](../frontend/package-lock.json), not this narrative. See [package.json](../frontend/package.json) for scripts and constraints. The `@/*` alias resolves to `frontend/src/*`.
 
+## Institutional demonstration
+
+`ServiceDemonstration` is the reusable selection boundary: typed options own four independent 1600x800 WebP previews in `public/gallery/services/` (home, services, about and contact). The homepage reuses `altera-home.webp`. Native radios provide keyboard/touch selection, the reserved 2:1 frame prevents shifts, and ready images fade for 260ms over an opaque previous image. Rapid selection resolves to the latest choice; reduced motion settles immediately. The preview itself is not a link; its integrated footer owns the external CTA.
+
+`DemonstrationMotion` wraps server-rendered section content. Finite native WAAPI entrances coordinate the heading mask/blue emphasis, following introduction, sequential desktop controls/separators and frame. Tablet/mobile observe content in natural reading order. Reduced motion, focus, width changes, fragment navigation and document hiding settle the effects. The blue field behind the frame is static, reaches full transparency before its bounds and never moves or loops. No autoplay or automatic image switching.
+
+The approved external URL is `https://altera.amsaf.com.br/`, configured in both institutional Editorial content and the homepage Services showcase. Existing anchors open a new tab with `rel="noopener noreferrer"`; hover and entrance behavior are unchanged. Custom-domain DNS activation is pending. Domain reachability is an external activation condition, not an implementation acceptance gate; do not substitute a temporary pages.dev URL.
+
 ## Approved public routes
 
 | Route                        | Responsibility                                                       |
