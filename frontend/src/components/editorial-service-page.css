@@ -686,8 +686,7 @@
   isolation: isolate;
   text-align: center;
 }
-.service-editorial-closing::before {
-  content: "";
+.service-editorial-closingLight {
   position: absolute;
   inset: 0;
   z-index: -1;
@@ -698,6 +697,24 @@
     color-mix(in srgb, var(--color-accent) 6%, transparent) 45%,
     transparent 90%
   );
+}
+@media (prefers-reduced-motion: no-preference) and (width >= 64rem) and (hover: hover) and (pointer: fine) {
+  [data-closing-ambient-ready] .service-editorial-closingLight {
+    animation: service-closing-ambient 16s ease-in-out infinite;
+    animation-play-state: paused;
+  }
+  [data-closing-ambient-running] .service-editorial-closingLight {
+    animation-play-state: running;
+  }
+}
+@keyframes service-closing-ambient {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.72;
+  }
 }
 .service-editorial-closingTitle {
   max-width: 26ch;

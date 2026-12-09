@@ -7,6 +7,7 @@ import { DemonstrationMotion } from "@/components/demonstration-motion";
 import { ScopeMotion } from "@/components/scope-motion";
 import { InvestmentMotion } from "@/components/investment-motion";
 import { FaqMotion } from "@/components/faq-motion";
+import { ClosingMotion } from "@/components/closing-motion";
 import { BenefitsMotion } from "@/components/benefits-motion";
 import { ServiceDemonstration } from "@/components/service-demonstration";
 import { ServiceFaq } from "@/components/service-faq";
@@ -301,7 +302,7 @@ export function EditorialServicePage({
         <ServiceFaq questions={editorial.questions} />
       </EditorialSection>
 
-      <section
+      <ClosingMotion
         className="service-editorial-section service-editorial-closing"
         aria-labelledby="service-contact-title"
       >
@@ -321,7 +322,7 @@ export function EditorialServicePage({
             <ActionLink {...service.contact} variant="contact" />
           </div>
         </div>
-      </section>
+      </ClosingMotion>
 
       <section
         className="service-editorial-section"
