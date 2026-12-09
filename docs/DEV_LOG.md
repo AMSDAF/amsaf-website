@@ -397,6 +397,66 @@ The owner approved mobile fades/directional feedback and the continuous backgrou
 
 AMSAF-040 and 040-A/B/C/D are Done. [Final report](AMSAF-040-FINAL-QA.md) distinguishes old evidence from latest owner approval and records unverified physical devices, other engines, real assistive technology, full accessibility audit and sustained GPU/frame pacing. No blocking section issue remains; broader/global QA and publication retain separate gates. Scoped final local commit authorized; no push/deployment. Unrelated working-tree changes remain excluded.
 
+### 2026-12-08 — Institutional service editorial page
+
+Implemented the owner-requested static Editorial direction at `/servicos/sites-institucionais`. Added a typed presentation record, reusable server-rendered service composition, service navigation and prefixed CSS; reused the shared shell, ActionLink, commercial catalog, BRL formatter and existing illustrative Altera image. Retained approved pricing, optional maintenance, contact destination, route metadata and indexing policy. Adapted the reference to the existing dark palette; FAQ answers stay expanded and the demo remains a labeled static image. No new interactions, motion or dependencies.
+
+Essential local checks passed: TypeScript, scoped ESLint, formatting and Edge rendering at 1440/820/390px with no horizontal overflow, runtime errors or failed demo image. The existing Turbopack CSS loader did not expose CSS module classes, so the implementation uses the incumbent prefixed stylesheet pattern. No exhaustive QA, backlog update, final visual acceptance, commit or publication; pre-existing route migration changes were preserved.
+
+### 2026-12-08 — Institutional Editorial navigation refinement
+
+Reused the homepage CommercialHeader through ServiceLayout's optional header slot, preserving the institutional footer. A sibling `(editorial)` route group isolates this composition while keeping `/servicos/sites-institucionais` and the other services unchanged. Removed the editorial service tabs and their unused component; retained the breadcrumb and added the reference's service label with existing mono/accent tokens. Remaining Hero content and subsequent sections were not edited.
+
+Essential validation passed: generated route types, TypeScript, scoped ESLint and Edge navigation checks at 1440/820/390px. Header destinations match the homepage; tablet/mobile menu opening and dismissal work; one header/main, no service tabs/return link, preserved breadcrumb/headline, and no horizontal overflow or browser runtime errors. No exhaustive QA, backlog edit or commit.
+
+### 2026-12-08 — Institutional Hero ambient and readability refinement
+
+Added a static, non-repeating upper-right blue radial light using the existing accent token, with its background limited to the introduction. Increased the chapter index's label/number sizes and secondary-text contrast without changing its grid or row heights. Applied the approved Hero CTA labels, “Explore as possibilidades” and “Converse sobre seu projeto”, retaining their anchor and configured WhatsApp destinations. No animation or subsequent-section edit.
+
+Scoped ESLint and formatting passed. Essential Edge checks and viewport captures at 1440/820/390px confirmed the exact existing headline geometry/typography and subsequent-section markup/positions/heights, approved CTA labels/destinations, no horizontal overflow and no runtime errors. No exhaustive QA, backlog update or commit.
+
+### 2026-12-08 — Institutional first viewport and persistent navigation
+
+Moved the contextual breadcrumb to the Hero's lower edge after the index/CTAs, preserving its destinations and current-page label. Reduced the introduction's leading space so the initial viewport opens with the service identification and headline. Added a scoped sticky wrapper around the reused global header, matching the homepage's persistent navigation without importing its intro animation. Updated section anchor clearance for the 64/72px header; headline typography, ambient light and subsequent-section content/styles remain intact.
+
+Essential validation passed: TypeScript, scoped ESLint and formatting, plus Edge at 1365x768, 820x1000 and 390x844. Confirmed desktop CTAs in the initial viewport, sticky header position during scroll, unobscured anchor targets, mobile/tablet menu opening/dismissal, breadcrumb after CTAs, and no horizontal overflow or runtime errors. No exhaustive QA, backlog edit or commit.
+
+### 2026-12-08 — Institutional Hero simplification after owner feedback
+
+The owner rejected the chapter index as unnecessary and the oversized headline as inconsistent with the homepage. Removed the index, its chapter data and unused CSS, and replaced the former split/divider with a single introduction-and-CTA flow beneath the title. The headline now follows the homepage's responsive font-size rules (60.06px at 1365px, 57.4px at 820px and 29px at 390px), with a wider reading measure. Preserved wording, accent, ambient light, sticky header, breadcrumb and subsequent-section content/styles.
+
+Scoped ESLint and formatting passed. Essential Edge checks and visual inspection at desktop/tablet/mobile confirmed font-size parity with the homepage, removed index, preserved CTA labels, sticky navigation, and no horizontal overflow or runtime errors. No animation, exhaustive QA, backlog update or commit.
+
+### 2026-12-08 — Institutional navbar scroll surface
+
+Added a reusable ScrollHeaderSurface around the existing CommercialHeader to match the homepage: sticky top positioning, transparent at scroll zero, and the same translucent background, subtle border, 8px backdrop blur and 180ms surface transition while scrolled. A passive listener synchronizes the attribute on mount/scroll and cleans up on unmount. Reduced motion removes the transition. Preserved the homepage implementation and the institutional Hero/sections.
+
+TypeScript, scoped ESLint and formatting passed. Essential Edge checks at 1365/820/390px confirmed exact computed-style parity with the homepage at the top and after scrolling, sticky position, transparent restoration at the top, mobile/tablet dialog opening/dismissal and surface restoration, no overflow or runtime errors. No exhaustive QA, backlog edit or commit.
+
+### 2026-12-08 — Transparent navbar background continuity
+
+Moved the existing ambient background to the Editorial layout so it paints behind both the transparent navbar and the Hero, removing the apparent black strip at scroll zero. The existing scrolled surface remains unchanged. Formatting, scoped ESLint and essential desktop/mobile checks passed for shared background, transparency at the top/return, translucent scrolled state and sticky position. No backlog edit or commit.
+
+### 2026-12-08 — Centered institutional Hero composition
+
+Applied the owner's requested composition: centered headline, introduction and CTA group; breadcrumb at the upper left and service label at the upper right. The top row wraps naturally on narrow screens, retaining both contextual elements before the headline. Reused ActionLink's established accent-primary variant for the first CTA. Typography rules, text, ambient gradient, sticky navigation and subsequent-section source/styles remain unchanged; no animation added.
+
+Formatting, scoped ESLint and essential Edge checks/visual inspection at 1365/820/390px passed. Confirmed centered title/content, contextual navigation above the title, preserved responsive font sizes, correct primary anchor and blue variant, no horizontal overflow or runtime errors. No exhaustive QA, backlog update or commit.
+
+### 2026-12-09 — Institutional Hero centered reference refinement
+
+Applied the latest screenshot's composition through scoped CSS: centered breadcrumb, a compact dark service tag above the headline, and centered blue ambient light behind the upper Hero. Preserved all existing font sizes, copy, approved blue CTA, shared navigation and subsequent sections. No animation added.
+
+Formatting and essential Edge checks/visual inspection at 1365/820/390px passed. Headline sizes remain exactly 60.06/57.4/29px; breadcrumb, label and headline align on the viewport center with no horizontal overflow. No exhaustive QA, backlog update or commit.
+
+### 2026-12-09 — Institutional Hero editorial entrance and ambient light
+
+Implemented the owner-approved proposal with ServiceHeroMotion as a small client wrapper around server-rendered Hero content. Reused the existing entrance easing, native CSS animation, passive event/observer lifecycle and blue ambient field. A first-paint CSS sequence reveals the label, masked headline/accent, description and grouped CTAs over 1.2s; hydration observes completion without restarting or hiding late content. Scroll, focus, pointer input, resize, fragment navigation or page hiding settle it. Strict Mode cleanup preserves the initial CSS timeline; unmount releases listeners and ambient state.
+
+Moved the same stationary light into an isolated decorative pseudo-layer, retaining its geometry and peak intensity. Desktop opacity breathes between 1 and 0.72 over 16s after the entrance, pausing offscreen/hidden. Mobile reduces travel to 8px and keeps static light; reduced motion/disabled scripting retain complete static content. No new dependency, typography/content change, subsequent-section animation, homepage edit, backlog update or commit.
+
+TypeScript, scoped ESLint and formatting passed. Essential Edge checks cover finite settlement, stationary 16s light range, offscreen pause/resume, no scroll replay, reduced/mobile ambient static, scroll interruption, no-JS readability and mobile overflow. A small temporary set of actual playback stages and reduced-motion captures received an independent motion review with no material fix requested. These checks do not establish physical-device frame pacing, cross-browser performance or final owner visual approval; no exhaustive QA was run.
+
 
 ### 2026-12-09 — Institutional Hero checkpoint
 
@@ -418,6 +478,7 @@ Effects preserve flow geometry, run once and clear their temporary styles after 
 
 Essential Edge checks at 1365/820/390px passed: desktop sequence, viewport-based row gating, finite completion/no replay, identical section/row offset geometry throughout playback, reduced preference switching, no-JS readability and no overflow/runtime errors. Temporary normal/reduced playback stages and tablet/mobile captures received an independent motion review with no material fix. TypeScript, scoped ESLint and formatting passed. Cross-browser, physical-device and frame-rate performance remain unverified; final owner visual approval remains separate.
 
+
 ### 2026-12-09 - Identification visual approval and commit
 
 The owner confirmed visual approval across all devices and authorized the local Identification commit. Scope includes the approved copy/accent, 01-04 markers, compact spacing, desktop alignment, tablet heading width, removed Hero divider and finite responsive scroll entrances. Existing TypeScript, scoped ESLint, formatting and essential motion checks passed; no application source changed after that validation. The independent route migration, prior Hero documentation changes and other working-tree changes remain outside this commit. No backlog update, push or publication is authorized.
@@ -437,6 +498,7 @@ Implemented the owner-requested BenefitsMotion boundary around the existing serv
 Mobile only: reduced the heading scale by 10% (36px at 390px) and the following gap from 48px to 32px. Desktop/tablet typography and composition, approved copy, dark surface and other sections are preserved. No ambient, looping or hover effect, dependency, backlog update or commit.
 
 TypeScript, scoped ESLint and formatting passed. Essential Edge checks and actual playback stages cover progressive blue/text appearance, fill/label synchronization, full final state/no replay, reduced preference switching, no-JS content, zero layout-shift entries, stable section/track measures and no overflow at 1365/820/390px. Child offset measurements account for integer rounding when transforms change offsetParent. Physical-device/frame-rate and cross-browser performance remain unverified. Visual approval is pending; no commit is authorized until that review.
+
 
 ### 2026-12-09 - Benefits visual approval and commit
 
@@ -479,3 +541,12 @@ The owner approved the centered FAQ layout and exclusive accordion in `a301246`,
 Kept initially closed answers, at most one expanded panel, native full-row buttons, stable IDs, accessible expanded/hidden states, inert closed content and focus visibility. Accordion expansion remains 280ms; icon and active-color transitions remain 220/180ms. Reduced motion and entrance interruptions restore readable defaults without canceling normal accordion behavior. No ambient field, continuous effect, layout or content change.
 
 Reused existing TypeScript, scoped ESLint, formatting, source/measurement motion review and essential local Edge checks at 1365/820/390px: finite settlement, stable geometry, zero recorded layout shifts, no overflow, viewport gating, single-open/rapid selection, Enter/Space, plus/minus feedback and initial/live reduced motion. No additional QA or evidence was generated for this consolidation. The broader pending entrance-timing refinements, route migration and unrelated documentation remain outside this FAQ-only commit. No backlog update, push or deployment.
+
+
+### 2026-12-09 - Shared service Editorial consolidation
+
+Migrated Landing Pages, Portfolios and Commercial Websites into the same Editorial route group and nine-section template as Institutional Websites. Extracted reusable server section components without changing Institutional DOM/style output. Kept existing client motion, preview/FAQ boundaries, CSS, responsive shell, hover interactions, prices, scope and contact destinations. Related Solutions excludes the active service. Removed the superseded ServiceDetail renderer; no overview route, dependency or duplicated implementation was added.
+
+A typed per-route Editorial registry separates service-specific content, preview options/URLs, FAQs and SEO overrides. The other three services retain approved catalog/homepage wording and existing preview images, with one selection each and disabled external CTAs until actual demonstration websites are available. Dedicated editorial copy, additional preview labels/screenshots/URLs and service-specific FAQ/search/contracting review remain explicit internal content gaps. No prices, payment terms, delivery promises or destinations were invented.
+
+Focused checks: TypeScript and scoped ESLint passed; 12 tests across Editorial configuration, route migration and SEO passed. Local Edge returned 200 for all four routes at 1365/820/390px, with nine sections, catalog prices, correct related-service exclusion and no horizontal overflow. Institutional normalized content, section geometry and 92 element/style records matched the pre-extraction reference at all three widths. Keyboard preview selection, initially collapsed/exclusive FAQs, Enter/Space and disabled unavailable destinations passed across the four routes. A narrow-screen normal-motion pass also confirmed all migrated section headings finish fully visible, with no browser errors. Previous motion/reduced-motion validations remain applicable because the motion modules and CSS are unchanged. No full QA, evidence files, backlog update, commit, push or deployment.

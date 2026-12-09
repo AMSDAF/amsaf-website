@@ -1,4 +1,5 @@
 import type { ServiceRoute } from "@/config/services";
+import { servicePaths } from "./service-routes";
 
 export interface ServiceShowcaseContent {
   id: string;
@@ -30,7 +31,7 @@ export const servicesShowcaseContent: {
     {
       id: "landing-page",
       name: "Landing Page",
-      href: "/landing-pages",
+      href: servicePaths.landingPages,
       demoUrl: "/gallery/services/sonora.webp", // Temporary overlay review.
       headline: "Transforme interesse em ação.",
       headlineAccent: "ação.",
@@ -46,7 +47,7 @@ export const servicesShowcaseContent: {
     {
       id: "portfolio",
       name: "Portfólio",
-      href: "/portfolios",
+      href: servicePaths.portfolios,
       demoUrl: "/gallery/services/helena-duarte.webp", // Temporary overlay review.
       headline: "Deixe seu trabalho falar por você.",
       headlineAccent: "falar por você.",
@@ -62,7 +63,7 @@ export const servicesShowcaseContent: {
     {
       id: "commercial",
       name: "Site Comercial",
-      href: "/comerciais",
+      href: servicePaths.commercialWebsites,
       demoUrl: "/gallery/services/grao-afeto.webp", // Temporary overlay review.
       headline: "Amplie suas oportunidades de negócio.",
       headlineAccent: "oportunidades",
@@ -78,7 +79,7 @@ export const servicesShowcaseContent: {
     {
       id: "institutional",
       name: "Site Institucional",
-      href: "/institucionais",
+      href: servicePaths.institutionalWebsites,
       demoUrl: "https://altera.amsaf.com.br/",
       headline: "Fortaleça a identidade da sua empresa.",
       headlineAccent: "identidade",

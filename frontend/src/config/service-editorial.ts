@@ -1,4 +1,14 @@
-import type { ServiceContent } from "@/config/services";
+import {
+  landingPagesService,
+  portfoliosService,
+  commercialWebsitesService,
+  institutionalWebsitesService,
+  serviceProposalNote,
+  type ServiceContent,
+  type ServiceRoute,
+} from "@/config/services";
+import { servicesShowcaseContent } from "@/config/service-showcase";
+import { servicePaths } from "@/config/service-routes";
 
 interface EditorialItem {
   title: string;
@@ -29,6 +39,7 @@ export interface ServiceDemonstrationContent {
 export interface ServiceEditorialContent {
   headline: string;
   headlineAccent: string;
+  headlineSuffix?: string;
   introduction: string;
   audienceTitle: string;
   audienceTitleAccent: string;
@@ -36,11 +47,13 @@ export interface ServiceEditorialContent {
   audience: readonly EditorialItem[];
   benefitsTitle: string;
   benefitsAccent: string;
+  benefitsSuffix?: string;
   benefitsIntroduction: string;
   benefit: EditorialItem;
   demonstration: ServiceDemonstrationContent;
   scopeTitle: string;
   scopeTitleAccent: string;
+  scopeConclusion: { text: string; accent: string };
   investment: {
     title: string;
     titleAccent: string;
@@ -53,6 +66,11 @@ export interface ServiceEditorialContent {
   questions: readonly EditorialItem[];
   closingTitle: string;
   closingAccent: string;
+  closingSuffix?: string;
+  closingDescription: string;
+  seo?: { title?: string; description?: string };
+  // Internal editorial review notes; never rendered as public placeholder copy.
+  contentGaps?: readonly string[];
 }
 
 export interface EditorialServicePageProps {
@@ -155,6 +173,10 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
   },
   scopeTitle: "Uma estrutura que acompanha",
   scopeTitleAccent: "as necessidades da sua empresa.",
+  scopeConclusion: {
+    text: "A estrutura do seu site é definida de acordo com o que sua empresa precisa comunicar,",
+    accent: "hoje e no futuro.",
+  },
   investment: {
     title: "Um investimento na",
     titleAccent: "presença digital da sua empresa.",
@@ -205,4 +227,112 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
   ],
   closingTitle: "Vamos construir a presença digital da",
   closingAccent: "sua empresa?",
+  closingDescription:
+    "Conte sobre sua empresa, seus objetivos e o que deseja construir. A conversa é o primeiro passo para definir a solução que representa seu negócio.",
+};
+
+function splitHeadline(text: string, accent: string) {
+  const index = text.indexOf(accent);
+  return {
+    text: text.slice(0, index).trim(),
+    accent,
+    suffix: text.slice(index + accent.length).trim() || undefined,
+  };
+}
+
+// Existing catalog/home copy is the migration baseline, not newly approved
+// service-specific editorial writing. Missing material is tracked explicitly.
+function fromApprovedCatalog(
+  service: ServiceContent,
+  overrides: Partial<ServiceEditorialContent> = {},
+): ServiceEditorialContent {
+  const showcase = servicesShowcaseContent.services.find(
+    ({ href }) => href === service.route,
+  );
+  if (!showcase) throw new Error(`Missing service showcase: ${service.route}`);
+  const headline = splitHeadline(showcase.headline, showcase.headlineAccent);
+  return {
+    headline: headline.text,
+    headlineAccent: headline.accent,
+    headlineSuffix: headline.suffix,
+    introduction: showcase.description,
+    audienceTitle: "Ideal para",
+    audienceTitleAccent: "",
+    audienceIntroduction: service.summary,
+    audience: [{ title: service.label, description: service.audience }],
+    benefitsTitle: headline.text,
+    benefitsAccent: headline.accent,
+    benefitsSuffix: headline.suffix,
+    benefitsIntroduction: showcase.description,
+    benefit: {
+      title: "Precisa de algo a mais?",
+      description: serviceProposalNote,
+    },
+    demonstration: {
+      title: showcase.name,
+      titleAccent: "na prática.",
+      description: showcase.preview.alt,
+      options: [
+        {
+          id: `${showcase.id}-preview`,
+          title: showcase.name,
+          description: service.summary,
+          preview: { ...showcase.preview },
+        },
+      ],
+      // The homepage's temporary image-overlay URL is not a demo website URL.
+    },
+    scopeTitle: "O que está no",
+    scopeTitleAccent: "escopo base",
+    scopeConclusion: {
+      text: "Uma proposta personalizada define as entregas e o valor final",
+      accent: "de acordo com o que você precisa.",
+    },
+    investment: {
+      title: "Investimento",
+      titleAccent: "base",
+      introduction: servicesShowcaseContent.introduction,
+      label: "A partir de",
+      description: service.summary,
+      proposalNote: serviceProposalNote,
+      ctaLabel: service.contact.label,
+    },
+    // Share only applicable, already approved answers. SEO scope and payment
+    // commitments require individual approval for these three services.
+    questions: institutionalServiceEditorial.questions
+      .filter(
+        ({ title }) =>
+          title !== "Meu site poderá aparecer no Google?" &&
+          title !== "Como funciona a contratação?",
+      )
+      .map((question) => ({ ...question })),
+    closingTitle: headline.text,
+    closingAccent: headline.accent,
+    closingSuffix: headline.suffix,
+    closingDescription: service.summary,
+    seo: { title: `${service.label} | AMSAF`, description: service.summary },
+    contentGaps: [
+      "Dedicated Identification and Benefits editorial content; existing catalog/home copy reused.",
+      "Additional approved demo options, independent screenshots and final demo website URL.",
+      "Service-specific FAQ review, including search scope and contracting terms.",
+      "Dedicated Scope, Investment and closing editorial copy; existing shared copy reused.",
+    ],
+    ...overrides,
+  };
+}
+
+export const landingPagesEditorial = fromApprovedCatalog(landingPagesService);
+export const portfoliosEditorial = fromApprovedCatalog(portfoliosService);
+export const commercialWebsitesEditorial = fromApprovedCatalog(
+  commercialWebsitesService,
+);
+
+export const serviceEditorialByRoute: Record<
+  ServiceRoute,
+  ServiceEditorialContent
+> = {
+  [servicePaths.landingPages]: landingPagesEditorial,
+  [servicePaths.portfolios]: portfoliosEditorial,
+  [servicePaths.commercialWebsites]: commercialWebsitesEditorial,
+  [servicePaths.institutionalWebsites]: institutionalServiceEditorial,
 };

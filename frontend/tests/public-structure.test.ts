@@ -10,10 +10,10 @@ import { services } from "@/config/services";
 describe("Commercial service catalog", () => {
   it("keeps the four approved service paths in order, separate from /portfolio", () => {
     expect(services.map(({ route }) => route)).toEqual([
-      "/landing-pages",
-      "/portfolios",
-      "/institucionais",
-      "/comerciais",
+      "/servicos/landing-pages",
+      "/servicos/portfolios",
+      "/servicos/sites-institucionais",
+      "/servicos/sites-comerciais",
     ]);
   });
 

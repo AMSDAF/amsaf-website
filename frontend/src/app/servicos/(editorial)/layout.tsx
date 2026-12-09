@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { ScrollHeaderSurface } from "@/components/scroll-header-surface";
-import { CommercialHeader, ServiceLayout } from "../public-layouts";
+import { CommercialHeader, ServiceLayout } from "../../public-layouts";
 
 export default function EditorialServiceLayout({
   children,

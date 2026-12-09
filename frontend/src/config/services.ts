@@ -1,8 +1,8 @@
 import { commercialContact } from "@/config/contact";
 import type { LinkContent } from "@/types/content";
+import { servicePaths, type ServiceRoute } from "./service-routes";
 
-export type ServiceRoute =
-  "/landing-pages" | "/portfolios" | "/institucionais" | "/comerciais";
+export type { ServiceRoute } from "./service-routes";
 
 export interface ServiceContent {
   route: ServiceRoute;
@@ -23,7 +23,7 @@ export const serviceMaintenanceNote =
   "A manutenção mensal é opcional e cobre hospedagem, monitoramento e suporte técnico conforme combinado. Você também pode gerenciar sua própria hospedagem.";
 
 export const landingPagesService: ServiceContent = {
-  route: "/landing-pages",
+  route: servicePaths.landingPages,
   label: "Landing Pages",
   summary: "Uma página para apresentar sua oferta e facilitar o contato.",
   audience:
@@ -39,7 +39,7 @@ export const landingPagesService: ServiceContent = {
 };
 
 export const portfoliosService: ServiceContent = {
-  route: "/portfolios",
+  route: servicePaths.portfolios,
   label: "Portfólios",
   summary: "Um site para mostrar seus trabalhos e receber contatos.",
   audience:
@@ -55,7 +55,7 @@ export const portfoliosService: ServiceContent = {
 };
 
 export const institutionalWebsitesService: ServiceContent = {
-  route: "/institucionais",
+  route: servicePaths.institutionalWebsites,
   label: "Sites Institucionais",
   summary: "Um site para apresentar sua empresa e facilitar o contato.",
   audience:
@@ -70,7 +70,7 @@ export const institutionalWebsitesService: ServiceContent = {
 };
 
 export const commercialWebsitesService: ServiceContent = {
-  route: "/comerciais",
+  route: servicePaths.commercialWebsites,
   label: "Sites Comerciais",
   summary: "Um catálogo ou cardápio digital com atendimento pelo WhatsApp.",
   audience:

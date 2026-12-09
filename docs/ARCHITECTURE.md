@@ -6,6 +6,16 @@ AMSAF is one Next.js application in `frontend/`, with project documentation at t
 
 The current application uses Next.js App Router/Turbopack, React/React DOM, strict TypeScript, Tailwind CSS, Vitest and Playwright with npm. The manifest currently declares Next.js `^16.4.6`, React/React DOM `19.3.0`, Vitest `^5.1.1` and Playwright `1.65.0`; exact installed/resolved versions are owned by [package-lock.json](../frontend/package-lock.json), not this narrative. See [package.json](../frontend/package.json) for scripts and constraints. The `@/*` alias resolves to `frontend/src/*`.
 
+## Shared service Editorial template
+
+The approved Institutional Websites page is the visual and behavioral reference for all four service detail routes. `EditorialServicePage` composes nine sections in one order: Hero, Identification, Benefits, Demonstration, Scope, Investment, FAQ, final CTA and Related Solutions. `editorial-service-sections.tsx` exposes the eight content sections; the existing `OtherServiceSolutions` provides the ninth and excludes the current route dynamically. All routes reuse the same CSS, motion boundaries, responsive shell, preview selection and exclusive accordion. Route changes reset local selection/accordion state. The obsolete `ServiceDetail` implementation is removed.
+
+`config/service-editorial.ts` owns a typed per-route registry for editorial content, FAQs, independent preview options, optional demonstration URL and SEO overrides. `config/services.ts` remains the source of approved prices, scope and WhatsApp destinations. `buildServiceMetadata` accepts independent title/description overrides without changing indexing gates. No new dependency or parallel page implementation is introduced.
+
+The other three services reuse their existing catalog/homepage wording and one existing preview each. Their external demonstration URLs remain unset. Dedicated Identification/Benefits/Scope/Investment/closing copy, additional approved preview labels/screenshots, final demonstration URLs and service-specific FAQ review remain content gaps, recorded in the configuration. Institutional SEO/payment commitments are not copied into those FAQs. Structural migration does not constitute approval of new service-specific editorial content.
+
+The shared entrance profile follows the homepage: 1100ms heading, 900ms accent, 800ms copy, 900ms items, 160ms stagger and `cubic-bezier(0.38, 0, 0.28, 1)`. This supersedes historical compact timing notes below; interaction and ambient-cycle timings remain independent. The Institutional page retains its approved markup, content, geometry, styles and behavior.
+
 ## Institutional demonstration
 
 `ServiceDemonstration` is the reusable selection boundary: typed options own four independent 1600x800 WebP previews in `public/gallery/services/` (home, services, about and contact). The homepage reuses `altera-home.webp`. Native radios provide keyboard/touch selection, the reserved 2:1 frame prevents shifts, and ready images fade for 260ms over an opaque previous image. Rapid selection resolves to the latest choice; reduced motion settles immediately. The preview itself is not a link; its integrated footer owns the external CTA.
@@ -32,13 +42,23 @@ Accordion interaction remains separate: 280ms grid/opacity expansion, 220ms vert
 
 ## Approved public routes
 
+Service detail pages use the `/servicos` namespace. All four pages share `app/servicos/(editorial)/layout.tsx` to reuse the homepage's `CommercialHeader` through the existing `ServiceLayout` shell and footer. Route groups do not appear in public URLs. `/servicos` is reserved for a future overview and currently returns 404. Navigation continues to use `/#servicos` for the homepage section. The former `/landing-pages`, `/portfolios`, `/comerciais` and `/institucionais` URLs permanently redirect (308) to their corresponding detail pages, preserving query parameters.
+
+`config/service-routes.ts` owns the new service paths and legacy redirects. Service metadata resolves canonical URLs from those paths once the official domain is configured; the sitemap includes them only when the existing indexing gate is enabled. No production domain or indexing authorization is introduced by this migration.
+
+The institutional Editorial Hero passes server-rendered children through `ServiceHeroMotion`, a small client boundary responsible only for entrance settlement and ambient-light lifecycle. CSS starts a finite 1.2s sequence at first paint and remains readable without hydration; reduced motion and disabled scripting use the static composition. Scroll, focus, pointer input, resize, fragment navigation and page hiding settle the entrance. A stationary layout pseudo-element breathes over 16s only after settlement on desktop, pausing when offscreen or hidden. No animation library or homepage motion dependency is introduced.
+
+The Identification section uses a separate `IdentificationMotion` boundary with server-rendered children. Native finite WAAPI effects start after scroll intent and IntersectionObserver entry: one coordinated desktop chapter, or an introductory block plus independent row triggers below 1024px. Row borders and the list's top rule reveal with their content. Readable default styles remain intact; cancellation removes effect styles on reduced motion, width changes, fragment navigation, focus or page hiding. Desktop/mobile observation uses unmasked targets, avoiding an initially empty clipping region blocking its own trigger. No continuous effect or dependency is added.
+
+Benefits uses `BenefitsMotion` for a finite reading sequence and a single 2400ms timeline fill. The heading mask and blue accent resolve precede the copy/detail and timeline. On narrower screens, content groups trigger on viewport entry and the timeline waits for the detail entrance. Its line uses scaleX with a fixed origin; time-label delays derive from their measured horizontal centers, with 00:00 and 23:59 anchored at the endpoints. Complete filled/highlighted styles are the default, restored by effect cleanup or reduced-motion interruption. No layout dimensions, ambient light or looping effects are animated.
+
 | Route                        | Responsibility                                                       |
 | ---------------------------- | -------------------------------------------------------------------- |
 | `/`                          | Commercial homepage and service discovery.                           |
-| `/landing-pages`             | Landing Pages service.                                               |
-| `/portfolios`                | Portfolios service.                                                  |
-| `/institucionais`            | Institutional Websites service.                                      |
-| `/comerciais`                | Commercial Websites service.                                         |
+| `/servicos/landing-pages`             | Landing Pages service.                                               |
+| `/servicos/portfolios`                | Portfolios service.                                                  |
+| `/servicos/sites-institucionais`            | Institutional Websites service.                                      |
+| `/servicos/sites-comerciais`                | Commercial Websites service.                                         |
 | `/contato`                   | Contact guidance and primary WhatsApp action. No contact form.       |
 | `/portfolio`                 | Antônio Marcos's professional profile and verified project listing.  |
 | `/portfolio/projetos/[slug]` | Shared project detail structure backed by a project-specific record. |
@@ -72,7 +92,7 @@ The [approved visual specification](DESIGN_SYSTEM.md#m2-approved-visual-specific
 
 The service catalog supplies the homepage and detail pages in the approved display order. Starting prices and optional monthly maintenance are stored as integer centavos in BRL for formatting at render time. The commercial header and service records reference the same WhatsApp link. The project collection is shared across the commercial showcase, professional portfolio, and project details. Empty collections represent unavailable professional and project material and allow the page to omit that content.
 
-Each of the four service routes passes its catalog record to `ServiceDetail` inside the shared service layout. The selector reads the catalog and marks the current route. The detail renders a scope note when the record provides one. The price and contact summary follows the detail in reading order and sits beside it on wider screens.
+Each service route passes its catalog record and independently configured Editorial record to `EditorialServicePage` inside the shared Editorial layout. Scope notes render when supplied; approved catalog prices and WhatsApp destinations feed the shared Investment section. The global commercial header replaces the former service selector; the Hero breadcrumb and dynamic Related Solutions provide service context and navigation.
 
 ## Required adaptations
 
