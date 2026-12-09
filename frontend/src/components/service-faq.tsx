@@ -11,6 +11,7 @@ export function ServiceFaq({
 
   return (
     <div className="service-editorial-faqList">
+      <span className="service-editorial-faqTopRule" aria-hidden="true" />
       {questions.map((question, index) => {
         const expanded = openIndex === index;
         const buttonId = `${id}-question-${index}`;
@@ -36,7 +37,10 @@ export function ServiceFaq({
                   strokeLinecap="round"
                 >
                   <path d="M5 12h14" />
-                  {!expanded && <path d="M12 5v14" />}
+                  <path
+                    className="service-editorial-faqIconVertical"
+                    d="M12 5v14"
+                  />
                 </svg>
               </button>
             </h3>

@@ -22,6 +22,14 @@ One finite native WAAPI sequence reveals the masked heading and blue emphasis, i
 
 The static ambient field is anchored to the price's content-sized paragraph, centered behind the value rather than the full investment column. A bounded radial gradient uses the existing blue at 20% center and 8% intermediate opacity, reaching transparency at 90% before the layer edges. It remains stationary, including under reduced motion. No other section or global motion token changes.
 
+## Institutional FAQ
+
+`FaqMotion` wraps the shared Editorial FAQ section with server-rendered content. The independent `ServiceFaq` boundary retains nullable single-index state, initially collapsed answers, full-row native buttons, labelled panels and inert hidden content. The centered single-column composition remains limited to 1000px, with subtle horizontal rules, blue emphasis and no card or ambient field.
+
+The approved compact entrance rhythm reads `service-entrance-timing.ts`: 540ms heading mask, 420ms accent/copy, 440ms rows, 240ms top-rule fade and 60ms row staggering. The introduction begins after 240ms; the first eligible row follows after another 220ms. Concurrently visible content completes in approximately 1.26s. Independent unmasked viewport targets retain natural reading order on narrow screens. Reduced motion, focus, width changes, fragment navigation and hidden documents settle prepared effects; cleanup releases listeners and observers.
+
+Accordion interaction remains separate: 280ms grid/opacity expansion, 220ms vertical icon-stroke scaling and 180ms active-color/opacity feedback, only with no reduced-motion preference. Entrance cancellation leaves interaction transitions intact. No continuous effect is introduced.
+
 ## Approved public routes
 
 | Route                        | Responsibility                                                       |

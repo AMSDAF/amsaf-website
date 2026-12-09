@@ -6,6 +6,7 @@ import { IdentificationMotion } from "@/components/identification-motion";
 import { DemonstrationMotion } from "@/components/demonstration-motion";
 import { ScopeMotion } from "@/components/scope-motion";
 import { InvestmentMotion } from "@/components/investment-motion";
+import { FaqMotion } from "@/components/faq-motion";
 import { BenefitsMotion } from "@/components/benefits-motion";
 import { ServiceDemonstration } from "@/components/service-demonstration";
 import { ServiceFaq } from "@/components/service-faq";
@@ -26,17 +27,19 @@ function EditorialSection({
   title: ReactNode;
   introduction?: string;
   className?: string;
-  motion?: boolean | "scope" | "investment";
+  motion?: boolean | "scope" | "investment" | "faq";
   children: ReactNode;
 }) {
   const Section =
-    motion === "investment"
-      ? InvestmentMotion
-      : motion === "scope"
-        ? ScopeMotion
-        : motion
-          ? IdentificationMotion
-          : "section";
+    motion === "faq"
+      ? FaqMotion
+      : motion === "investment"
+        ? InvestmentMotion
+        : motion === "scope"
+          ? ScopeMotion
+          : motion
+            ? IdentificationMotion
+            : "section";
   return (
     <Section
       id={id}
@@ -286,6 +289,7 @@ export function EditorialServicePage({
 
       <EditorialSection
         id="duvidas"
+        motion="faq"
         className="service-editorial-faq"
         title={
           <>
