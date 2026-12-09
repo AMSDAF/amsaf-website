@@ -168,7 +168,7 @@
 .service-editorial-benefitDetail p,
 .service-editorial-demoFeatures p,
 .service-editorial-scopeBlock p,
-.service-editorial-priceCard > p,
+.service-editorial-investmentDescription,
 .service-editorial-questions dd,
 .service-editorial-closingCopy p {
   color: var(--color-content-muted);
@@ -501,25 +501,22 @@
     height: auto;
   }
 }
-.service-editorial-priceCard {
-  padding: clamp(1.25rem, 3vw, 3rem);
-  border: 1px solid var(--color-rule);
-  border-radius: var(--radius-card);
-  background: var(--color-surface);
+.service-editorial-investment .service-editorial-heading span {
+  color: var(--color-accent);
 }
-.service-editorial-priceCard h3 {
-  margin-bottom: 2rem;
-  color: var(--color-accent-text);
-  font-size: 1rem;
+.service-editorial-investmentPresentation {
+  padding-block: 1.5rem;
+  border-block: 1px solid var(--color-rule);
 }
 .service-editorial-priceLabel {
+  color: var(--color-accent-text);
   font-size: var(--text-body-sm);
 }
-.service-editorial-priceCard .service-editorial-price {
-  margin-block: 0.5rem 1.5rem;
+.service-editorial-price {
+  margin-block: 0.5rem 1rem;
   color: var(--color-content);
   font-family: var(--font-display);
-  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-size: clamp(3rem, 6vw, 4.5rem);
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: -0.03em;
@@ -528,20 +525,26 @@
 .service-editorial-priceNote {
   margin-block: 1.5rem;
   padding-top: 1.5rem;
-  border-top: 1px dashed var(--color-rule);
+  border-top: 1px solid var(--color-rule);
   color: var(--color-content-muted);
   font-size: var(--text-body-sm);
 }
-.service-editorial-priceNote p + p {
-  margin-top: 1rem;
-}
-.service-editorial-priceNote .service-editorial-maintenance {
-  color: var(--color-content);
-  font-weight: 600;
-}
-.service-editorial-priceCard > a {
+.service-editorial-investmentPresentation > a {
   display: flex;
   width: 100%;
+  color: white;
+  background: color-mix(in srgb, var(--color-accent) 92%, black);
+}
+.service-editorial-investmentPresentation > a:hover {
+  background: color-mix(in srgb, var(--color-accent) 94%, black);
+}
+.service-editorial-investmentPresentation > a:active {
+  background: color-mix(in srgb, var(--color-accent) 84%, black);
+}
+@media (width >= 64rem) {
+  .service-editorial-investment .service-editorial-split > :first-child {
+    align-self: center;
+  }
 }
 .service-editorial-questions > div {
   padding-block: 1.5rem;

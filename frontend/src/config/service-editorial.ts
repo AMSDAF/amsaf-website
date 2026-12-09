@@ -41,7 +41,15 @@ export interface ServiceEditorialContent {
   demonstration: ServiceDemonstrationContent;
   scopeTitle: string;
   scopeTitleAccent: string;
-  investmentTitle: string;
+  investment: {
+    title: string;
+    titleAccent: string;
+    introduction: string;
+    label: string;
+    description: string;
+    proposalNote: string;
+    ctaLabel: string;
+  };
   questions: readonly EditorialItem[];
   closingTitle: string;
   closingAccent: string;
@@ -147,7 +155,17 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
   },
   scopeTitle: "Uma estrutura que acompanha",
   scopeTitleAccent: "as necessidades da sua empresa.",
-  investmentTitle: "Um investimento na presença digital da sua empresa.",
+  investment: {
+    title: "Um investimento na",
+    titleAccent: "presença digital da sua empresa.",
+    introduction:
+      "Cada projeto é desenvolvido de acordo com as necessidades e os objetivos da sua empresa.",
+    label: "Investimento base",
+    description: "Desenvolvimento personalizado de um site institucional.",
+    proposalNote:
+      "O valor final é definido em uma proposta personalizada, considerando o escopo e as particularidades do projeto.",
+    ctaLabel: "Solicitar proposta personalizada",
+  },
   questions: [
     {
       title: "Meu site terá uma identidade visual própria?",

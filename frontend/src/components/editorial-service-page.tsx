@@ -8,11 +8,7 @@ import { ScopeMotion } from "@/components/scope-motion";
 import { BenefitsMotion } from "@/components/benefits-motion";
 import { ServiceDemonstration } from "@/components/service-demonstration";
 import type { EditorialServicePageProps } from "@/config/service-editorial";
-import {
-  serviceMaintenanceNote,
-  serviceProposalNote,
-  services,
-} from "@/config/services";
+import { serviceProposalNote, services } from "@/config/services";
 import { formatBrl } from "@/lib/format-brl";
 import "./editorial-service-page.css";
 
@@ -239,30 +235,31 @@ export function EditorialServicePage({
 
       <EditorialSection
         id="investimento"
-        title={editorial.investmentTitle}
-        introduction={serviceProposalNote}
+        className="service-editorial-investment"
+        title={
+          <>
+            {editorial.investment.title}{" "}
+            <span>{editorial.investment.titleAccent}</span>
+          </>
+        }
+        introduction={editorial.investment.introduction}
       >
-        <div className="service-editorial-priceCard">
-          <h3>Desenvolvimento personalizado</h3>
-          <p className="service-editorial-priceLabel">A partir de</p>
+        <div className="service-editorial-investmentPresentation">
+          <p className="service-editorial-priceLabel">
+            {editorial.investment.label}
+          </p>
           <p className="service-editorial-price">
             {formatBrl(service.startingPriceInCentavos)}
           </p>
-          <p>
-            Investimento no desenvolvimento do seu site, considerando o escopo
-            base do serviço.
+          <p className="service-editorial-investmentDescription">
+            {editorial.investment.description}
           </p>
           <div className="service-editorial-priceNote">
-            <p>{serviceProposalNote}</p>
-            <p className="service-editorial-maintenance">
-              Manutenção opcional:{" "}
-              {formatBrl(service.monthlyMaintenanceInCentavos)} por mês
-            </p>
-            <p>{serviceMaintenanceNote}</p>
+            <p>{editorial.investment.proposalNote}</p>
           </div>
           <ActionLink
             href={service.contact.href}
-            label="Solicitar proposta personalizada"
+            label={editorial.investment.ctaLabel}
             variant="contact"
           />
         </div>
