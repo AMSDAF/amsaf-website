@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { ActionLink } from "@/components/action-link";
 import { ServiceHeroMotion } from "@/components/service-hero-motion";
 import { IdentificationMotion } from "@/components/identification-motion";
+import { DemonstrationMotion } from "@/components/demonstration-motion";
 import { BenefitsMotion } from "@/components/benefits-motion";
 import { ServiceDemonstration } from "@/components/service-demonstration";
 import type { EditorialServicePageProps } from "@/config/service-editorial";
@@ -160,7 +161,7 @@ export function EditorialServicePage({
         </div>
       </BenefitsMotion>
 
-      <section
+      <DemonstrationMotion
         id="demonstracao"
         aria-labelledby="demonstracao-title"
         className="service-editorial-section service-editorial-demonstration"
@@ -180,7 +181,7 @@ export function EditorialServicePage({
             url={editorial.demonstration.url}
           />
         </div>
-      </section>
+      </DemonstrationMotion>
 
       <EditorialSection
         id="escopo"

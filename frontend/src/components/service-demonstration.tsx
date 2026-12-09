@@ -111,89 +111,91 @@ export function ServiceDemonstration({
 
   return (
     <div className="service-editorial-demoGrid">
-      <figure
-        className="service-editorial-preview"
-        aria-label={`Prévia: ${displayed.title}`}
-        aria-busy={selectedId !== displayedId && !unavailable}
-      >
-        <div className="service-editorial-previewBar" aria-hidden="true">
-          <span />
-          <span />
-          <span />
-        </div>
-        <div
-          className="service-editorial-previewImages"
-          style={{
-            aspectRatio: `${options[0].preview.width} / ${options[0].preview.height}`,
-          }}
+      <div className="service-editorial-demoStage">
+        <figure
+          className="service-editorial-preview"
+          aria-label={`Prévia: ${displayed.title}`}
+          aria-busy={selectedId !== displayedId && !unavailable}
         >
-          {options.map((option) => (
-            <Image
-              key={option.id}
-              src={option.preview.src}
-              alt={option.id === displayedId ? option.preview.alt : ""}
-              aria-hidden={option.id !== displayedId}
-              fill
-              sizes="(min-width: 1024px) 65vw, 100vw"
-              className="service-editorial-previewImage"
-              data-active={option.id === displayedId}
-              data-underlay={option.id === underlayId}
-              data-entering={option.id === displayedId && underlayId !== null}
-              onLoad={() =>
-                dispatch({
-                  type: "loaded",
-                  id: option.id,
-                  instant: reducedMotion(),
-                })
-              }
-              onError={() => dispatch({ type: "failed", id: option.id })}
-              onAnimationEnd={(event) => {
-                if (event.animationName === "service-demo-preview-in")
+          <div className="service-editorial-previewBar" aria-hidden="true">
+            <span />
+            <span />
+            <span />
+          </div>
+          <div
+            className="service-editorial-previewImages"
+            style={{
+              aspectRatio: `${options[0].preview.width} / ${options[0].preview.height}`,
+            }}
+          >
+            {options.map((option) => (
+              <Image
+                key={option.id}
+                src={option.preview.src}
+                alt={option.id === displayedId ? option.preview.alt : ""}
+                aria-hidden={option.id !== displayedId}
+                fill
+                sizes="(min-width: 1024px) 65vw, 100vw"
+                className="service-editorial-previewImage"
+                data-active={option.id === displayedId}
+                data-underlay={option.id === underlayId}
+                data-entering={option.id === displayedId && underlayId !== null}
+                onLoad={() =>
                   dispatch({
-                    type: "finished",
+                    type: "loaded",
                     id: option.id,
                     instant: reducedMotion(),
-                  });
-              }}
-            />
-          ))}
-          {unavailable && (
-            <p className="service-editorial-previewError">
-              Prévia indisponível. Selecione outra opção.
-            </p>
-          )}
-        </div>
-        <div className="service-editorial-demoFooter">
-          <span className="service-editorial-demoProject">
-            Projeto demonstrativo
-          </span>
-          {demoUrl ? (
-            <a
-              className="service-editorial-demoCta action-target"
-              href={demoUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Explorar demonstração (abre em nova aba)"
-            >
-              Explorar demonstração <ExternalLinkIcon />
-            </a>
-          ) : (
-            <>
-              <button
+                  })
+                }
+                onError={() => dispatch({ type: "failed", id: option.id })}
+                onAnimationEnd={(event) => {
+                  if (event.animationName === "service-demo-preview-in")
+                    dispatch({
+                      type: "finished",
+                      id: option.id,
+                      instant: reducedMotion(),
+                    });
+                }}
+              />
+            ))}
+            {unavailable && (
+              <p className="service-editorial-previewError">
+                Prévia indisponível. Selecione outra opção.
+              </p>
+            )}
+          </div>
+          <div className="service-editorial-demoFooter">
+            <span className="service-editorial-demoProject">
+              Projeto demonstrativo
+            </span>
+            {demoUrl ? (
+              <a
                 className="service-editorial-demoCta action-target"
-                type="button"
-                disabled
-                aria-describedby={`${id}-availability`}
+                href={demoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Explorar demonstração (abre em nova aba)"
               >
                 Explorar demonstração <ExternalLinkIcon />
-              </button>
-              <p id={`${id}-availability`} className="sr-only">
-                Demonstração em preparação.
-              </p>
-            </>
-          )}
-        </div>
-      </figure>
+              </a>
+            ) : (
+              <>
+                <button
+                  className="service-editorial-demoCta action-target"
+                  type="button"
+                  disabled
+                  aria-describedby={`${id}-availability`}
+                >
+                  Explorar demonstração <ExternalLinkIcon />
+                </button>
+                <p id={`${id}-availability`} className="sr-only">
+                  Demonstração em preparação.
+                </p>
+              </>
+            )}
+          </div>
+        </figure>
+      </div>
 
       <fieldset className="service-editorial-demoFeatures">
         <legend className="sr-only">Escolha o conteúdo da prévia</legend>
