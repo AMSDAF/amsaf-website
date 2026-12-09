@@ -10,9 +10,10 @@ import { FaqMotion } from "@/components/faq-motion";
 import { ClosingMotion } from "@/components/closing-motion";
 import { BenefitsMotion } from "@/components/benefits-motion";
 import { ServiceDemonstration } from "@/components/service-demonstration";
+import { OtherServiceSolutions } from "@/components/other-service-solutions";
 import { ServiceFaq } from "@/components/service-faq";
 import type { EditorialServicePageProps } from "@/config/service-editorial";
-import { serviceProposalNote, services } from "@/config/services";
+import { serviceProposalNote } from "@/config/services";
 import { formatBrl } from "@/lib/format-brl";
 import "./editorial-service-page.css";
 
@@ -324,46 +325,7 @@ export function EditorialServicePage({
         </div>
       </ClosingMotion>
 
-      <section
-        className="service-editorial-section"
-        aria-labelledby="other-services-title"
-      >
-        <div className="site-container">
-          <div className="service-editorial-equalSplit">
-            <h2 id="other-services-title" className="service-editorial-heading">
-              Encontre a solução ideal para o seu negócio.
-            </h2>
-            <p className="service-editorial-description">
-              Explore outras possibilidades de desenvolvimento de acordo com
-              seus objetivos.
-            </p>
-          </div>
-          <ul className="service-editorial-otherServices" role="list">
-            {services
-              .filter(({ route }) => route !== service.route)
-              .map((item) => (
-                <li key={item.route}>
-                  <Link href={item.route}>
-                    <h3>{item.label}</h3>
-                    <p>{item.summary}</p>
-                    <svg
-                      aria-hidden="true"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.5"
-                    >
-                      <path d="M5 12h14m-6-6 6 6-6 6" />
-                    </svg>
-                  </Link>
-                </li>
-              ))}
-          </ul>
-          <Link href="/#servicos" className="service-editorial-allServices">
-            Conheça todas as soluções <span aria-hidden="true">→</span>
-          </Link>
-        </div>
-      </section>
+      <OtherServiceSolutions currentRoute={service.route} />
     </div>
   );
 }
