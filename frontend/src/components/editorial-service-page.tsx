@@ -4,6 +4,7 @@ import { ActionLink } from "@/components/action-link";
 import { ServiceHeroMotion } from "@/components/service-hero-motion";
 import { IdentificationMotion } from "@/components/identification-motion";
 import { DemonstrationMotion } from "@/components/demonstration-motion";
+import { ScopeMotion } from "@/components/scope-motion";
 import { BenefitsMotion } from "@/components/benefits-motion";
 import { ServiceDemonstration } from "@/components/service-demonstration";
 import type { EditorialServicePageProps } from "@/config/service-editorial";
@@ -27,10 +28,15 @@ function EditorialSection({
   title: ReactNode;
   introduction?: string;
   className?: string;
-  motion?: boolean;
+  motion?: boolean | "scope";
   children: ReactNode;
 }) {
-  const Section = motion ? IdentificationMotion : "section";
+  const Section =
+    motion === "scope"
+      ? ScopeMotion
+      : motion
+        ? IdentificationMotion
+        : "section";
   return (
     <Section
       id={id}
@@ -185,6 +191,7 @@ export function EditorialServicePage({
 
       <EditorialSection
         id="escopo"
+        motion="scope"
         className="service-editorial-scope"
         title={
           <>
@@ -194,6 +201,10 @@ export function EditorialServicePage({
         introduction={service.summary}
       >
         <div className="service-editorial-scopeColumns">
+          <span
+            className="service-editorial-scopeRule service-editorial-scopeRuleUpper"
+            aria-hidden="true"
+          />
           <div className="service-editorial-scopeBlock">
             <h3>O que está incluído</h3>
             <ul className="service-editorial-scopeList" role="list">
@@ -205,12 +216,20 @@ export function EditorialServicePage({
           </div>
           <div className="service-editorial-scopeBlock">
             <h3>Além do essencial</h3>
+            <span
+              className="service-editorial-scopeDivider"
+              aria-hidden="true"
+            />
             <p>{serviceProposalNote}</p>
             <p>
               Novas páginas, funcionalidades e reformulações são avaliadas e
               orçadas separadamente.
             </p>
           </div>
+          <span
+            className="service-editorial-scopeRule service-editorial-scopeRuleLower"
+            aria-hidden="true"
+          />
         </div>
         <p className="service-editorial-scopeConclusion">
           A estrutura do seu site é definida de acordo com o que sua empresa
