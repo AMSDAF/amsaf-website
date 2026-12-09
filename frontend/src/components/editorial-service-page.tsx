@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { ActionLink } from "@/components/action-link";
 import { ServiceHeroMotion } from "@/components/service-hero-motion";
 import { IdentificationMotion } from "@/components/identification-motion";
+import { BenefitsMotion } from "@/components/benefits-motion";
 import type { EditorialServicePageProps } from "@/config/service-editorial";
 import {
   serviceMaintenanceNote,
@@ -128,7 +129,7 @@ export function EditorialServicePage({
         </ul>
       </EditorialSection>
 
-      <section
+      <BenefitsMotion
         id="beneficios"
         aria-labelledby="beneficios-title"
         className={`service-editorial-section service-editorial-benefits`}
@@ -145,7 +146,9 @@ export function EditorialServicePage({
               <h3>{editorial.benefit.title}</h3>
               <p>{editorial.benefit.description}</p>
               <div className="service-editorial-day" aria-hidden="true">
-                <div />
+                <div>
+                  <span className="service-editorial-dayFill" />
+                </div>
                 <span>00:00</span>
                 <span>06:00</span>
                 <span>12:00</span>
@@ -155,7 +158,7 @@ export function EditorialServicePage({
             </div>
           </div>
         </div>
-      </section>
+      </BenefitsMotion>
 
       <section
         id="demonstracao"

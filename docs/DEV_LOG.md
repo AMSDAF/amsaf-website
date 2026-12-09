@@ -421,3 +421,23 @@ Essential Edge checks at 1365/820/390px passed: desktop sequence, viewport-based
 ### 2026-12-09 - Identification visual approval and commit
 
 The owner confirmed visual approval across all devices and authorized the local Identification commit. Scope includes the approved copy/accent, 01-04 markers, compact spacing, desktop alignment, tablet heading width, removed Hero divider and finite responsive scroll entrances. Existing TypeScript, scoped ESLint, formatting and essential motion checks passed; no application source changed after that validation. The independent route migration, prior Hero documentation changes and other working-tree changes remain outside this commit. No backlog update, push or publication is authorized.
+
+### 2026-12-09 - Institutional brand-blue consistency
+
+Aligned large institutional heading highlights, related-service hover headings and directional icons with the homepage's existing accent token (#3973FF). Small labels, numbers and links retain accent-text for the same role/contrast distinction used on the homepage. No new palette, layout or motion change. Formatting and essential desktop/mobile computed-color checks passed; no commit.
+
+### 2026-12-09 - Institutional Benefits static refinement
+
+Restored the two owner-supplied paragraphs exactly. Widened only the desktop Benefits heading from 23ch to 26ch, retaining its font size and tablet/mobile measures. Timeline labels now use the existing 12px label-sm role and content-muted for improved contrast. Preserved the dark surface, editorial split and approved brand-blue highlights; no new decoration, lighting or motion. Formatting, scoped ESLint and essential Edge checks at 1365/820/390px passed for exact copy, heading measures, label styles, unchanged dark/blue tokens, no animations and no overflow. No commit or backlog update.
+
+### 2026-12-09 - Benefits entrance and finite timeline
+
+Implemented the owner-requested BenefitsMotion boundary around the existing server content. The section reveals its heading with the established mask/easing and transitions the accent from content white to brand blue, then introduces the paragraph and supporting block in reading order. Narrow screens observe content groups separately; the timeline waits for the preceding block to finish. Its fixed-size line fills once over 2400ms using scaleX, with each time label resolving to accent-text as the fill reaches its measured horizontal position. Finished effects clear to permanently full/highlighted defaults. Reduced motion, no-JS and interruptions retain complete readable content.
+
+Mobile only: reduced the heading scale by 10% (36px at 390px) and the following gap from 48px to 32px. Desktop/tablet typography and composition, approved copy, dark surface and other sections are preserved. No ambient, looping or hover effect, dependency, backlog update or commit.
+
+TypeScript, scoped ESLint and formatting passed. Essential Edge checks and actual playback stages cover progressive blue/text appearance, fill/label synchronization, full final state/no replay, reduced preference switching, no-JS content, zero layout-shift entries, stable section/track measures and no overflow at 1365/820/390px. Child offset measurements account for integer rounding when transforms change offsetParent. Physical-device/frame-rate and cross-browser performance remain unverified. Visual approval is pending; no commit is authorized until that review.
+
+### 2026-12-09 - Benefits visual approval and commit
+
+The owner tested each device type, visually approved the Benefits section and authorized its local commit. This checkpoint includes the approved paragraphs, desktop heading width, readable timeline labels, mobile-only typography/spacing, finite scroll entrance, synchronized one-pass timeline and the preceding owner-requested homepage-blue consistency correction. Existing TypeScript, scoped ESLint, formatting and essential motion checks passed; no application source changed after validation. The independent route migration and other unrelated working-tree changes remain excluded. No backlog update, push or publication is authorized.

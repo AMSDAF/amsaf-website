@@ -72,11 +72,11 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
   benefitsTitle: "Mais do que apresentar sua empresa,",
   benefitsAccent: "fortalecer sua presença.",
   benefitsIntroduction:
-    "A maneira como sua empresa se apresenta também influencia a forma como ela é percebida. Um site institucional permite comunicar sua atuação, valorizar seus diferenciais e reunir as informações que seus clientes precisam.",
+    "A maneira como sua empresa se apresenta também influencia a forma como ela é percebida. Um site institucional permite comunicar sua experiência, valorizar seus diferenciais e fortalecer sua credibilidade perante clientes e parceiros.",
   benefit: {
     title: "Sua empresa presente, mesmo quando você não está.",
     description:
-      "Um espaço próprio na internet mantém a apresentação da sua empresa disponível para consulta, independentemente do horário. Quem chega pode conhecer sua atuação e encontrar os caminhos para entrar em contato.",
+      "Ao estabelecer um espaço próprio na internet, sua empresa ganha um canal permanente de divulgação, facilitando sua descoberta nos mecanismos de busca e criando oportunidades para novas relações comerciais, independentemente do horário.",
   },
   demonstration: {
     title: "Conheça um site institucional na prática.",
