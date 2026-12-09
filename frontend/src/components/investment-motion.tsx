@@ -2,7 +2,9 @@
 
 import { useEffect, useRef, type ComponentPropsWithoutRef } from "react";
 
-const entranceEase = "cubic-bezier(0.38, 0, 0.28, 1)";
+import { serviceEntranceTiming as timing } from "./service-entrance-timing";
+
+const entranceEase = timing.easing;
 
 export function InvestmentMotion({
   children,
@@ -206,7 +208,7 @@ export function InvestmentMotion({
               clipPath: "inset(-12% -4% -18% -4%)",
             },
           ],
-          900,
+          timing.heading,
           0,
           "heading",
         );
@@ -216,15 +218,15 @@ export function InvestmentMotion({
             { color: styles.getPropertyValue("--color-content").trim() },
             { color: styles.getPropertyValue("--color-accent").trim() },
           ],
-          650,
-          650,
+          timing.accent,
+          timing.accentDelay,
           "accent",
         );
         const reveal = (
           target: HTMLElement,
           delay: number,
           id: string,
-          duration = 700,
+          duration: number = timing.copy,
         ) =>
           prepare(
             target,
@@ -240,30 +242,39 @@ export function InvestmentMotion({
           prepare(
             target,
             [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }],
-            550,
+            timing.rule,
             delay,
             id,
           );
-        const copy = reveal(paragraph, desktop ? 1000 : 0, "introduction");
-        const topLine = line(upper, desktop ? 1450 : 0, "upper-rule");
+        const copy = reveal(
+          paragraph,
+          desktop ? timing.afterHeading : 0,
+          "introduction",
+        );
+        const topLine = line(upper, desktop ? 420 : 0, "upper-rule");
         const investmentLabel = reveal(
           label,
-          desktop ? 1750 : 250,
+          desktop ? 600 : 90,
           "label",
-          550,
+          timing.label,
         );
         // Reveal the complete catalog value; never mutate or count its digits.
-        const investmentPrice = reveal(price, desktop ? 1950 : 450, "price");
+        const investmentPrice = reveal(
+          price,
+          desktop ? 700 : 180,
+          "price",
+          timing.item,
+        );
         const supporting = reveal(
           description,
-          desktop ? 2150 : 650,
+          desktop ? 800 : 270,
           "description",
-          650,
+          timing.copy,
         );
-        const middleLine = line(middle, desktop ? 2550 : 0, "middle-rule");
-        const explanation = reveal(proposal, desktop ? 2850 : 350, "proposal");
-        const action = reveal(cta, desktop ? 3250 : 0, "cta");
-        const bottomLine = line(lower, desktop ? 3650 : 400, "lower-rule");
+        const middleLine = line(middle, desktop ? 950 : 0, "middle-rule");
+        const explanation = reveal(proposal, desktop ? 1100 : 160, "proposal");
+        const action = reveal(cta, desktop ? 1260 : 0, "cta", timing.action);
+        const bottomLine = line(lower, desktop ? 1450 : 200, "lower-rule");
         if (desktop) {
           groups.set(section.querySelector<HTMLElement>(".site-container")!, [
             title,
@@ -291,11 +302,11 @@ export function InvestmentMotion({
           groups.set(cta, [action, bottomLine]);
           follows.set(paragraph, {
             target: heading.parentElement!,
-            after: 1000,
+            after: timing.afterHeading,
           });
-          follows.set(value, { target: paragraph, after: 450 });
-          follows.set(note, { target: value, after: 1100 });
-          follows.set(cta, { target: note, after: 850 });
+          follows.set(value, { target: paragraph, after: 180 });
+          follows.set(note, { target: value, after: 480 });
+          follows.set(cta, { target: note, after: 380 });
         }
         observer = new IntersectionObserver(
           (entries) => {

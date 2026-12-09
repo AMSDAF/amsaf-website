@@ -186,7 +186,7 @@ export function FaqMotion({
             { color: styles.getPropertyValue("--color-accent").trim() },
           ],
           timing.accent,
-          160,
+          timing.accentDelay,
           "accent",
         );
         const copy = prepare(

@@ -2,7 +2,9 @@
 
 import { useEffect, useRef, type ComponentPropsWithoutRef } from "react";
 
-const entranceEase = "cubic-bezier(0.38, 0, 0.28, 1)";
+import { serviceEntranceTiming as timing } from "./service-entrance-timing";
+
+const entranceEase = timing.easing;
 
 export function DemonstrationMotion({
   children,
@@ -150,8 +152,8 @@ export function DemonstrationMotion({
             { color: styles.getPropertyValue("--color-content").trim() },
             { color: styles.getPropertyValue("--color-accent").trim() },
           ],
-          700,
-          280,
+          timing.accent,
+          timing.accentDelay,
           "accent",
         );
         const title = prepare(
@@ -168,7 +170,7 @@ export function DemonstrationMotion({
               clipPath: "inset(-12% -4% -18% -4%)",
             },
           ],
-          900,
+          timing.heading,
           0,
           "heading",
         );
@@ -184,16 +186,16 @@ export function DemonstrationMotion({
               transform: "none",
             },
           ],
-          700,
-          desktop ? 360 : 180,
+          timing.copy,
+          desktop ? 160 : 80,
           "introduction",
         );
         // Fading the list with its first row includes the existing top rule.
         const topRule = prepare(
           list,
           [{ opacity: 0 }, { opacity: 1 }],
-          350,
-          desktop ? 180 : 0,
+          timing.ruleFade,
+          desktop ? 100 : 0,
           "top-rule",
         );
         const itemAnimations = rows.map((row, index) =>
@@ -211,8 +213,8 @@ export function DemonstrationMotion({
                 ...(desktop && { clipPath: "inset(-2px)" }),
               },
             ],
-            800,
-            desktop ? 180 + index * 140 : 0,
+            timing.item,
+            desktop ? 120 + index * timing.stagger : 0,
             `item-${index + 1}`,
           ),
         );
@@ -223,8 +225,8 @@ export function DemonstrationMotion({
             { opacity: 0, transform: `translateY(${shift * 0.65}px)` },
             { opacity: 1, transform: "none" },
           ],
-          900,
-          desktop ? 220 : 0,
+          timing.frame,
+          desktop ? 160 : 0,
           "frame",
         );
         if (desktop) {

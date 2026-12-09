@@ -2,7 +2,9 @@
 
 import { useEffect, useRef, type ComponentPropsWithoutRef } from "react";
 
-const entranceEase = "cubic-bezier(0.38, 0, 0.28, 1)";
+import { serviceEntranceTiming as timing } from "./service-entrance-timing";
+
+const entranceEase = timing.easing;
 
 export function ScopeMotion({
   children,
@@ -196,22 +198,22 @@ export function ScopeMotion({
               clipPath: "inset(-12% -4% -18% -4%)",
             },
           ],
-          900,
+          timing.heading,
           0,
           "heading",
         );
         const emphasis = prepare(
           accent,
           [{ color: content }, { color: blue }],
-          650,
-          650,
+          timing.accent,
+          timing.accentDelay,
           "accent",
         );
         const reveal = (
           target: HTMLElement,
           delay: number,
           id: string,
-          duration = 700,
+          duration: number = timing.copy,
         ) =>
           prepare(
             target,
@@ -235,27 +237,36 @@ export function ScopeMotion({
               { transform: vertical ? "scaleY(0)" : "scaleX(0)" },
               { transform: vertical ? "scaleY(1)" : "scaleX(1)" },
             ],
-            550,
+            timing.rule,
             delay,
             id,
           );
-        const copy = reveal(paragraph, desktop ? 1000 : 0, "introduction");
-        const topLine = line(upper, desktop ? 1450 : 0, "upper-rule");
-        const first = reveal(blocks[0], desktop ? 1750 : 350, "included", 800);
+        const copy = reveal(
+          paragraph,
+          desktop ? timing.afterHeading : 0,
+          "introduction",
+        );
+        const topLine = line(upper, desktop ? 420 : 0, "upper-rule");
+        const first = reveal(
+          blocks[0],
+          desktop ? 600 : 120,
+          "included",
+          timing.item,
+        );
         const second = reveal(
           blocks[1],
-          desktop ? 1750 : 200,
+          desktop ? 600 : 80,
           "additional",
-          800,
+          timing.item,
         );
-        const middle = line(divider, desktop ? 1750 : 0, "divider", desktop);
-        const bottomLine = line(lower, desktop ? 2400 : 0, "lower-rule");
-        const conclusion = reveal(closing, desktop ? 2700 : 400, "closing");
+        const middle = line(divider, desktop ? 600 : 0, "divider", desktop);
+        const bottomLine = line(lower, desktop ? 850 : 0, "lower-rule");
+        const conclusion = reveal(closing, desktop ? 1000 : 160, "closing");
         const conclusionAccent = prepare(
           closingAccent,
           [{ color: content }, { color: smallBlue }],
-          600,
-          desktop ? 3150 : 850,
+          timing.accent,
+          desktop ? 1180 : 320,
           "closing-accent",
         );
         if (desktop) {
@@ -282,11 +293,11 @@ export function ScopeMotion({
           // once the preceding reading moment has elapsed.
           follows.set(paragraph, {
             target: heading.parentElement!,
-            after: 1000,
+            after: timing.afterHeading,
           });
-          follows.set(blocks[0], { target: paragraph, after: 450 });
-          follows.set(blocks[1], { target: blocks[0], after: 650 });
-          follows.set(closing, { target: blocks[1], after: 650 });
+          follows.set(blocks[0], { target: paragraph, after: 180 });
+          follows.set(blocks[1], { target: blocks[0], after: 240 });
+          follows.set(closing, { target: blocks[1], after: 260 });
         }
         observer = new IntersectionObserver(
           (entries) => {

@@ -831,7 +831,7 @@
     --service-hero-intro-shift: 18px;
 
     .service-editorial-serviceLabel {
-      animation: service-hero-intro-label 400ms cubic-bezier(0.38, 0, 0.28, 1)
+      animation: service-hero-intro-label 300ms cubic-bezier(0.38, 0, 0.28, 1)
         backwards;
     }
     .service-editorial-heroTitle {
@@ -839,15 +839,15 @@
         100ms backwards;
     }
     .service-editorial-heroTitle span {
-      animation: service-hero-intro-accent 650ms ease-out 420ms backwards;
+      animation: service-hero-intro-accent 700ms ease-out 420ms backwards;
     }
     .service-editorial-heroBottom .service-editorial-lede {
-      animation: service-hero-intro-copy 650ms cubic-bezier(0.38, 0, 0.28, 1)
+      animation: service-hero-intro-copy 700ms cubic-bezier(0.38, 0, 0.28, 1)
         360ms backwards;
     }
     .service-editorial-actions {
-      animation: service-hero-intro-copy 550ms cubic-bezier(0.38, 0, 0.28, 1)
-        650ms backwards;
+      animation: service-hero-intro-copy 650ms cubic-bezier(0.38, 0, 0.28, 1)
+        450ms backwards;
     }
 
     @media (width < 40rem) {

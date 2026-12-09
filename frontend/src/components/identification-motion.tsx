@@ -2,7 +2,9 @@
 
 import { useEffect, useRef, type ComponentPropsWithoutRef } from "react";
 
-const entranceEase = "cubic-bezier(0.38, 0, 0.28, 1)";
+import { serviceEntranceTiming as timing } from "./service-entrance-timing";
+
+const entranceEase = timing.easing;
 
 export function IdentificationMotion({
   children,
@@ -148,7 +150,7 @@ export function IdentificationMotion({
               clipPath: "inset(-12% -4% -18% -4%)",
             },
           ],
-          900,
+          timing.heading,
           0,
           "heading",
         );
@@ -166,16 +168,16 @@ export function IdentificationMotion({
               clipPath: "inset(-8% -2% -8% -2%)",
             },
           ],
-          700,
-          desktop ? 200 : 120,
+          timing.copy,
+          desktop ? 100 : 60,
           "introduction",
         );
         // Fading the list with its first row includes the existing top rule.
         const topRule = prepare(
           list,
           [{ opacity: 0 }, { opacity: 1 }],
-          350,
-          desktop ? 180 : 0,
+          timing.ruleFade,
+          desktop ? 100 : 0,
           "top-rule",
         );
         const itemAnimations = rows.map((row, index) =>
@@ -193,8 +195,8 @@ export function IdentificationMotion({
                 ...(desktop && { clipPath: "inset(-2px)" }),
               },
             ],
-            800,
-            desktop ? 180 + index * 160 : 0,
+            timing.item,
+            desktop ? 160 + index * timing.stagger : 0,
             `item-${index + 1}`,
           ),
         );

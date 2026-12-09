@@ -2,8 +2,10 @@
 
 import { useEffect, useRef, type ComponentPropsWithoutRef } from "react";
 
-const entranceEase = "cubic-bezier(0.38, 0, 0.28, 1)";
-const timelineDuration = 2400;
+import { serviceEntranceTiming as timing } from "./service-entrance-timing";
+
+const entranceEase = timing.easing;
+const timelineDuration = 1400;
 
 export function BenefitsMotion({
   children,
@@ -114,7 +116,10 @@ export function BenefitsMotion({
         if (group.timeline) {
           const wait = Math.max(
             0,
-            (detailStartedAt ?? performance.now()) + 1060 - performance.now(),
+            (detailStartedAt ?? performance.now()) +
+              timing.copy +
+              120 -
+              performance.now(),
           );
           group.animations.forEach((animation) => {
             const delay = Number(animation.effect?.getTiming().delay ?? 0);
@@ -143,7 +148,7 @@ export function BenefitsMotion({
       duration: number,
       delay: number,
       id: string,
-      easing = entranceEase,
+      easing: string = entranceEase,
     ) {
       const animation = target.animate(frames, {
         duration,
@@ -201,15 +206,15 @@ export function BenefitsMotion({
               clipPath: "inset(-12% -4% -18% -4%)",
             },
           ],
-          900,
+          timing.heading,
           0,
           "heading",
         );
         const emphasis = prepare(
           accent,
           [{ color: content }, { color: blue }],
-          700,
-          280,
+          timing.accent,
+          timing.accentDelay,
           "accent",
         );
         const reveal = (target: HTMLElement, delay: number, id: string) =>
@@ -219,13 +224,13 @@ export function BenefitsMotion({
               { opacity: 0, transform: `translateY(${shift * 0.65}px)` },
               { opacity: 1, transform: "none" },
             ],
-            700,
+            timing.copy,
             delay,
             id,
           );
-        const introduction = reveal(copy, desktop ? 360 : 180, "introduction");
-        const supporting = reveal(detail, desktop ? 580 : 360, "detail");
-        const timelineDelay = desktop ? 1300 : 0;
+        const introduction = reveal(copy, desktop ? 160 : 80, "introduction");
+        const supporting = reveal(detail, desktop ? 260 : 120, "detail");
+        const timelineDelay = desktop ? 1100 : 0;
         const line = prepare(
           fill,
           [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }],
@@ -238,7 +243,7 @@ export function BenefitsMotion({
           prepare(
             label,
             [{ color: muted }, { color: labelBlue }],
-            160,
+            120,
             timelineDelay + positions[index] * timelineDuration,
             `time-${index}`,
             "linear",
