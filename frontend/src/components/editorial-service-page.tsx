@@ -1,10 +1,10 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ActionLink } from "@/components/action-link";
 import { ServiceHeroMotion } from "@/components/service-hero-motion";
 import { IdentificationMotion } from "@/components/identification-motion";
 import { BenefitsMotion } from "@/components/benefits-motion";
+import { ServiceDemonstration } from "@/components/service-demonstration";
 import type { EditorialServicePageProps } from "@/config/service-editorial";
 import {
   serviceMaintenanceNote,
@@ -163,42 +163,22 @@ export function EditorialServicePage({
       <section
         id="demonstracao"
         aria-labelledby="demonstracao-title"
-        className="service-editorial-section"
+        className="service-editorial-section service-editorial-demonstration"
       >
         <div className="site-container">
-          <div className="service-editorial-equalSplit">
+          <div className="service-editorial-demoHeader">
             <h2 id="demonstracao-title" className="service-editorial-heading">
-              {editorial.demonstration.title}
+              {editorial.demonstration.title}{" "}
+              <span>{editorial.demonstration.titleAccent}</span>
             </h2>
             <p className="service-editorial-description">
               {editorial.demonstration.description}
             </p>
           </div>
-          <div className="service-editorial-demoGrid">
-            <ul className="service-editorial-demoFeatures" role="list">
-              {editorial.demonstration.features.map((item) => (
-                <li key={item.title}>
-                  <h3>{item.title}</h3>
-                  <p>{item.description}</p>
-                </li>
-              ))}
-            </ul>
-            <figure className="service-editorial-preview">
-              <div className="service-editorial-previewBar" aria-hidden="true">
-                <span />
-                <span />
-                <span />
-              </div>
-              <Image
-                src={editorial.demonstration.src}
-                alt={editorial.demonstration.alt}
-                width={1774}
-                height={887}
-                sizes="(min-width: 1024px) 65vw, (min-width: 768px) 70vw, 100vw"
-              />
-              <figcaption>{editorial.demonstration.caption}</figcaption>
-            </figure>
-          </div>
+          <ServiceDemonstration
+            options={editorial.demonstration.options}
+            url={editorial.demonstration.url}
+          />
         </div>
       </section>
 

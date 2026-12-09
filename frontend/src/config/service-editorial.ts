@@ -5,6 +5,26 @@ interface EditorialItem {
   description: string;
 }
 
+export interface ServiceDemoPreview {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+}
+
+export interface ServiceDemoOption extends EditorialItem {
+  id: string;
+  preview: ServiceDemoPreview;
+}
+
+export interface ServiceDemonstrationContent {
+  title: string;
+  titleAccent: string;
+  description: string;
+  options: readonly [ServiceDemoOption, ...ServiceDemoOption[]];
+  url?: string;
+}
+
 // Presentation content is independent of the commercial catalog and route metadata.
 export interface ServiceEditorialContent {
   headline: string;
@@ -18,14 +38,7 @@ export interface ServiceEditorialContent {
   benefitsAccent: string;
   benefitsIntroduction: string;
   benefit: EditorialItem;
-  demonstration: {
-    title: string;
-    description: string;
-    src: string;
-    alt: string;
-    caption: string;
-    features: readonly EditorialItem[];
-  };
+  demonstration: ServiceDemonstrationContent;
   scopeTitle: string;
   investmentTitle: string;
   questions: readonly EditorialItem[];
@@ -79,29 +92,54 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
       "Ao estabelecer um espaço próprio na internet, sua empresa ganha um canal permanente de divulgação, facilitando sua descoberta nos mecanismos de busca e criando oportunidades para novas relações comerciais, independentemente do horário.",
   },
   demonstration: {
-    title: "Conheça um site institucional na prática.",
+    title: "Conheça um site institucional",
+    titleAccent: "na prática.",
     description:
-      "A Altera Engenharia é uma empresa fictícia criada para ilustrar como um site institucional pode apresentar a identidade e as áreas de atuação de uma organização.",
-    src: "/gallery/services/altera-engenharia.webp",
-    alt: "Exemplo ilustrativo de Site Institucional da Altera Engenharia, com apresentação da empresa, áreas de atuação e valores.",
-    caption:
-      "Altera Engenharia é uma empresa fictícia. Imagem ilustrativa, sem navegação interativa.",
-    features: [
+      "Criamos a Altera Engenharia, uma empresa fictícia, para demonstrar como a identidade, a experiência e as áreas de atuação de uma organização podem ganhar forma em um site institucional.",
+    options: [
       {
+        id: "apresentacao",
         title: "Apresentação institucional",
         description: "Quem é a empresa e o que ela faz.",
+        preview: {
+          src: "/gallery/services/altera-home.webp",
+          width: 1600,
+          height: 800,
+          alt: "Página inicial do site demonstrativo da Altera Engenharia.",
+        },
       },
       {
+        id: "atuacao",
         title: "Áreas de atuação",
         description: "Serviços e especialidades organizados com clareza.",
+        preview: {
+          src: "/gallery/services/altera-services.webp",
+          width: 1600,
+          height: 800,
+          alt: "Página de áreas de atuação do site demonstrativo da Altera Engenharia.",
+        },
       },
       {
+        id: "historia",
         title: "História e valores",
         description: "O que orienta a trajetória da organização.",
+        preview: {
+          src: "/gallery/services/altera-about.webp",
+          width: 1600,
+          height: 800,
+          alt: "Página sobre a história e os valores da Altera Engenharia no site demonstrativo.",
+        },
       },
       {
+        id: "contato",
         title: "Canais de contato",
         description: "Formas diretas de iniciar uma conversa.",
+        preview: {
+          src: "/gallery/services/altera-contact.webp",
+          width: 1600,
+          height: 800,
+          alt: "Página de contato do site demonstrativo da Altera Engenharia.",
+        },
       },
     ],
   },

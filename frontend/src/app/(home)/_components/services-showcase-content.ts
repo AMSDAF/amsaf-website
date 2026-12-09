@@ -79,15 +79,15 @@ export const servicesShowcaseContent: {
       id: "institutional",
       name: "Site Institucional",
       href: "/institucionais",
-      demoUrl: "/gallery/services/altera-engenharia.webp", // Temporary overlay review.
+      demoUrl: "/gallery/services/altera-home.webp", // Local image overlay; external URL pending.
       headline: "Fortaleça a identidade da sua empresa.",
       headlineAccent: "identidade",
       description:
         "Um Site Institucional reúne a história, os valores e a atuação da sua empresa em um ambiente que representa sua identidade, fortalece sua credibilidade e aproxima sua organização de clientes e parceiros.",
       preview: {
-        src: "/gallery/services/altera-engenharia.webp",
-        width: 1774,
-        height: 887,
+        src: "/gallery/services/altera-home.webp",
+        width: 1600,
+        height: 800,
         alt: "Exemplo ilustrativo de Site Institucional da Altera Engenharia, com apresentação da empresa, áreas de atuação e valores.",
       },
     },
