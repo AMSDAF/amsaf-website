@@ -133,8 +133,7 @@
 .service-editorial-sectionBody {
   min-width: 0;
 }
-.service-editorial-rows,
-.service-editorial-questions {
+.service-editorial-rows {
   border-top: 1px solid var(--color-rule);
 }
 .service-editorial-audienceRow {
@@ -169,7 +168,6 @@
 .service-editorial-demoFeatures p,
 .service-editorial-scopeBlock p,
 .service-editorial-investmentDescription,
-.service-editorial-questions dd,
 .service-editorial-closingCopy p {
   color: var(--color-content-muted);
 }
@@ -581,18 +579,79 @@
     align-self: center;
   }
 }
-.service-editorial-questions > div {
-  padding-block: 1.5rem;
+.service-editorial-faq > .service-editorial-split {
+  display: block;
+}
+.service-editorial-faq .service-editorial-heading {
+  max-width: none;
+  text-align: center;
+}
+.service-editorial-faq .service-editorial-heading span {
+  color: var(--color-accent);
+}
+.service-editorial-faq .service-editorial-description {
+  max-width: 65ch;
+  margin: 1rem auto 0;
+  text-align: center;
+}
+.service-editorial-faqList {
+  max-width: 62.5rem;
+  margin: 2rem auto 0;
+  border-top: 1px solid var(--color-rule);
+}
+.service-editorial-faqItem {
   border-bottom: 1px solid var(--color-rule);
 }
-.service-editorial-questions dt {
+.service-editorial-page .service-editorial-faqQuestion {
+  font-family: var(--font-sans);
   font-weight: 600;
   font-size: var(--text-lede);
   line-height: 1.4;
+  letter-spacing: normal;
 }
-.service-editorial-questions dd {
-  margin-top: 0.75rem;
-  max-width: 65ch;
+.service-editorial-faqQuestion button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  width: 100%;
+  min-height: 4rem;
+  padding-block: 1.25rem;
+  text-align: left;
+  cursor: pointer;
+}
+.service-editorial-faqQuestion button[aria-expanded="true"] {
+  color: var(--color-accent-text);
+}
+.service-editorial-faqQuestion svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+}
+.service-editorial-faqPanel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+.service-editorial-faqPanel[data-expanded="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+.service-editorial-faqPanelInner {
+  min-height: 0;
+  overflow: hidden;
+}
+.service-editorial-faqPanelInner p {
+  max-width: 75ch;
+  padding-bottom: 1.5rem;
+  color: var(--color-content-muted);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .service-editorial-faqPanel {
+    transition:
+      grid-template-rows 280ms cubic-bezier(0.38, 0, 0.28, 1),
+      opacity 280ms ease;
+  }
 }
 .service-editorial-closingTitle {
   max-width: 16ch;

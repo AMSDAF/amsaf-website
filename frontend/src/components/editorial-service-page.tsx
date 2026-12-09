@@ -8,6 +8,7 @@ import { ScopeMotion } from "@/components/scope-motion";
 import { InvestmentMotion } from "@/components/investment-motion";
 import { BenefitsMotion } from "@/components/benefits-motion";
 import { ServiceDemonstration } from "@/components/service-demonstration";
+import { ServiceFaq } from "@/components/service-faq";
 import type { EditorialServicePageProps } from "@/config/service-editorial";
 import { serviceProposalNote, services } from "@/config/services";
 import { formatBrl } from "@/lib/format-brl";
@@ -285,17 +286,15 @@ export function EditorialServicePage({
 
       <EditorialSection
         id="duvidas"
-        title="Perguntas frequentes."
+        className="service-editorial-faq"
+        title={
+          <>
+            Perguntas <span>frequentes.</span>
+          </>
+        }
         introduction="Esclareça as principais dúvidas antes de conversar sobre seu projeto."
       >
-        <dl className="service-editorial-questions">
-          {editorial.questions.map((item) => (
-            <div key={item.title}>
-              <dt>{item.title}</dt>
-              <dd>{item.description}</dd>
-            </div>
-          ))}
-        </dl>
+        <ServiceFaq questions={editorial.questions} />
       </EditorialSection>
 
       <section

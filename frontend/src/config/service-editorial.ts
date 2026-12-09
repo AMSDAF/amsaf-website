@@ -180,7 +180,7 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
     {
       title: "Meu site poderá aparecer no Google?",
       description:
-        "O escopo base inclui otimização básica para mecanismos de busca. Isso prepara as páginas para serem encontradas, sem garantir posições nos resultados.",
+        "O escopo base inclui otimização básica para mecanismos de busca, como o Google e outros buscadores. Isso prepara as páginas para serem encontradas, sem garantir posições nos resultados.",
     },
     {
       title: "Posso adicionar novas páginas e funcionalidades futuramente?",
