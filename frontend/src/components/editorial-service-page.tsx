@@ -302,10 +302,10 @@ export function EditorialServicePage({
       </EditorialSection>
 
       <section
-        className="service-editorial-section"
+        className="service-editorial-section service-editorial-closing"
         aria-labelledby="service-contact-title"
       >
-        <div className={`site-container service-editorial-equalSplit`}>
+        <div className="site-container">
           <h2
             id="service-contact-title"
             className="service-editorial-closingTitle"

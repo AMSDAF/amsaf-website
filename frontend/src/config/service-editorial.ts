@@ -203,6 +203,6 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
         "A conversa começa pelo WhatsApp. A proposta personalizada define escopo, prazo e valor final. O pagamento prevê 50% de entrada, com o saldo e possíveis parcelas negociados na proposta.",
     },
   ],
-  closingTitle: "Vamos construir a presença digital da sua",
-  closingAccent: "empresa?",
+  closingTitle: "Vamos construir a presença digital da",
+  closingAccent: "sua empresa?",
 };
