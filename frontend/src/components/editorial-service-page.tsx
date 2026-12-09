@@ -185,25 +185,32 @@ export function EditorialServicePage({
 
       <EditorialSection
         id="escopo"
-        title={editorial.scopeTitle}
+        className="service-editorial-scope"
+        title={
+          <>
+            {editorial.scopeTitle} <span>{editorial.scopeTitleAccent}</span>
+          </>
+        }
         introduction={service.summary}
       >
-        <div className="service-editorial-scopeBlock">
-          <h3>O que está incluído</h3>
-          <ul className="service-editorial-scopeList" role="list">
-            {service.baseScope.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
-          {service.scopeNote && <p>{service.scopeNote}</p>}
-        </div>
-        <div className="service-editorial-scopeBlock">
-          <h3>Além do essencial</h3>
-          <p>{serviceProposalNote}</p>
-          <p>
-            Novas páginas, funcionalidades e reformulações são avaliadas e
-            orçadas separadamente.
-          </p>
+        <div className="service-editorial-scopeColumns">
+          <div className="service-editorial-scopeBlock">
+            <h3>O que está incluído</h3>
+            <ul className="service-editorial-scopeList" role="list">
+              {service.baseScope.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            {service.scopeNote && <p>{service.scopeNote}</p>}
+          </div>
+          <div className="service-editorial-scopeBlock">
+            <h3>Além do essencial</h3>
+            <p>{serviceProposalNote}</p>
+            <p>
+              Novas páginas, funcionalidades e reformulações são avaliadas e
+              orçadas separadamente.
+            </p>
+          </div>
         </div>
         <p className="service-editorial-scopeConclusion">
           A estrutura do seu site é definida de acordo com o que sua empresa

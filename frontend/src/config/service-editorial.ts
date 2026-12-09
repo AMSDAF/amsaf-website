@@ -40,6 +40,7 @@ export interface ServiceEditorialContent {
   benefit: EditorialItem;
   demonstration: ServiceDemonstrationContent;
   scopeTitle: string;
+  scopeTitleAccent: string;
   investmentTitle: string;
   questions: readonly EditorialItem[];
   closingTitle: string;
@@ -144,7 +145,8 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
       },
     ],
   },
-  scopeTitle: "Uma estrutura que acompanha as necessidades da sua empresa.",
+  scopeTitle: "Uma estrutura que acompanha",
+  scopeTitleAccent: "as necessidades da sua empresa.",
   investmentTitle: "Um investimento na presença digital da sua empresa.",
   questions: [
     {
