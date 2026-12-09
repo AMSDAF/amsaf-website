@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { ActionLink } from "@/components/action-link";
 import { ServiceHeroMotion } from "@/components/service-hero-motion";
+import { IdentificationMotion } from "@/components/identification-motion";
 import type { EditorialServicePageProps } from "@/config/service-editorial";
 import {
   serviceMaintenanceNote,
@@ -16,18 +17,25 @@ function EditorialSection({
   id,
   title,
   introduction,
+  className,
+  motion = false,
   children,
 }: {
   id: string;
-  title: string;
+  title: ReactNode;
   introduction?: string;
+  className?: string;
+  motion?: boolean;
   children: ReactNode;
 }) {
+  const Section = motion ? IdentificationMotion : "section";
   return (
-    <section
+    <Section
       id={id}
       aria-labelledby={`${id}-title`}
-      className="service-editorial-section"
+      className={["service-editorial-section", className]
+        .filter(Boolean)
+        .join(" ")}
     >
       <div className={`site-container service-editorial-split`}>
         <div>
@@ -40,7 +48,7 @@ function EditorialSection({
         </div>
         <div className="service-editorial-sectionBody">{children}</div>
       </div>
-    </section>
+    </Section>
   );
 }
 
@@ -94,12 +102,25 @@ export function EditorialServicePage({
 
       <EditorialSection
         id="para-quem"
-        title={editorial.audienceTitle}
-        introduction={service.audience}
+        motion
+        className="service-editorial-identification"
+        title={
+          <>
+            {editorial.audienceTitle}{" "}
+            <span>{editorial.audienceTitleAccent}</span>
+          </>
+        }
+        introduction={editorial.audienceIntroduction}
       >
         <ul className="service-editorial-rows" role="list">
-          {editorial.audience.map((item) => (
+          {editorial.audience.map((item, index) => (
             <li key={item.title} className="service-editorial-audienceRow">
+              <span
+                className="service-editorial-audienceNumber"
+                aria-hidden="true"
+              >
+                {String(index + 1).padStart(2, "0")}
+              </span>
               <h3>{item.title}</h3>
               <p>{item.description}</p>
             </li>

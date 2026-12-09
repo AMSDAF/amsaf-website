@@ -11,6 +11,8 @@ export interface ServiceEditorialContent {
   headlineAccent: string;
   introduction: string;
   audienceTitle: string;
+  audienceTitleAccent: string;
+  audienceIntroduction: string;
   audience: readonly EditorialItem[];
   benefitsTitle: string;
   benefitsAccent: string;
@@ -41,7 +43,10 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
   headlineAccent: "espaço próprio.",
   introduction:
     "Um Site Institucional reúne a história, os valores e a atuação da sua empresa em um ambiente que representa sua identidade, fortalece sua credibilidade e aproxima sua organização de clientes e parceiros.",
-  audienceTitle: "Quando um site institucional faz sentido para sua empresa?",
+  audienceTitle: "Quando um site institucional faz sentido para",
+  audienceTitleAccent: "sua empresa?",
+  audienceIntroduction:
+    "Cada empresa possui suas próprias necessidades de comunicação. Um site institucional pode ser a solução ideal quando você deseja:",
   audience: [
     {
       title: "Apresentar sua empresa profissionalmente.",

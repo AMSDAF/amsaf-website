@@ -403,3 +403,21 @@ AMSAF-040 and 040-A/B/C/D are Done. [Final report](AMSAF-040-FINAL-QA.md) distin
 The owner authorized a local commit of the institutional Hero before refining the Identification section. This checkpoint records the current Editorial page foundation, centered Hero, breadcrumb/service tag, shared responsive navbar scroll surface, finite 1.2s entrance and desktop-only stationary 16s light. It uses the existing versioned `/institucionais` route so the independent `/servicos/*` migration can remain uncommitted. The working tree retains that migration and the new public URL.
 
 Reused approved fonts, colors, ActionLink, shell, commercial terms and local illustration. Existing essential checks passed for TypeScript, scoped ESLint, formatting, desktop/mobile rendering, reduced motion, no-JS readability, scroll interruption and ambient pause/resume. The isolated staged tree passed route generation, TypeScript, scoped ESLint and formatting checks. Identification refinements have not started; no backlog update, push or publication is authorized.
+
+### 2026-12-09 — Institutional Identification section refinement
+
+After the owner-authorized Hero checkpoint `0694b55`, refined only the Identification section: approved introductory copy, blue “sua empresa?” emphasis, subtle mono 01–04 markers and slightly tighter row padding (28px desktop, 24px below desktop). The left introduction centers vertically against the right column at desktop; tablet/mobile retain heading, introduction and numbered items in DOM reading order. Added typed presentation fields without changing the commercial catalog. No new decoration, light or motion; Hero and other section content/styles remain unchanged.
+
+Formatting and essential Edge checks at 1365/820/390px verified exact copy/markers, equal column centers on desktop, sequential layout below desktop, left-aligned headings, no section animations or horizontal overflow. The refinement remains uncommitted and separate from the Hero checkpoint; the route migration remains uncommitted. No backlog update or push.
+
+### 2026-12-09 — Identification scroll entrance
+
+Implemented the owner-requested section-only motion through IdentificationMotion, retaining server-rendered content, approved typography/spacing and the tablet heading width refinement. Reused AMSAF's entrance easing and native WAAPI/IntersectionObserver. Desktop coordinates a 900ms heading mask, delayed paragraph and 800ms numbered rows staggered by 160ms, with the existing horizontal rules. Below 1024px, the introduction and each row trigger independently on viewport entry; rows use opacity/travel and the observer watches an unmasked introductory block. This resolves an initial local test where observing masked targets prevented mobile/tablet entry.
+
+Effects preserve flow geometry, run once and clear their temporary styles after completion. Reduced motion, width changes, focus, hash navigation and hidden-page interruptions settle immediately; disabled JavaScript retains complete content. No light, loop, hover, dependency, other-section change, backlog update or commit.
+
+Essential Edge checks at 1365/820/390px passed: desktop sequence, viewport-based row gating, finite completion/no replay, identical section/row offset geometry throughout playback, reduced preference switching, no-JS readability and no overflow/runtime errors. Temporary normal/reduced playback stages and tablet/mobile captures received an independent motion review with no material fix. TypeScript, scoped ESLint and formatting passed. Cross-browser, physical-device and frame-rate performance remain unverified; final owner visual approval remains separate.
+
+### 2026-12-09 - Identification visual approval and commit
+
+The owner confirmed visual approval across all devices and authorized the local Identification commit. Scope includes the approved copy/accent, 01-04 markers, compact spacing, desktop alignment, tablet heading width, removed Hero divider and finite responsive scroll entrances. Existing TypeScript, scoped ESLint, formatting and essential motion checks passed; no application source changed after that validation. The independent route migration, prior Hero documentation changes and other working-tree changes remain outside this commit. No backlog update, push or publication is authorized.
