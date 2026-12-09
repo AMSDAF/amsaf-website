@@ -14,6 +14,14 @@ The current application uses Next.js App Router/Turbopack, React/React DOM, stri
 
 The approved external URL is `https://altera.amsaf.com.br/`, configured in both institutional Editorial content and the homepage Services showcase. Existing anchors open a new tab with `rel="noopener noreferrer"`; hover and entrance behavior are unchanged. Custom-domain DNS activation is pending. Domain reachability is an external activation condition, not an implementation acceptance gate; do not substitute a temporary pages.dev URL.
 
+## Institutional investment
+
+`InvestmentMotion` wraps the shared Editorial section while leaving its content server-rendered. Investment copy belongs to `config/service-editorial.ts`; the complete formatted price still comes from the service catalog. The approved static checkpoint is `9840f89`. The presentation has no pricing card or maintenance offer; its blue WhatsApp CTA retains white text/icon and the established accent-primary contrast treatment.
+
+One finite native WAAPI sequence reveals the masked heading and blue emphasis, introduction, upper rule, label, whole price, supporting description, intermediate rule, proposal, CTA and lower rule. Desktop uses coordinated timing; below 1024px, independent viewport groups preserve reading order through predecessor start times. Transform-only decorative rules retain transparent layout borders. Reduced motion, focus, width changes, fragment navigation and hidden-document interruptions settle effects to readable defaults; observers/listeners are cleaned up. No counting, autoplay or continuous effect is introduced.
+
+The static ambient field is anchored to the price's content-sized paragraph, centered behind the value rather than the full investment column. A bounded radial gradient uses the existing blue at 20% center and 8% intermediate opacity, reaching transparency at 90% before the layer edges. It remains stationary, including under reduced motion. No other section or global motion token changes.
+
 ## Approved public routes
 
 | Route                        | Responsibility                                                       |

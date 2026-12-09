@@ -5,6 +5,7 @@ import { ServiceHeroMotion } from "@/components/service-hero-motion";
 import { IdentificationMotion } from "@/components/identification-motion";
 import { DemonstrationMotion } from "@/components/demonstration-motion";
 import { ScopeMotion } from "@/components/scope-motion";
+import { InvestmentMotion } from "@/components/investment-motion";
 import { BenefitsMotion } from "@/components/benefits-motion";
 import { ServiceDemonstration } from "@/components/service-demonstration";
 import type { EditorialServicePageProps } from "@/config/service-editorial";
@@ -24,15 +25,17 @@ function EditorialSection({
   title: ReactNode;
   introduction?: string;
   className?: string;
-  motion?: boolean | "scope";
+  motion?: boolean | "scope" | "investment";
   children: ReactNode;
 }) {
   const Section =
-    motion === "scope"
-      ? ScopeMotion
-      : motion
-        ? IdentificationMotion
-        : "section";
+    motion === "investment"
+      ? InvestmentMotion
+      : motion === "scope"
+        ? ScopeMotion
+        : motion
+          ? IdentificationMotion
+          : "section";
   return (
     <Section
       id={id}
@@ -235,6 +238,7 @@ export function EditorialServicePage({
 
       <EditorialSection
         id="investimento"
+        motion="investment"
         className="service-editorial-investment"
         title={
           <>
@@ -245,22 +249,36 @@ export function EditorialServicePage({
         introduction={editorial.investment.introduction}
       >
         <div className="service-editorial-investmentPresentation">
-          <p className="service-editorial-priceLabel">
-            {editorial.investment.label}
-          </p>
-          <p className="service-editorial-price">
-            {formatBrl(service.startingPriceInCentavos)}
-          </p>
-          <p className="service-editorial-investmentDescription">
-            {editorial.investment.description}
-          </p>
+          <span
+            className="service-editorial-investmentRule service-editorial-investmentRuleUpper"
+            aria-hidden="true"
+          />
+          <div className="service-editorial-investmentValue">
+            <p className="service-editorial-priceLabel">
+              {editorial.investment.label}
+            </p>
+            <p className="service-editorial-price">
+              {formatBrl(service.startingPriceInCentavos)}
+            </p>
+            <p className="service-editorial-investmentDescription">
+              {editorial.investment.description}
+            </p>
+          </div>
           <div className="service-editorial-priceNote">
+            <span
+              className="service-editorial-investmentRule service-editorial-investmentRuleMiddle"
+              aria-hidden="true"
+            />
             <p>{editorial.investment.proposalNote}</p>
           </div>
           <ActionLink
             href={service.contact.href}
             label={editorial.investment.ctaLabel}
             variant="contact"
+          />
+          <span
+            className="service-editorial-investmentRule service-editorial-investmentRuleLower"
+            aria-hidden="true"
           />
         </div>
       </EditorialSection>

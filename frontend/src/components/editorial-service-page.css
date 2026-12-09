@@ -505,14 +505,48 @@
   color: var(--color-accent);
 }
 .service-editorial-investmentPresentation {
+  position: relative;
   padding-block: 1.5rem;
-  border-block: 1px solid var(--color-rule);
+  border-block: 1px solid transparent;
+}
+.service-editorial-investmentRule {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--color-rule);
+  transform-origin: left center;
+  pointer-events: none;
+}
+.service-editorial-investmentRuleUpper,
+.service-editorial-investmentRuleMiddle {
+  top: -1px;
+}
+.service-editorial-investmentRuleLower {
+  bottom: -1px;
+}
+.service-editorial-price::before {
+  content: "";
+  position: absolute;
+  inset: -3rem -0.75rem;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 50% 50% at 50% 50%,
+    color-mix(in srgb, var(--color-accent) 20%, transparent) 0%,
+    color-mix(in srgb, var(--color-accent) 8%, transparent) 45%,
+    transparent 90%
+  );
 }
 .service-editorial-priceLabel {
   color: var(--color-accent-text);
   font-size: var(--text-body-sm);
 }
 .service-editorial-price {
+  position: relative;
+  isolation: isolate;
+  width: fit-content;
+  max-width: 100%;
   margin-block: 0.5rem 1rem;
   color: var(--color-content);
   font-family: var(--font-display);
@@ -523,9 +557,10 @@
   font-variant-numeric: proportional-nums;
 }
 .service-editorial-priceNote {
+  position: relative;
   margin-block: 1.5rem;
   padding-top: 1.5rem;
-  border-top: 1px solid var(--color-rule);
+  border-top: 1px solid transparent;
   color: var(--color-content-muted);
   font-size: var(--text-body-sm);
 }
