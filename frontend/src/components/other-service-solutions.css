@@ -13,10 +13,21 @@
 }
 .service-solutions-list {
   margin-top: 2rem;
-  border-top: 1px solid var(--color-rule);
+  border-top: 1px solid transparent;
 }
 .service-solutions-list > li {
+  position: relative;
   border-bottom: 1px solid var(--color-rule);
+}
+.service-solutions-list > li:first-child::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--color-rule);
+  pointer-events: none;
 }
 .service-solutions-row {
   display: grid;

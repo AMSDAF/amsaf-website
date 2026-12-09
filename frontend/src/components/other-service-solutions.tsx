@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { RelatedSolutionsMotion } from "@/components/related-solutions-motion";
 import { servicesShowcaseContent } from "@/config/service-showcase";
 import type { ServiceRoute } from "@/config/services";
 import "./other-service-solutions.css";
@@ -13,7 +14,7 @@ export function OtherServiceSolutions({
     ({ href }) => href !== currentRoute,
   );
   return (
-    <section
+    <RelatedSolutionsMotion
       className="service-editorial-section service-solutions"
       aria-labelledby="other-services-title"
     >
@@ -80,6 +81,6 @@ export function OtherServiceSolutions({
           </Link>
         </div>
       </div>
-    </section>
+    </RelatedSolutionsMotion>
   );
 }
