@@ -53,8 +53,8 @@ describe("Shared service Editorial configuration", () => {
         showcase.preview,
       );
       expect(editorial.contentGaps?.length).toBeGreaterThan(0);
-      // Landing Pages now has its own approved search and contracting copy.
-      if (route !== servicePaths.landingPages) {
+      // Commercial Websites still awaits its service-specific FAQ review.
+      if (route === servicePaths.commercialWebsites) {
         expect(
           editorial.questions.some(
             ({ title }) =>

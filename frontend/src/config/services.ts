@@ -43,14 +43,19 @@ export const landingPagesService: ServiceContent = {
 export const portfoliosService: ServiceContent = {
   route: servicePaths.portfolios,
   label: "Portfólios",
-  summary: "Um site para mostrar seus trabalhos e receber contatos.",
+  summary:
+    "Um espaço próprio para organizar seus trabalhos, apresentar sua trajetória e facilitar o contato.",
   audience:
     "Fotógrafos, designers, artistas, arquitetos e outros profissionais que precisam apresentar seus trabalhos.",
   baseScope: [
     "Galeria responsiva de trabalhos",
     "Página sobre o profissional",
     "Informações de contato e links para redes sociais",
+    "Configuração do domínio e publicação.",
+    "Otimização básica para mecanismos de busca.",
   ],
+  scopeNote:
+    "Registro e renovação do domínio e custos recorrentes de hospedagem não estão incluídos no preço de desenvolvimento.",
   startingPriceInCentavos: 109000,
   monthlyMaintenanceInCentavos: 7990,
   contact: commercialContact,

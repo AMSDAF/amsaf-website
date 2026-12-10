@@ -1,5 +1,4 @@
 import {
-  portfoliosService,
   commercialWebsitesService,
   institutionalWebsitesService,
   serviceProposalNote,
@@ -493,7 +492,169 @@ export const landingPagesEditorial: ServiceEditorialContent = {
   },
   contentGaps: [],
 };
-export const portfoliosEditorial = fromApprovedCatalog(portfoliosService);
+export const portfoliosEditorial: ServiceEditorialContent = {
+  headline: "Deixe seu trabalho",
+  headlineAccent: "falar por você.",
+  introduction:
+    "Um Portfólio digital reúne seus projetos, apresenta sua trajetória e valoriza o que torna seu trabalho único, ajudando potenciais clientes a conhecer sua atuação e iniciar uma conversa.",
+  audienceTitle: "Quando um Portfólio faz sentido",
+  audienceTitleAccent: "para o seu trabalho?",
+  audienceIntroduction:
+    "Cada profissional tem uma maneira própria de criar e apresentar seu trabalho. Um Portfólio digital pode ser a solução ideal quando você deseja:",
+  audience: [
+    {
+      title: "Reunir seus melhores trabalhos.",
+      description:
+        "Organizar uma seleção de projetos em um único endereço, facilitando o acesso de quem deseja conhecer sua produção.",
+    },
+    {
+      title: "Valorizar sua identidade profissional.",
+      description:
+        "Apresentar seus trabalhos de uma forma coerente com sua linguagem, sua especialidade e o público que você deseja alcançar.",
+    },
+    {
+      title: "Apresentar quem está por trás dos projetos.",
+      description:
+        "Compartilhar sua trajetória e sua forma de trabalhar, oferecendo contexto para além das imagens.",
+    },
+    {
+      title: "Facilitar novas conversas.",
+      description:
+        "Disponibilizar informações de contato e links para suas redes sociais junto à apresentação dos seus trabalhos.",
+    },
+  ],
+  benefitsTitle: "Mais do que mostrar projetos,",
+  benefitsAccent: "revelar sua forma de trabalhar.",
+  benefitsIntroduction:
+    "A escolha dos trabalhos e a maneira como eles são apresentados ajudam a comunicar seu olhar, suas habilidades e suas áreas de atuação. Um Portfólio digital organiza essa apresentação para que potenciais clientes possam avaliar a afinidade entre o que procuram e o que você desenvolve.",
+  benefit: {
+    title: "Seu trabalho disponível para ser descoberto.",
+    description:
+      "Seu Portfólio permanece como um ponto de referência para sua apresentação profissional. Um endereço que você pode compartilhar em propostas, redes sociais e conversas, permitindo que outras pessoas conheçam seus projetos no momento mais conveniente para elas.",
+  },
+  demonstration: {
+    title: "Conheça um Portfólio",
+    titleAccent: "na prática.",
+    description:
+      "Criamos Helena Duarte, uma fotógrafa fictícia de arquitetura, para demonstrar como um Portfólio pode transformar uma seleção de trabalhos em uma experiência que comunica identidade, competência e personalidade.",
+    options: [
+      {
+        id: "selecao-trabalhos",
+        title: "Seleção de trabalhos",
+        description:
+          "Uma visão inicial da produção e da linguagem visual da profissional.",
+        preview: {
+          src: "/gallery/services/helena-duarte.webp",
+          width: 1774,
+          height: 887,
+          alt: "Exemplo ilustrativo de Portfólio de Helena Duarte, com uma galeria de fotografia de arquitetura.",
+        },
+      },
+    ],
+    pendingOptions: [
+      {
+        id: "apresentacao-projeto",
+        title: "Apresentação de um projeto",
+        description:
+          "Imagens e contexto para conhecer um trabalho com mais profundidade.",
+      },
+      {
+        id: "trajetoria-profissional",
+        title: "Trajetória profissional",
+        description: "A apresentação de quem está por trás das imagens.",
+      },
+      {
+        id: "canais-contato",
+        title: "Canais de contato",
+        description:
+          "Caminhos para iniciar uma conversa e acompanhar outros trabalhos.",
+      },
+    ],
+  },
+  scopeTitle: "Uma estrutura para apresentar",
+  scopeTitleAccent: "o que você faz de melhor.",
+  scopeConclusion: {
+    text: "A estrutura do seu Portfólio considera os trabalhos que você deseja destacar e",
+    accent: "a identidade que deseja comunicar.",
+  },
+  investment: {
+    title: "Um investimento na apresentação",
+    titleAccent: "do seu trabalho.",
+    introduction:
+      "Cada projeto considera sua área de atuação, os trabalhos selecionados e a maneira como você deseja se apresentar.",
+    label: "Investimento base",
+    description:
+      "Desenvolvimento de um Portfólio digital com o escopo base apresentado.",
+    proposalNote:
+      "O valor final é definido em uma proposta personalizada, considerando o escopo e as particularidades do projeto.",
+    ctaLabel: "Solicitar proposta personalizada",
+  },
+  questions: [
+    {
+      title: "Para quais profissionais um Portfólio é indicado?",
+      description:
+        "Fotógrafos, designers, artistas, arquitetos e outros profissionais que precisam apresentar seus trabalhos. A organização do Portfólio considera a área de atuação e o material selecionado para o projeto.",
+    },
+    {
+      title: "Qual é a diferença entre um Portfólio e um site institucional?",
+      description:
+        "O Portfólio coloca os trabalhos e a identidade profissional no centro da apresentação. Um site institucional apresenta uma empresa de forma mais ampla, com informações sobre sua atuação, serviços e canais de contato.",
+    },
+    {
+      title: "Preciso apresentar todos os meus trabalhos?",
+      description:
+        "Não. Uma seleção pode ajudar a destacar os projetos mais relevantes para o tipo de trabalho que você deseja apresentar. A quantidade e a organização do material são definidas na proposta.",
+    },
+    {
+      title: "O Portfólio funcionará em celulares e tablets?",
+      description:
+        "Sim. O escopo base inclui uma galeria responsiva, adaptada para apresentar seus trabalhos em celulares, tablets e computadores.",
+    },
+    {
+      title: "Poderei adicionar novos trabalhos depois?",
+      description:
+        "Sim. Seu Portfólio pode acompanhar a evolução do seu trabalho. As formas de atualização são definidas de acordo com suas necessidades, podendo incluir atualizações pontuais ou uma solução personalizada de gerenciamento de conteúdo.",
+    },
+    {
+      title: "Meu Portfólio poderá aparecer no Google?",
+      description:
+        "Sim. O Portfólio é desenvolvido com fundamentos técnicos de otimização para mecanismos de busca, facilitando a descoberta do seu trabalho pelo Google e outros buscadores. O posicionamento depende de diversos fatores e não pode ser garantido.",
+    },
+    {
+      title: "Posso ter uma página para cada projeto?",
+      description:
+        "Sim, essa possibilidade pode ser avaliada na proposta. O escopo base inclui a galeria de trabalhos, a página sobre o profissional e as informações de contato. Páginas individuais de projetos têm suas entregas e valores definidos separadamente.",
+    },
+    {
+      title: "Preciso contratar a manutenção mensal?",
+      description:
+        "Não. A manutenção é opcional e cobre hospedagem, monitoramento e suporte técnico conforme combinado. Você também pode gerenciar sua própria hospedagem.",
+    },
+    {
+      title: "Qual é o prazo de desenvolvimento?",
+      description:
+        "O prazo é definido na proposta, conforme a organização dos trabalhos, o conteúdo e as necessidades do projeto.",
+    },
+    {
+      title: "Como funciona a contratação e o pagamento?",
+      description:
+        "A conversa começa pelo WhatsApp. A proposta personalizada define escopo, prazo e valor final. O pagamento prevê 50% de entrada, com o saldo e possíveis parcelas negociados na proposta.",
+    },
+  ],
+  closingTitle: "Vamos criar um espaço",
+  closingAccent: "à altura do seu trabalho?",
+  closingDescription:
+    "Conte sobre sua atuação, os projetos que deseja apresentar e o público com quem quer se conectar. Essa conversa ajuda a definir o Portfólio adequado ao seu momento profissional.",
+  seo: {
+    title: "Portfólios para profissionais e projetos criativos | AMSAF",
+    description:
+      "Apresente seus trabalhos em um Portfólio digital com galeria responsiva, trajetória profissional e contato. Projetos a partir de R$ 1.090,00.",
+  },
+  contentGaps: [
+    "Helena Duarte screenshots for project presentation, professional background and contact channels.",
+    "Final Helena Duarte demonstration website URL.",
+  ],
+};
 export const commercialWebsitesEditorial = fromApprovedCatalog(
   commercialWebsitesService,
 );
