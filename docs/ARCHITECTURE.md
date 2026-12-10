@@ -12,7 +12,7 @@ The approved Institutional Websites page is the visual and behavioral reference 
 
 `config/service-editorial.ts` owns a typed per-route registry for editorial content, FAQs, independent preview options, optional demonstration URL and SEO overrides. `config/services.ts` remains the source of approved prices, scope and WhatsApp destinations. `buildServiceMetadata` accepts independent title/description overrides without changing indexing gates. No new dependency or parallel page implementation is introduced.
 
-Portfolios and Commercial Websites still reuse catalog/homepage wording and one existing preview each, with external demonstration URLs unset. Their dedicated editorial copy, additional previews, demonstration URLs and service-specific FAQ review remain content gaps. Landing Pages now has owner-approved service-specific content and its completed Sonora integration, described below. Structural migration alone does not constitute editorial approval.
+All four services now have their own approved editorial records, FAQ entries and SEO metadata. Institutional Websites, Landing Pages and Portfolios have four final demonstration previews and approved external URLs. Commercial Websites retains one existing Grão & Afeto preview; three additional screenshots and its final demonstration URL remain pending. Structural migration alone does not constitute editorial approval.
 
 The shared entrance profile follows the homepage: 1100ms heading, 900ms accent, 800ms copy, 900ms items, 160ms stagger and `cubic-bezier(0.38, 0, 0.28, 1)`. This supersedes historical compact timing notes below; interaction and ambient-cycle timings remain independent. The Institutional page retains its approved markup, content, geometry, styles and behavior.
 
@@ -23,6 +23,14 @@ The owner approved the complete nine-section Landing Pages content and Sonora in
 The four Sonora previews reuse `ServiceDemonstration` and the Altera integration pattern without changing shared markup, CSS, motion or interactions. Native controls map product presentation to `sonora-home.webp`, interactive experience to `sonora-noise.webp`, benefits/differentiators to `sonora-battery.webp`, and conversion journey to `sonora-conversion.webp`. All files are 1600x800 WebP assets under `frontend/public/gallery/services/`. The homepage and dynamically related Landing Page thumbnails reuse the same home asset through `service-showcase.ts`.
 
 Both homepage and service demonstration anchors use the owner-provided production URL `https://sonora.amsaf.com.br`, opening a new tab with `rel="noopener noreferrer"`. The four options are active, the first is selected initially, and no Sonora screenshot or URL gap remains. Sonora is explicitly a fictional premium-audio brand; its demonstration features do not expand the contracted service scope. The shared 2:1 frame, finite image transition, entrance motion, ambient field, responsive order and reduced-motion handling are preserved.
+
+## Portfolio editorial content and Helena Duarte demonstration
+
+The Portfolio service uses its approved nine-section editorial record, ten FAQ entries and independent SEO metadata. Its approved R$ 1,090 starting price and payment conditions are preserved. The base scope includes the responsive work gallery, professional profile page, contact/social links, domain configuration/publication and basic search engine optimization. Domain registration/renewal and recurring hosting costs are excluded from development pricing. Optional content management or individual project pages require a separately defined proposal; the demonstration does not extend the base deliverables.
+
+The owner approved the completed Helena Duarte integration on 2026-12-10. Four independent 1600x800 WebP assets in `frontend/public/gallery/services/` map work selection to `helena-home.webp`, project presentation to `helena-project.webp`, professional background to `helena-about.webp`, and contact channels to `helena-contact.webp`. All four native selection controls are active with the first initially selected. No Helena screenshot or URL gaps remain.
+
+The homepage Services image and related-service thumbnails reuse `helena-home.webp` through shared showcase configuration. Homepage and service demonstration anchors use the owner-provided production URL `https://helena.amsaf.com.br`, opening a new tab with `rel="noopener noreferrer"`. The existing Altera/Sonora integration architecture, 2:1 reserved frame, image transition, motion, ambient field, responsive layout and reduced-motion handling are unchanged. Helena Duarte remains explicitly a fictional architecture photographer, separate from verified client work.
 
 ## Institutional demonstration
 

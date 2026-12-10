@@ -39,9 +39,7 @@ describe("Shared service Editorial configuration", () => {
 
   it("keeps unfinished demos on existing artwork without inheriting image-overlay URLs", () => {
     for (const { route } of services.filter(
-      ({ route }) =>
-        route !== servicePaths.institutionalWebsites &&
-        route !== servicePaths.landingPages,
+      ({ route }) => route === servicePaths.commercialWebsites,
     )) {
       const editorial = serviceEditorialByRoute[route];
       const showcase = servicesShowcaseContent.services.find(

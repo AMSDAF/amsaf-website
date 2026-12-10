@@ -48,15 +48,15 @@ export const servicesShowcaseContent: {
       id: "portfolio",
       name: "Portfólio",
       href: servicePaths.portfolios,
-      demoUrl: "/gallery/services/helena-duarte.webp", // Temporary overlay review.
+      demoUrl: "https://helena.amsaf.com.br",
       headline: "Deixe seu trabalho falar por você.",
       headlineAccent: "falar por você.",
       description:
         "Um Portfólio digital oferece um espaço próprio para apresentar seus projetos, experiências e diferenciais, permitindo que potenciais clientes conheçam a qualidade do seu trabalho antes mesmo de iniciar uma conversa.",
       preview: {
-        src: "/gallery/services/helena-duarte.webp",
-        width: 1774,
-        height: 887,
+        src: "/gallery/services/helena-home.webp",
+        width: 1600,
+        height: 800,
         alt: "Exemplo ilustrativo de Portfólio de Helena Duarte, com uma galeria de fotografia de arquitetura.",
       },
     },

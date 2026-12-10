@@ -436,6 +436,7 @@ export const portfoliosEditorial: ServiceEditorialContent = {
       "Seu Portfólio permanece como um ponto de referência para sua apresentação profissional. Um endereço que você pode compartilhar em propostas, redes sociais e conversas, permitindo que outras pessoas conheçam seus projetos no momento mais conveniente para elas.",
   },
   demonstration: {
+    url: "https://helena.amsaf.com.br",
     title: "Conheça um Portfólio",
     titleAccent: "na prática.",
     description:
@@ -447,30 +448,46 @@ export const portfoliosEditorial: ServiceEditorialContent = {
         description:
           "Uma visão inicial da produção e da linguagem visual da profissional.",
         preview: {
-          src: "/gallery/services/helena-duarte.webp",
-          width: 1774,
-          height: 887,
+          src: "/gallery/services/helena-home.webp",
+          width: 1600,
+          height: 800,
           alt: "Exemplo ilustrativo de Portfólio de Helena Duarte, com uma galeria de fotografia de arquitetura.",
         },
       },
-    ],
-    pendingOptions: [
       {
         id: "apresentacao-projeto",
         title: "Apresentação de um projeto",
         description:
           "Imagens e contexto para conhecer um trabalho com mais profundidade.",
+        preview: {
+          src: "/gallery/services/helena-project.webp",
+          width: 1600,
+          height: 800,
+          alt: "Apresentação de um projeto no Portfólio demonstrativo de Helena Duarte.",
+        },
       },
       {
         id: "trajetoria-profissional",
         title: "Trajetória profissional",
         description: "A apresentação de quem está por trás das imagens.",
+        preview: {
+          src: "/gallery/services/helena-about.webp",
+          width: 1600,
+          height: 800,
+          alt: "Página sobre a trajetória profissional da fotógrafa fictícia Helena Duarte.",
+        },
       },
       {
         id: "canais-contato",
         title: "Canais de contato",
         description:
           "Caminhos para iniciar uma conversa e acompanhar outros trabalhos.",
+        preview: {
+          src: "/gallery/services/helena-contact.webp",
+          width: 1600,
+          height: 800,
+          alt: "Canais de contato no Portfólio demonstrativo de Helena Duarte.",
+        },
       },
     ],
   },
@@ -553,10 +570,7 @@ export const portfoliosEditorial: ServiceEditorialContent = {
     description:
       "Apresente seus trabalhos em um Portfólio digital com galeria responsiva, trajetória profissional e contato. Projetos a partir de R$ 1.090,00.",
   },
-  contentGaps: [
-    "Helena Duarte screenshots for project presentation, professional background and contact channels.",
-    "Final Helena Duarte demonstration website URL.",
-  ],
+  contentGaps: [],
 };
 export const commercialWebsitesEditorial: ServiceEditorialContent = {
   headline: "Amplie suas",
