@@ -1,11 +1,4 @@
-import {
-  commercialWebsitesService,
-  institutionalWebsitesService,
-  serviceProposalNote,
-  type ServiceContent,
-  type ServiceRoute,
-} from "@/config/services";
-import { servicesShowcaseContent } from "@/config/service-showcase";
+import type { ServiceContent, ServiceRoute } from "@/config/services";
 import { servicePaths } from "@/config/service-routes";
 
 interface EditorialItem {
@@ -230,96 +223,6 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
   closingDescription:
     "Conte sobre sua empresa, seus objetivos e o que deseja construir. A conversa é o primeiro passo para definir a solução que representa seu negócio.",
 };
-
-function splitHeadline(text: string, accent: string) {
-  const index = text.indexOf(accent);
-  return {
-    text: text.slice(0, index).trim(),
-    accent,
-    suffix: text.slice(index + accent.length).trim() || undefined,
-  };
-}
-
-// Existing catalog/home copy is the migration baseline, not newly approved
-// service-specific editorial writing. Missing material is tracked explicitly.
-function fromApprovedCatalog(
-  service: ServiceContent,
-  overrides: Partial<ServiceEditorialContent> = {},
-): ServiceEditorialContent {
-  const showcase = servicesShowcaseContent.services.find(
-    ({ href }) => href === service.route,
-  );
-  if (!showcase) throw new Error(`Missing service showcase: ${service.route}`);
-  const headline = splitHeadline(showcase.headline, showcase.headlineAccent);
-  return {
-    headline: headline.text,
-    headlineAccent: headline.accent,
-    headlineSuffix: headline.suffix,
-    introduction: showcase.description,
-    audienceTitle: "Ideal para",
-    audienceTitleAccent: "",
-    audienceIntroduction: service.summary,
-    audience: [{ title: service.label, description: service.audience }],
-    benefitsTitle: headline.text,
-    benefitsAccent: headline.accent,
-    benefitsSuffix: headline.suffix,
-    benefitsIntroduction: showcase.description,
-    benefit: {
-      title: "Precisa de algo a mais?",
-      description: serviceProposalNote,
-    },
-    demonstration: {
-      title: showcase.name,
-      titleAccent: "na prática.",
-      description: showcase.preview.alt,
-      options: [
-        {
-          id: `${showcase.id}-preview`,
-          title: showcase.name,
-          description: service.summary,
-          preview: { ...showcase.preview },
-        },
-      ],
-      // The homepage's temporary image-overlay URL is not a demo website URL.
-    },
-    scopeTitle: "O que está no",
-    scopeTitleAccent: "escopo base",
-    scopeConclusion: {
-      text: "Uma proposta personalizada define as entregas e o valor final",
-      accent: "de acordo com o que você precisa.",
-    },
-    investment: {
-      title: "Investimento",
-      titleAccent: "base",
-      introduction: servicesShowcaseContent.introduction,
-      label: "A partir de",
-      description: service.summary,
-      proposalNote: serviceProposalNote,
-      ctaLabel: service.contact.label,
-    },
-    // Share only applicable, already approved answers. SEO scope and payment
-    // commitments require individual approval for these three services.
-    questions: institutionalServiceEditorial.questions
-      .filter(
-        ({ title }) =>
-          title !== "Meu site poderá aparecer no Google?" &&
-          title !== "Como funciona a contratação?",
-      )
-      .map((question) => ({ ...question })),
-    closingTitle: headline.text,
-    closingAccent: headline.accent,
-    closingSuffix: headline.suffix,
-    closingDescription: service.summary,
-    seo: { title: `${service.label} | AMSAF`, description: service.summary },
-    contentGaps: [
-      "Dedicated Identification and Benefits editorial content; existing catalog/home copy reused.",
-      "Additional approved demo options, independent screenshots and final demo website URL.",
-      "Service-specific FAQ review, including search scope and contracting terms.",
-      "Dedicated Scope, Investment and closing editorial copy; existing shared copy reused.",
-    ],
-    ...overrides,
-  };
-}
 
 export const landingPagesEditorial: ServiceEditorialContent = {
   headline: "Transforme interesse",
@@ -655,9 +558,186 @@ export const portfoliosEditorial: ServiceEditorialContent = {
     "Final Helena Duarte demonstration website URL.",
   ],
 };
-export const commercialWebsitesEditorial = fromApprovedCatalog(
-  commercialWebsitesService,
-);
+export const commercialWebsitesEditorial: ServiceEditorialContent = {
+  headline: "Amplie suas",
+  headlineAccent: "oportunidades",
+  headlineSuffix: "de negócio.",
+  introduction:
+    "Um Site Comercial reúne seus produtos, serviços e informações de atendimento em um endereço próprio, ajudando potenciais clientes a descobrir seu negócio, conhecer sua oferta e entrar em contato ou planejar uma visita.",
+  audienceTitle: "Quando um Site Comercial faz sentido",
+  audienceTitleAccent: "para o seu negócio?",
+  audienceIntroduction:
+    "Cada negócio tem sua própria rotina de atendimento. Um Site Comercial pode ser a solução ideal quando você deseja:",
+  audience: [
+    {
+      title: "Apresentar seus produtos e serviços.",
+      description:
+        "Organizar sua oferta em um catálogo ou cardápio digital, com categorias que facilitem a consulta.",
+    },
+    {
+      title: "Ajudar novos clientes a encontrar seu negócio.",
+      description:
+        "Reunir informações claras sobre o que você oferece, onde atende e como entrar em contato.",
+    },
+    {
+      title: "Facilitar contatos e visitas.",
+      description:
+        "Disponibilizar localização, horários de funcionamento e acesso ao WhatsApp para quem deseja tirar dúvidas, consultar um produto ou planejar uma visita.",
+    },
+    {
+      title: "Complementar suas redes sociais.",
+      description:
+        "Ter um endereço próprio para compartilhar nas suas divulgações, mantendo as informações comerciais reunidas além das publicações do dia a dia.",
+    },
+  ],
+  benefitsTitle: "Seu negócio presente.",
+  benefitsAccent: "Novas possibilidades de ser encontrado.",
+  benefitsIntroduction:
+    "As redes sociais ajudam a divulgar novidades e manter conversas com seu público. Um Site Comercial complementa essa presença, oferecendo um endereço próprio para apresentar produtos, serviços e informações que o cliente precisa consultar antes de entrar em contato.",
+  benefit: {
+    title: "Informações disponíveis, mesmo fora do horário de atendimento.",
+    description:
+      "Mesmo quando seu estabelecimento está fechado, potenciais clientes podem descobrir seu negócio, conhecer seus produtos e planejar uma visita. Seu site funciona como um canal permanente de divulgação, ampliando as possibilidades de descoberta para além das redes sociais.",
+  },
+  demonstration: {
+    title: "Conheça um Site Comercial",
+    titleAccent: "na prática.",
+    description:
+      "Criamos o Grão & Afeto, uma cafeteria brasileira fictícia de cafés especiais, para demonstrar como um Site Comercial pode apresentar produtos, transmitir a personalidade de um negócio e facilitar o contato e a visita de novos clientes.",
+    options: [
+      {
+        id: "apresentacao-negocio",
+        title: "Apresentação do negócio",
+        description:
+          "Uma introdução à cafeteria, à sua identidade e ao que ela oferece.",
+        preview: {
+          src: "/gallery/services/grao-afeto.webp",
+          width: 1774,
+          height: 887,
+          alt: "Exemplo ilustrativo de Site Comercial da cafeteria Grão & Afeto, com cardápio, localização e informações de atendimento.",
+        },
+      },
+    ],
+    pendingOptions: [
+      {
+        id: "cardapio-categorias",
+        title: "Cardápio e categorias",
+        description:
+          "Produtos organizados para facilitar a descoberta e a consulta.",
+      },
+      {
+        id: "ambiente-experiencia",
+        title: "Ambiente e experiência",
+        description: "Uma apresentação do espaço e da proposta da cafeteria.",
+      },
+      {
+        id: "contato-visita",
+        title: "Contato e visita",
+        description:
+          "Localização, horários de funcionamento e caminhos para conversar com o negócio.",
+      },
+    ],
+  },
+  scopeTitle: "Uma estrutura para apresentar sua oferta",
+  scopeTitleAccent: "e aproximar seus clientes.",
+  scopeConclusion: {
+    text: "A estrutura do seu Site Comercial considera o que você oferece, como atende e",
+    accent: "o que seus clientes precisam encontrar.",
+  },
+  investment: {
+    title: "Um investimento na presença digital",
+    titleAccent: "do seu negócio.",
+    introduction:
+      "Cada projeto considera sua oferta, a organização das categorias e as informações necessárias para aproximar seu negócio dos clientes.",
+    label: "Investimento base",
+    description:
+      "Desenvolvimento de um Site Comercial com o escopo base apresentado.",
+    proposalNote:
+      "O valor final é definido em uma proposta personalizada, considerando o escopo e as particularidades do projeto.",
+    ctaLabel: "Solicitar proposta personalizada",
+  },
+  questions: [
+    {
+      title: "Para quais negócios um Site Comercial é indicado?",
+      description:
+        "Para negócios que desejam apresentar produtos ou serviços, disponibilizar informações comerciais e receber consultas ou pedidos pelo WhatsApp. Pode atender cafeterias, restaurantes, lojas, prestadores de serviços e outros estabelecimentos, conforme o escopo definido na proposta.",
+    },
+    {
+      title:
+        "Qual é a diferença entre um Site Comercial, uma Landing Page e um site institucional?",
+      description:
+        "O Site Comercial organiza a oferta e as informações de atendimento de um negócio, com catálogo ou cardápio e categorias. Uma Landing Page concentra a comunicação de uma oferta ou campanha em uma ação específica. Um site institucional apresenta a empresa de forma mais ampla, com foco em sua identidade, trajetória e atuação.",
+    },
+    {
+      title: "Qual é a diferença entre um Site Comercial e um e-commerce?",
+      description:
+        "Um Site Comercial apresenta os produtos, serviços e informações de um negócio, facilitando consultas e pedidos por canais como o WhatsApp. Já um e-commerce permite que o cliente realize compras diretamente pelo site, com recursos como carrinho, checkout e pagamentos online.\n\nEnquanto o Site Comercial aproxima o cliente do negócio e facilita o atendimento, o e-commerce oferece uma estrutura para realizar vendas diretamente pela internet.",
+    },
+    {
+      title: "Meu negócio precisa ter um endereço físico?",
+      description:
+        "Não. O site também pode apresentar serviços e áreas de atendimento. Quando existe um estabelecimento físico, localização e horários ajudam o visitante a planejar sua visita.",
+    },
+    {
+      title: "O site substitui minhas redes sociais e meu WhatsApp?",
+      description:
+        "Não. Ele complementa esses canais com um endereço próprio para reunir sua oferta e suas informações comerciais. As redes sociais podem direcionar visitantes ao site, e o WhatsApp continua como caminho para o atendimento.",
+    },
+    {
+      title: "Meu Site Comercial poderá aparecer no Google?",
+      description:
+        "Sim. O site é desenvolvido com fundamentos técnicos de otimização para mecanismos de busca, facilitando sua descoberta pelo Google e outros buscadores. O posicionamento depende de diversos fatores e não pode ser garantido.",
+    },
+    {
+      title: "Como um Site Comercial pode ajudar a atrair novos clientes?",
+      description:
+        "Ao disponibilizar seus produtos, serviços e informações comerciais em um endereço próprio, seu negócio ganha mais possibilidades de ser descoberto e conhecido. Os resultados também dependem da sua oferta, da divulgação e da experiência de atendimento.",
+    },
+    {
+      title: "O site funcionará em celulares e tablets?",
+      description:
+        "Sim. A implementação responsiva adapta a apresentação do catálogo, das categorias e das informações comerciais para celulares, tablets e computadores.",
+    },
+    {
+      title: "Poderei atualizar produtos, preços e horários depois?",
+      description:
+        "Sim. Seu site pode acompanhar as mudanças do seu negócio. As formas de atualização são definidas conforme suas necessidades, podendo incluir atualizações pontuais ou uma solução personalizada de gerenciamento de conteúdo. O painel administrativo não faz parte do escopo base.",
+    },
+    {
+      title: "Quais funcionalidades não fazem parte do escopo base?",
+      description:
+        "Carrinho, checkout, pagamentos online, gestão de estoque, sistemas de delivery, painel administrativo e integrações avançadas não fazem parte do escopo base. Essas necessidades exigem avaliação e proposta próprias.",
+    },
+    {
+      title: "Preciso contratar a manutenção mensal?",
+      description:
+        "Não. A manutenção é opcional e cobre hospedagem, monitoramento e suporte técnico conforme combinado. Você também pode gerenciar sua própria hospedagem.",
+    },
+    {
+      title: "Qual é o prazo de desenvolvimento?",
+      description:
+        "O prazo é definido na proposta, conforme a organização das categorias, o conteúdo e as necessidades do projeto.",
+    },
+    {
+      title: "Como funciona a contratação e o pagamento?",
+      description:
+        "A conversa começa pelo WhatsApp. A proposta personalizada define escopo, prazo e valor final. O pagamento prevê 50% de entrada, com o saldo e possíveis parcelas negociados na proposta.",
+    },
+  ],
+  closingTitle: "Vamos ampliar a presença digital",
+  closingAccent: "do seu negócio?",
+  closingDescription:
+    "Conte o que você oferece, como atende seus clientes e quais informações deseja apresentar. Essa conversa ajuda a definir o Site Comercial adequado à sua rotina.",
+  seo: {
+    title: "Sites Comerciais para produtos, serviços e negócios locais | AMSAF",
+    description:
+      "Apresente produtos, serviços, localização e horários em um Site Comercial responsivo, com contato pelo WhatsApp e SEO básico. Projetos a partir de R$ 1.990,00.",
+  },
+  contentGaps: [
+    "Grão & Afeto screenshots for menu/categories, atmosphere/experience and contact/visit.",
+    "Final Grão & Afeto demonstration website URL.",
+  ],
+};
 
 export const serviceEditorialByRoute: Record<
   ServiceRoute,

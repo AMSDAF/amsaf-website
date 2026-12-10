@@ -53,16 +53,6 @@ describe("Shared service Editorial configuration", () => {
         showcase.preview,
       );
       expect(editorial.contentGaps?.length).toBeGreaterThan(0);
-      // Commercial Websites still awaits its service-specific FAQ review.
-      if (route === servicePaths.commercialWebsites) {
-        expect(
-          editorial.questions.some(
-            ({ title }) =>
-              title.includes("Google") ||
-              title === "Como funciona a contratação?",
-          ),
-        ).toBe(false);
-      }
     }
     expect(institutionalServiceEditorial.demonstration.url).toBe(
       "https://altera.amsaf.com.br/",

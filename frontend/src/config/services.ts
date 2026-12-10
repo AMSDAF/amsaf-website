@@ -79,16 +79,20 @@ export const institutionalWebsitesService: ServiceContent = {
 export const commercialWebsitesService: ServiceContent = {
   route: servicePaths.commercialWebsites,
   label: "Sites Comerciais",
-  summary: "Um catálogo ou cardápio digital com atendimento pelo WhatsApp.",
+  summary:
+    "Um espaço próprio para organizar produtos e serviços, apresentar informações comerciais e facilitar o atendimento.",
   audience:
     "Empresas que querem apresentar produtos ou serviços e receber consultas ou pedidos.",
   baseScope: [
+    "Implementação responsiva para celulares, tablets e computadores.",
     "Catálogo ou cardápio digital responsivo",
     "Páginas por categoria",
-    "Consultas e pedidos pelo WhatsApp",
+    "Encaminhamento de consultas e pedidos pelo WhatsApp.",
+    "Otimização básica para mecanismos de busca.",
+    "Configuração do domínio e publicação.",
   ],
   scopeNote:
-    "Checkout, integração de pagamentos, gestão de estoque e painel administrativo ficam fora do escopo base.",
+    "Os custos de registro e renovação do domínio e de hospedagem recorrente não estão incluídos no preço de desenvolvimento.",
   startingPriceInCentavos: 199000,
   monthlyMaintenanceInCentavos: 16990,
   contact: commercialContact,
