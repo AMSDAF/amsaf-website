@@ -32,15 +32,15 @@ export const servicesShowcaseContent: {
       id: "landing-page",
       name: "Landing Page",
       href: servicePaths.landingPages,
-      demoUrl: "/gallery/services/sonora.webp", // Temporary overlay review.
+      demoUrl: "https://sonora.amsaf.com.br",
       headline: "Transforme interesse em ação.",
       headlineAccent: "ação.",
       description:
         "Quando você tem um produto, serviço ou oferta para divulgar, uma Landing Page permite concentrar a atenção do visitante naquilo que realmente importa, apresentando seus diferenciais e facilitando o próximo passo.",
       preview: {
-        src: "/gallery/services/sonora.webp",
-        width: 1774,
-        height: 887,
+        src: "/gallery/services/sonora-home.webp",
+        width: 1600,
+        height: 800,
         alt: "Exemplo ilustrativo de Landing Page da Sonora, com apresentação dos fones Sonora One e seus recursos.",
       },
     },

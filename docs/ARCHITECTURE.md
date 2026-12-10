@@ -12,9 +12,17 @@ The approved Institutional Websites page is the visual and behavioral reference 
 
 `config/service-editorial.ts` owns a typed per-route registry for editorial content, FAQs, independent preview options, optional demonstration URL and SEO overrides. `config/services.ts` remains the source of approved prices, scope and WhatsApp destinations. `buildServiceMetadata` accepts independent title/description overrides without changing indexing gates. No new dependency or parallel page implementation is introduced.
 
-The other three services reuse their existing catalog/homepage wording and one existing preview each. Their external demonstration URLs remain unset. Dedicated Identification/Benefits/Scope/Investment/closing copy, additional approved preview labels/screenshots, final demonstration URLs and service-specific FAQ review remain content gaps, recorded in the configuration. Institutional SEO/payment commitments are not copied into those FAQs. Structural migration does not constitute approval of new service-specific editorial content.
+Portfolios and Commercial Websites still reuse catalog/homepage wording and one existing preview each, with external demonstration URLs unset. Their dedicated editorial copy, additional previews, demonstration URLs and service-specific FAQ review remain content gaps. Landing Pages now has owner-approved service-specific content and its completed Sonora integration, described below. Structural migration alone does not constitute editorial approval.
 
 The shared entrance profile follows the homepage: 1100ms heading, 900ms accent, 800ms copy, 900ms items, 160ms stagger and `cubic-bezier(0.38, 0, 0.28, 1)`. This supersedes historical compact timing notes below; interaction and ambient-cycle timings remain independent. The Institutional page retains its approved markup, content, geometry, styles and behavior.
+
+## Landing Pages editorial content and Sonora demonstration
+
+The owner approved the complete nine-section Landing Pages content and Sonora integration on 2026-12-10. The service-specific record in `config/service-editorial.ts` owns its copy, nine FAQ entries and SEO title/description. The catalog retains the approved R$ 750 starting price and commercial conditions; basic search engine optimization was explicitly added to its baseline scope. Search and sales answers explain contributing factors without guaranteeing rankings or conversions.
+
+The four Sonora previews reuse `ServiceDemonstration` and the Altera integration pattern without changing shared markup, CSS, motion or interactions. Native controls map product presentation to `sonora-home.webp`, interactive experience to `sonora-noise.webp`, benefits/differentiators to `sonora-battery.webp`, and conversion journey to `sonora-conversion.webp`. All files are 1600x800 WebP assets under `frontend/public/gallery/services/`. The homepage and dynamically related Landing Page thumbnails reuse the same home asset through `service-showcase.ts`.
+
+Both homepage and service demonstration anchors use the owner-provided production URL `https://sonora.amsaf.com.br`, opening a new tab with `rel="noopener noreferrer"`. The four options are active, the first is selected initially, and no Sonora screenshot or URL gap remains. Sonora is explicitly a fictional premium-audio brand; its demonstration features do not expand the contracted service scope. The shared 2:1 frame, finite image transition, entrance motion, ambient field, responsive order and reduced-motion handling are preserved.
 
 ## Institutional demonstration
 

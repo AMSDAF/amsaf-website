@@ -1,5 +1,4 @@
 import {
-  landingPagesService,
   portfoliosService,
   commercialWebsitesService,
   institutionalWebsitesService,
@@ -33,6 +32,8 @@ export interface ServiceDemonstrationContent {
   description: string;
   options: readonly [ServiceDemoOption, ...ServiceDemoOption[]];
   url?: string;
+  // Editorial entries awaiting their own screenshots; not rendered as controls.
+  pendingOptions?: readonly (EditorialItem & { id: string })[];
 }
 
 // Presentation content is independent of the commercial catalog and route metadata.
@@ -321,7 +322,177 @@ function fromApprovedCatalog(
   };
 }
 
-export const landingPagesEditorial = fromApprovedCatalog(landingPagesService);
+export const landingPagesEditorial: ServiceEditorialContent = {
+  headline: "Transforme interesse",
+  headlineAccent: "em ação.",
+  introduction:
+    "Uma Landing Page reúne a apresentação do seu produto, serviço ou campanha em uma página com um objetivo claro: ajudar o visitante a entender sua oferta e dar o próximo passo.",
+  audienceTitle: "Quando uma Landing Page faz sentido",
+  audienceTitleAccent: "para o seu negócio?",
+  audienceIntroduction:
+    "Cada oferta precisa de uma apresentação adequada ao seu público. Uma Landing Page pode ser a solução ideal quando você deseja:",
+  audience: [
+    {
+      title: "Apresentar um produto ou serviço.",
+      description:
+        "Reunir os principais benefícios e diferenciais da sua oferta, ajudando o visitante a entender o que você oferece.",
+    },
+    {
+      title: "Dar um destino à sua campanha.",
+      description:
+        "Direcionar visitantes de anúncios, redes sociais ou outras divulgações para uma página dedicada à mesma mensagem.",
+    },
+    {
+      title: "Receber contatos mais alinhados.",
+      description:
+        "Apresentar informações relevantes antes da conversa, para que as pessoas entrem em contato conhecendo melhor sua oferta.",
+    },
+    {
+      title: "Divulgar uma oferta específica.",
+      description:
+        "Concentrar a comunicação de um lançamento, curso, evento ou ação comercial em um único endereço.",
+    },
+  ],
+  benefitsTitle: "Uma oferta bem apresentada.",
+  benefitsAccent: "Um próximo passo claro.",
+  benefitsIntroduction:
+    "Quando o visitante encontra uma mensagem coerente, entende para quem a oferta foi pensada e reconhece seus diferenciais, fica mais fácil avaliar se ela atende ao que procura. Uma Landing Page organiza esse percurso, da apresentação ao contato.",
+  benefit: {
+    title: "Sua oferta disponível, mesmo fora do horário comercial.",
+    description:
+      "Sua Landing Page permanece disponível como um canal permanente de divulgação, permitindo que potenciais clientes conheçam sua oferta e deem o próximo passo no momento mais conveniente para eles.",
+  },
+  demonstration: {
+    url: "https://sonora.amsaf.com.br",
+    title: "Conheça uma Landing Page",
+    titleAccent: "na prática.",
+    description:
+      "Criamos a Sonora, uma marca fictícia de áudio premium, para demonstrar como uma Landing Page pode despertar interesse, apresentar diferenciais e conduzir o visitante a uma ação.",
+    options: [
+      {
+        id: "apresentacao-produto",
+        title: "Apresentação do produto",
+        description: "Apresentação do Sonora One.",
+        preview: {
+          src: "/gallery/services/sonora-home.webp",
+          width: 1600,
+          height: 800,
+          alt: "Exemplo ilustrativo de Landing Page da Sonora, com apresentação dos fones Sonora One e seus recursos.",
+        },
+      },
+      {
+        id: "experiencia-interativa",
+        title: "Experiência interativa",
+        description: "Demonstração de cancelamento de ruído.",
+        preview: {
+          src: "/gallery/services/sonora-noise.webp",
+          width: 1600,
+          height: 800,
+          alt: "Demonstração interativa de cancelamento de ruído dos fones Sonora One.",
+        },
+      },
+      {
+        id: "beneficios-diferenciais",
+        title: "Benefícios e diferenciais",
+        description: "Calculadora de autonomia da bateria.",
+        preview: {
+          src: "/gallery/services/sonora-battery.webp",
+          width: 1600,
+          height: 800,
+          alt: "Calculadora de autonomia da bateria dos fones Sonora One.",
+        },
+      },
+      {
+        id: "jornada-conversao",
+        title: "Jornada de conversão",
+        description: "Apresentação final do produto e chamada para compra.",
+        preview: {
+          src: "/gallery/services/sonora-conversion.webp",
+          width: 1600,
+          height: 800,
+          alt: "Apresentação final dos fones Sonora One e chamada para compra no projeto demonstrativo.",
+        },
+      },
+    ],
+  },
+  scopeTitle: "Uma página organizada",
+  scopeTitleAccent: "em torno da sua oferta.",
+  scopeConclusion: {
+    text: "A estrutura da sua Landing Page considera sua oferta, seu público e",
+    accent: "a ação que você deseja incentivar.",
+  },
+  investment: {
+    title: "Um investimento na apresentação",
+    titleAccent: "da sua oferta.",
+    introduction:
+      "Cada projeto considera o que você deseja divulgar, o público que pretende alcançar e o objetivo da página.",
+    label: "Investimento base",
+    description:
+      "Desenvolvimento de uma Landing Page com o escopo base apresentado.",
+    proposalNote:
+      "O valor final é definido em uma proposta personalizada, considerando o escopo e as particularidades do projeto.",
+    ctaLabel: "Solicitar proposta personalizada",
+  },
+  questions: [
+    {
+      title:
+        "Qual é a diferença entre uma Landing Page e um site institucional?",
+      description:
+        "Uma Landing Page concentra a apresentação de uma oferta e incentiva uma ação específica. Um site institucional apresenta a empresa de forma mais ampla, com informações sobre sua atuação, serviços e canais de contato.",
+    },
+    {
+      title:
+        "Posso usar a página para divulgar produtos, serviços ou campanhas?",
+      description:
+        "Sim. A Landing Page pode apresentar um produto, serviço, oferta, curso ou evento. A proposta define as seções e o conteúdo necessários para o objetivo do projeto.",
+    },
+    {
+      title: "Como uma Landing Page pode contribuir para minhas vendas?",
+      description:
+        "Uma Landing Page organiza a apresentação da sua oferta, destaca seus diferenciais e facilita o próximo passo do visitante. Os resultados também dependem da qualidade da oferta, do público alcançado, da estratégia de divulgação e do atendimento.",
+    },
+    {
+      title: "A página funcionará em celulares e tablets?",
+      description:
+        "Sim. O escopo base inclui uma página responsiva, adaptada para celulares, tablets e computadores.",
+    },
+    {
+      title: "Minha Landing Page poderá aparecer no Google?",
+      description:
+        "Sim. A página é desenvolvida com fundamentos técnicos de otimização para mecanismos de busca, facilitando sua descoberta pelo Google e outros buscadores. O posicionamento depende de diversos fatores e não pode ser garantido.",
+    },
+    {
+      title: "Posso incluir formulários ou outras integrações?",
+      description:
+        "Essas necessidades são avaliadas na proposta. O escopo base inclui contato direto pelo WhatsApp; outras funcionalidades precisam ter suas entregas e valores definidos antes da contratação.",
+    },
+    {
+      title: "Preciso contratar a manutenção mensal?",
+      description:
+        "Não. A manutenção é opcional e cobre hospedagem, monitoramento e suporte técnico conforme combinado. Você também pode gerenciar sua própria hospedagem.",
+    },
+    {
+      title: "Qual é o prazo de desenvolvimento?",
+      description:
+        "O prazo é definido na proposta, conforme as seções, o conteúdo e as necessidades do projeto.",
+    },
+    {
+      title: "Como funciona a contratação e o pagamento?",
+      description:
+        "A conversa começa pelo WhatsApp. A proposta personalizada define escopo, prazo e valor final. O pagamento prevê 50% de entrada, com o saldo e possíveis parcelas negociados na proposta.",
+    },
+  ],
+  closingTitle: "Vamos dar à sua oferta",
+  closingAccent: "uma apresentação à altura?",
+  closingDescription:
+    "Conte o que você deseja divulgar, para quem e qual ação espera do visitante. Essa conversa ajuda a definir a Landing Page adequada ao seu projeto.",
+  seo: {
+    title: "Landing Pages para produtos, serviços e campanhas | AMSAF",
+    description:
+      "Apresente sua oferta em uma Landing Page responsiva, com contato pelo WhatsApp e otimização básica para buscadores. Projetos a partir de R$ 750,00.",
+  },
+  contentGaps: [],
+};
 export const portfoliosEditorial = fromApprovedCatalog(portfoliosService);
 export const commercialWebsitesEditorial = fromApprovedCatalog(
   commercialWebsitesService,

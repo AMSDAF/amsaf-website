@@ -39,7 +39,9 @@ describe("Shared service Editorial configuration", () => {
 
   it("keeps unfinished demos on existing artwork without inheriting image-overlay URLs", () => {
     for (const { route } of services.filter(
-      ({ route }) => route !== servicePaths.institutionalWebsites,
+      ({ route }) =>
+        route !== servicePaths.institutionalWebsites &&
+        route !== servicePaths.landingPages,
     )) {
       const editorial = serviceEditorialByRoute[route];
       const showcase = servicesShowcaseContent.services.find(
@@ -51,13 +53,16 @@ describe("Shared service Editorial configuration", () => {
         showcase.preview,
       );
       expect(editorial.contentGaps?.length).toBeGreaterThan(0);
-      expect(
-        editorial.questions.some(
-          ({ title }) =>
-            title.includes("Google") ||
-            title === "Como funciona a contratação?",
-        ),
-      ).toBe(false);
+      // Landing Pages now has its own approved search and contracting copy.
+      if (route !== servicePaths.landingPages) {
+        expect(
+          editorial.questions.some(
+            ({ title }) =>
+              title.includes("Google") ||
+              title === "Como funciona a contratação?",
+          ),
+        ).toBe(false);
+      }
     }
     expect(institutionalServiceEditorial.demonstration.url).toBe(
       "https://altera.amsaf.com.br/",

@@ -6,12 +6,14 @@ The project owner confirmed the prices and terms below on 2026-11-08. The baseli
 
 | Service | Intended audience and baseline scope | Implementation from | Optional monthly maintenance |
 | --- | --- | ---: | ---: |
-| Landing Pages (`/landing-pages`) | Professionals promoting a service, offer, campaign, course, or event. One responsive page with sections, a direct WhatsApp button, domain configuration, and publication. | R$ 750 | R$ 49.90 |
+| Landing Pages (`/servicos/landing-pages`) | Professionals promoting a service, offer, campaign, course, or event. One responsive page with sections, a direct WhatsApp button, domain configuration, publication, and basic search engine optimization. | R$ 750 | R$ 49.90 |
 | Portfolios (`/portfolios`) | Professionals who showcase their work, including photographers, designers, artists, and architects. Responsive work gallery, about page, contact information, and social links. | R$ 1,090 | R$ 79.90 |
 | Institutional Websites (`/institucionais`) | Businesses presenting who they are, what they do, and how to reach them. Multiple internal pages covering services, team, location, and contact, with basic search engine optimization. | R$ 1,590 | R$ 119.90 |
 | Commercial Websites (`/comerciais`) | Businesses presenting products or services and receiving inquiries or orders. Responsive digital catalog or menu with category pages and WhatsApp inquiries and orders. Checkout, payment integration, inventory management, and admin panels are outside the baseline scope. | R$ 1,990 | R$ 169.90 |
 
 Implementation prices are starting prices in BRL. A customized proposal defines the exact deliverables and final price. The Portfolios service at `/portfolios` serves clients. The professional portfolio at `/portfolio` presents Antônio Marcos's work.
+
+The owner explicitly approved basic search engine optimization in the Landing Pages baseline scope during the December 2026 editorial refinement, retaining the R$ 750 starting price and existing payment/maintenance terms. The Sonora demonstration and editorial content were visually approved on 2026-12-10. Search positioning and commercial results are not guaranteed.
 
 ## Payment and maintenance terms
 

@@ -25,13 +25,15 @@ export const serviceMaintenanceNote =
 export const landingPagesService: ServiceContent = {
   route: servicePaths.landingPages,
   label: "Landing Pages",
-  summary: "Uma página para apresentar sua oferta e facilitar o contato.",
+  summary:
+    "Uma experiência digital desenvolvida para comunicar sua oferta com clareza e direcionar o visitante ao próximo passo.",
   audience:
     "Profissionais que querem divulgar um serviço, uma oferta, uma campanha, um curso ou um evento.",
   baseScope: [
     "Uma página responsiva organizada em seções",
     "Botão de contato direto pelo WhatsApp",
     "Configuração do domínio e publicação",
+    "Otimização básica para mecanismos de busca.",
   ],
   startingPriceInCentavos: 75000,
   monthlyMaintenanceInCentavos: 4990,
