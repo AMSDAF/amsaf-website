@@ -8,6 +8,8 @@ interface EditorialItem {
 
 export interface ServiceDemoPreview {
   src: string;
+  // Portrait (3:4) capture of the same scene on the published mobile site.
+  mobileSrc: string;
   width: number;
   height: number;
   alt: string;
@@ -143,6 +145,7 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
         description: "Quem é a empresa e o que ela faz.",
         preview: {
           src: "/gallery/services/altera-home.webp",
+          mobileSrc: "/gallery/services/altera-home-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Página inicial do site demonstrativo da Altera Engenharia.",
@@ -154,6 +157,7 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
         description: "Serviços e especialidades organizados com clareza.",
         preview: {
           src: "/gallery/services/altera-services.webp",
+          mobileSrc: "/gallery/services/altera-services-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Página de áreas de atuação do site demonstrativo da Altera Engenharia.",
@@ -165,6 +169,7 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
         description: "O que orienta as decisões da organização.",
         preview: {
           src: "/gallery/services/altera-about.webp",
+          mobileSrc: "/gallery/services/altera-about-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Missão, visão e valores da Altera Engenharia no site demonstrativo.",
@@ -177,6 +182,7 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
           "Um formulário para apresentar o projeto e iniciar a conversa.",
         preview: {
           src: "/gallery/services/altera-contact.webp",
+          mobileSrc: "/gallery/services/altera-contact-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Página de contato do site demonstrativo da Altera Engenharia, com formulário de mensagem.",
@@ -300,9 +306,10 @@ export const landingPagesEditorial: ServiceEditorialContent = {
         description: "Apresentação do Sonora One.",
         preview: {
           src: "/gallery/services/sonora-home.webp",
+          mobileSrc: "/gallery/services/sonora-home-mobile.webp",
           width: 1600,
           height: 800,
-          alt: "Exemplo ilustrativo de Landing Page da Sonora, com apresentação dos fones Sonora One e seus recursos.",
+          alt: "Exemplo ilustrativo de Landing Page da Sonora, com apresentação dos fones Sonora One.",
         },
       },
       {
@@ -311,6 +318,7 @@ export const landingPagesEditorial: ServiceEditorialContent = {
         description: "Demonstração de cancelamento de ruído.",
         preview: {
           src: "/gallery/services/sonora-noise.webp",
+          mobileSrc: "/gallery/services/sonora-noise-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Demonstração interativa de cancelamento de ruído dos fones Sonora One.",
@@ -322,6 +330,7 @@ export const landingPagesEditorial: ServiceEditorialContent = {
         description: "Calculadora de autonomia da bateria.",
         preview: {
           src: "/gallery/services/sonora-battery.webp",
+          mobileSrc: "/gallery/services/sonora-battery-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Calculadora de autonomia da bateria dos fones Sonora One.",
@@ -333,6 +342,7 @@ export const landingPagesEditorial: ServiceEditorialContent = {
         description: "Apresentação final do produto e chamada para compra.",
         preview: {
           src: "/gallery/services/sonora-conversion.webp",
+          mobileSrc: "/gallery/services/sonora-conversion-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Apresentação final dos fones Sonora One e chamada para compra no projeto demonstrativo.",
@@ -468,6 +478,7 @@ export const portfoliosEditorial: ServiceEditorialContent = {
           "Uma visão inicial da produção e da linguagem visual da profissional.",
         preview: {
           src: "/gallery/services/helena-home.webp",
+          mobileSrc: "/gallery/services/helena-home-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Exemplo ilustrativo de Portfólio de Helena Duarte, com uma galeria de fotografia de arquitetura.",
@@ -480,6 +491,7 @@ export const portfoliosEditorial: ServiceEditorialContent = {
           "Imagens e contexto para conhecer um trabalho com mais profundidade.",
         preview: {
           src: "/gallery/services/helena-project.webp",
+          mobileSrc: "/gallery/services/helena-project-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Apresentação de um projeto no Portfólio demonstrativo de Helena Duarte.",
@@ -491,6 +503,7 @@ export const portfoliosEditorial: ServiceEditorialContent = {
         description: "A apresentação de quem está por trás das imagens.",
         preview: {
           src: "/gallery/services/helena-about.webp",
+          mobileSrc: "/gallery/services/helena-about-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Página sobre a trajetória profissional da fotógrafa fictícia Helena Duarte.",
@@ -503,6 +516,7 @@ export const portfoliosEditorial: ServiceEditorialContent = {
           "Um formulário em formato de carta para iniciar a conversa.",
         preview: {
           src: "/gallery/services/helena-contact.webp",
+          mobileSrc: "/gallery/services/helena-contact-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Página de contato do Portfólio demonstrativo de Helena Duarte, com formulário em formato de carta.",
@@ -642,6 +656,7 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
           "Uma introdução à cafeteria, à sua identidade e ao que ela oferece.",
         preview: {
           src: "/gallery/services/grao-home.webp",
+          mobileSrc: "/gallery/services/grao-home-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Página inicial do site demonstrativo da Grão & Afeto, com uma xícara de café e acessos ao cardápio e à visita.",
@@ -654,6 +669,7 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
           "Produtos organizados para facilitar a descoberta e a consulta.",
         preview: {
           src: "/gallery/services/grao-menu.webp",
+          mobileSrc: "/gallery/services/grao-menu-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Cardápio e categorias da cafeteria fictícia Grão & Afeto.",
@@ -665,6 +681,7 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
         description: "Uma apresentação do espaço e da proposta da cafeteria.",
         preview: {
           src: "/gallery/services/grao-about.webp",
+          mobileSrc: "/gallery/services/grao-about-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Apresentação do ambiente e da experiência da cafeteria fictícia Grão & Afeto.",
@@ -677,6 +694,7 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
           "Horários de funcionamento e caminhos para chegar ou conversar com o negócio.",
         preview: {
           src: "/gallery/services/grao-visit.webp",
+          mobileSrc: "/gallery/services/grao-visit-mobile.webp",
           width: 1600,
           height: 800,
           alt: "Página de visita do site demonstrativo da Grão & Afeto, com horários por dia da semana e acessos para chegar e conversar.",

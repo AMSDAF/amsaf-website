@@ -42,6 +42,9 @@ export function DemonstrationMotion({
     const note = section.querySelector<HTMLElement>(
       ".service-editorial-demoNote",
     );
+    const caption = section.querySelector<HTMLElement>(
+      ".service-editorial-demoCaption",
+    );
     const rows = [
       ...section.querySelectorAll<HTMLElement>(".service-editorial-demoOption"),
     ];
@@ -273,6 +276,17 @@ export function DemonstrationMotion({
             ),
           );
           groups.set(note, [disclaimer]);
+          // The caption is only rendered by the compact phone layout.
+          if (caption?.offsetParent)
+            groups.set(caption, [
+              prepare(
+                caption,
+                [{ opacity: 0 }, { opacity: 1 }],
+                timing.copy,
+                0,
+                "caption",
+              ),
+            ]);
         }
         observer = new IntersectionObserver(
           (entries) => {

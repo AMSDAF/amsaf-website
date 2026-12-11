@@ -1,8 +1,11 @@
 "use client";
 
-import Image from "next/image";
-import { useEffect, useId, useReducer } from "react";
-import type { ServiceDemonstrationContent } from "@/config/service-editorial";
+import Image, { getImageProps } from "next/image";
+import { useEffect, useId, useReducer, type CSSProperties } from "react";
+import type {
+  ServiceDemonstrationContent,
+  ServiceDemoPreview,
+} from "@/config/service-editorial";
 
 interface PreviewState {
   selectedId: string;
@@ -63,6 +66,21 @@ function previewReducer(
 const reducedMotion = () =>
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+// Art direction: phones load only the portrait capture, other widths only `src`.
+// Keep the media query in sync with the mobile demonstration layout in the CSS.
+function MobilePreviewSource({ preview }: { preview: ServiceDemoPreview }) {
+  const {
+    props: { srcSet, sizes },
+  } = getImageProps({
+    src: preview.mobileSrc,
+    alt: preview.alt,
+    width: 1080,
+    height: 1440,
+    sizes: "(width >= 28rem) 26rem, 100vw",
+  });
+  return <source media="(width < 48rem)" srcSet={srcSet} sizes={sizes} />;
+}
+
 function ExternalLinkIcon() {
   return (
     <svg
@@ -112,6 +130,41 @@ export function ServiceDemonstration({
 
   return (
     <div className="service-editorial-demoGrid">
+      <fieldset className="service-editorial-demoFeatures">
+        <legend className="sr-only">Escolha o conteúdo da prévia</legend>
+        {options.map((option, index) => (
+          <label key={option.id} className="service-editorial-demoOption">
+            <input
+              type="radio"
+              className="sr-only"
+              name={`${id}-preview`}
+              value={option.id}
+              checked={selectedId === option.id}
+              onChange={() =>
+                dispatch({
+                  type: "select",
+                  id: option.id,
+                  instant: reducedMotion(),
+                })
+              }
+            />
+            <span className="service-editorial-demoNumber" aria-hidden="true">
+              {String(index + 1).padStart(2, "0")}
+            </span>
+            <span className="service-editorial-demoOptionCopy">
+              <span className="service-editorial-demoOptionTitle">
+                {option.title}
+              </span>
+              <span className="service-editorial-demoOptionDescription">
+                {option.description}
+              </span>
+            </span>
+          </label>
+        ))}
+      </fieldset>
+
+      <p className="service-editorial-demoCaption">{selected.description}</p>
+
       <div className="service-editorial-demoStage">
         <figure
           className="service-editorial-preview"
@@ -125,39 +178,45 @@ export function ServiceDemonstration({
           </div>
           <div
             className="service-editorial-previewImages"
-            style={{
-              aspectRatio: `${options[0].preview.width} / ${options[0].preview.height}`,
-            }}
+            style={
+              {
+                "--preview-ratio": `${options[0].preview.width} / ${options[0].preview.height}`,
+              } as CSSProperties
+            }
           >
             {options.map((option) => (
-              <Image
-                key={option.id}
-                src={option.preview.src}
-                alt={option.id === displayedId ? option.preview.alt : ""}
-                aria-hidden={option.id !== displayedId}
-                fill
-                sizes="(min-width: 1024px) 65vw, 100vw"
-                className="service-editorial-previewImage"
-                data-active={option.id === displayedId}
-                data-underlay={option.id === underlayId}
-                data-entering={option.id === displayedId && underlayId !== null}
-                onLoad={() =>
-                  dispatch({
-                    type: "loaded",
-                    id: option.id,
-                    instant: reducedMotion(),
-                  })
-                }
-                onError={() => dispatch({ type: "failed", id: option.id })}
-                onAnimationEnd={(event) => {
-                  if (event.animationName === "service-demo-preview-in")
+              <picture key={option.id}>
+                <MobilePreviewSource preview={option.preview} />
+                <Image
+                  src={option.preview.src}
+                  alt={option.id === displayedId ? option.preview.alt : ""}
+                  aria-hidden={option.id !== displayedId}
+                  fill
+                  sizes="(min-width: 1024px) 65vw, 100vw"
+                  className="service-editorial-previewImage"
+                  data-active={option.id === displayedId}
+                  data-underlay={option.id === underlayId}
+                  data-entering={
+                    option.id === displayedId && underlayId !== null
+                  }
+                  onLoad={() =>
                     dispatch({
-                      type: "finished",
+                      type: "loaded",
                       id: option.id,
                       instant: reducedMotion(),
-                    });
-                }}
-              />
+                    })
+                  }
+                  onError={() => dispatch({ type: "failed", id: option.id })}
+                  onAnimationEnd={(event) => {
+                    if (event.animationName === "service-demo-preview-in")
+                      dispatch({
+                        type: "finished",
+                        id: option.id,
+                        instant: reducedMotion(),
+                      });
+                  }}
+                />
+              </picture>
             ))}
             {unavailable && (
               <p className="service-editorial-previewError">
@@ -197,39 +256,6 @@ export function ServiceDemonstration({
           </div>
         </figure>
       </div>
-
-      <fieldset className="service-editorial-demoFeatures">
-        <legend className="sr-only">Escolha o conteúdo da prévia</legend>
-        {options.map((option, index) => (
-          <label key={option.id} className="service-editorial-demoOption">
-            <input
-              type="radio"
-              className="sr-only"
-              name={`${id}-preview`}
-              value={option.id}
-              checked={selectedId === option.id}
-              onChange={() =>
-                dispatch({
-                  type: "select",
-                  id: option.id,
-                  instant: reducedMotion(),
-                })
-              }
-            />
-            <span className="service-editorial-demoNumber" aria-hidden="true">
-              {String(index + 1).padStart(2, "0")}
-            </span>
-            <span className="service-editorial-demoOptionCopy">
-              <span className="service-editorial-demoOptionTitle">
-                {option.title}
-              </span>
-              <span className="service-editorial-demoOptionDescription">
-                {option.description}
-              </span>
-            </span>
-          </label>
-        ))}
-      </fieldset>
 
       <p className="service-editorial-demoNote">{note}</p>
 
