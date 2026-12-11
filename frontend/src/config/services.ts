@@ -32,6 +32,9 @@ export const serviceScopeNote =
 export const serviceExternalCostsNote =
   "O registro e a renovação do domínio e os custos de hospedagem são separados do valor de desenvolvimento. As condições de hospedagem e manutenção opcional são definidas na proposta.";
 
+export const serviceDemonstrationNote =
+  "Os projetos demonstrativos ilustram possibilidades de desenvolvimento. Algumas funcionalidades apresentadas podem ser incorporadas mediante orçamento personalizado.";
+
 export const serviceContentNote = {
   title: "Conteúdo desenvolvido com você",
   description:

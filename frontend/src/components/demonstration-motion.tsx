@@ -39,10 +39,21 @@ export function DemonstrationMotion({
     const grid = section.querySelector<HTMLElement>(
       ".service-editorial-demoGrid",
     );
+    const note = section.querySelector<HTMLElement>(
+      ".service-editorial-demoNote",
+    );
     const rows = [
       ...section.querySelectorAll<HTMLElement>(".service-editorial-demoOption"),
     ];
-    if (!heading || !paragraph || !list || !stage || !grid || !rows.length)
+    if (
+      !heading ||
+      !paragraph ||
+      !list ||
+      !stage ||
+      !grid ||
+      !note ||
+      !rows.length
+    )
       return;
 
     const desktop = window.matchMedia("(width >= 64rem)").matches;
@@ -235,9 +246,19 @@ export function DemonstrationMotion({
           desktop ? 160 : 0,
           "frame",
         );
+        const disclaimer = prepare(
+          note,
+          [
+            { opacity: 0, transform: `translateY(${shift * 0.65}px)` },
+            { opacity: 1, transform: "none" },
+          ],
+          timing.copy,
+          desktop ? 160 : 0,
+          "note",
+        );
         if (desktop) {
           groups.set(heading.parentElement!, [title, emphasis, copy]);
-          groups.set(grid, [topRule, ...itemAnimations, frame]);
+          groups.set(grid, [topRule, ...itemAnimations, frame, disclaimer]);
         } else {
           // Observe unmasked layout containers, never the clipped heading itself.
           groups.set(heading.parentElement!, [title, emphasis]);
@@ -251,6 +272,7 @@ export function DemonstrationMotion({
                 : [itemAnimations[index]],
             ),
           );
+          groups.set(note, [disclaimer]);
         }
         observer = new IntersectionObserver(
           (entries) => {

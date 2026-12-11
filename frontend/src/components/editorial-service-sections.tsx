@@ -15,6 +15,7 @@ import type { EditorialServicePageProps } from "@/config/service-editorial";
 import {
   commonServiceScope,
   serviceContentNote,
+  serviceDemonstrationNote,
   serviceExternalCostsNote,
   serviceScopeNote,
 } from "@/config/services";
@@ -211,6 +212,7 @@ export function ServiceDemonstrationSection({
         <ServiceDemonstration
           options={editorial.demonstration.options}
           url={editorial.demonstration.url}
+          note={serviceDemonstrationNote}
         />
       </div>
     </DemonstrationMotion>

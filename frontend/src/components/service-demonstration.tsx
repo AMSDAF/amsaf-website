@@ -83,7 +83,8 @@ function ExternalLinkIcon() {
 export function ServiceDemonstration({
   options,
   url,
-}: Pick<ServiceDemonstrationContent, "options" | "url">) {
+  note,
+}: Pick<ServiceDemonstrationContent, "options" | "url"> & { note: string }) {
   const id = useId();
   const [state, dispatch] = useReducer(previewReducer, {
     selectedId: options[0].id,
@@ -229,6 +230,8 @@ export function ServiceDemonstration({
           </label>
         ))}
       </fieldset>
+
+      <p className="service-editorial-demoNote">{note}</p>
 
       <p
         className="sr-only"
