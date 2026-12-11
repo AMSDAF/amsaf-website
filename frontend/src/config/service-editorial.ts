@@ -195,7 +195,8 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
     introduction:
       "Cada projeto é desenvolvido de acordo com as necessidades e os objetivos da sua empresa.",
     label: "A partir de",
-    description: "Desenvolvimento personalizado de um site institucional.",
+    description:
+      "Desenvolvimento de um Site Institucional com o escopo inicial apresentado.",
     proposalNote:
       "O valor final é definido em uma proposta personalizada, considerando o escopo e as particularidades do projeto.",
     ctaLabel: "Solicitar proposta personalizada",
