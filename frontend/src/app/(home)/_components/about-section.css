@@ -33,10 +33,49 @@
   letter-spacing: -0.015em;
 }
 
-.about-founder {
-  display: grid;
+/* Holds the ambient light, which sits behind the card and outside its
+   clipped corners. */
+.about-founder-frame {
+  position: relative;
+  isolation: isolate;
   max-width: 64rem;
   margin: clamp(3rem, 6vw, 4.5rem) auto 0;
+}
+
+.about-founder-frame::before {
+  content: "";
+  position: absolute;
+  inset: -24% -10%;
+  z-index: -1;
+  background: radial-gradient(
+    closest-side,
+    rgb(57 115 255 / 0.3),
+    rgb(57 115 255 / 0.13) 70%,
+    transparent
+  );
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .about-founder-frame::before {
+    animation: about-breathe 7s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes about-breathe {
+  from {
+    opacity: 0.55;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+}
+
+.about-founder {
+  display: grid;
   overflow: hidden;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-card);

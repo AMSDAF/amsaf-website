@@ -596,3 +596,9 @@ Following an independent quality review, the owner approved a staged refinement 
 **Decisions.** The process section left the generic `ContentSection` for its own component so the five steps can share one continuous path. The line stays blue once complete, and the optional care keeps a gray dashed connection so it reads as separate from the mandatory process. Below 64rem the steps reveal as they are reached rather than with a scroll-scrubbed timeline, matching the homepage rule that entrances never replay.
 
 **Reuse.** The heading entrance and easing come from `service-entrance-timing.ts`, and the gates and settle rules follow `projects-motion.ts`.
+
+### 2026-12-11 - Homepage About section
+
+**Decisions.** The About section left `ContentSection` for its own component. The first composition (left-aligned statement, founder band) was replaced at the owner's request by a centered statement, iconographic principles and a portrait card. The portrait looked soft because the stored copy was 800 px and recompressed at quality 75, while its rendered side exceeded the declared `sizes`; serving the 1254 px original at quality 90 with corrected `sizes` fixed it without sharpening. The owner explicitly approved a slow breathing glow behind the founder card, an exception to the homepage's otherwise one-time motion.
+
+**Reuse.** The entrance engine follows `process-motion.tsx` (ordered groups, gates and settle rules) with the shared `service-entrance-timing.ts` values.
