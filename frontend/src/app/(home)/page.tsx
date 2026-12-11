@@ -6,6 +6,7 @@ import { HomeHero } from "./_components/hero/home-hero";
 import { DigitalPresence } from "./_components/digital-presence";
 import { ServicesShowcase } from "./_components/services-showcase";
 import { CompletedProjects } from "./_components/completed-projects";
+import { ProcessSection } from "./_components/process-section";
 import { commercialContact } from "@/config/contact";
 import { professionalProfile } from "@/config/professional-profile";
 import { buildPageMetadata } from "@/lib/site-metadata";
@@ -21,29 +22,6 @@ export const metadata = buildPageMetadata({
     alt: "AMSAF. Seu negócio é único. Seu site também deve ser.",
   },
 });
-
-const processSteps = [
-  {
-    title: "Conversa",
-    description: "Você me conta sobre seu negócio e o que espera do site.",
-  },
-  {
-    title: "Proposta",
-    description: "Envio uma proposta com as entregas e o valor.",
-  },
-  {
-    title: "Desenvolvimento",
-    description: "Desenvolvo o site e compartilho o andamento para revisão.",
-  },
-  {
-    title: "Entrega",
-    description: "Publico o site no domínio combinado.",
-  },
-  {
-    title: "Manutenção opcional",
-    description: "Se quiser, combinamos hospedagem, monitoramento e suporte.",
-  },
-];
 
 const textLinkClass =
   "inline-flex min-h-6 items-center rounded-control font-medium underline decoration-content-subtle underline-offset-4 hover:text-accent-text hover:decoration-accent-text active:text-accent-text active:decoration-accent-text";
@@ -61,33 +39,7 @@ export default function Home() {
 
       <CompletedProjects />
 
-      <ContentSection
-        content={{
-          id: "como-funciona",
-          title: "Da primeira conversa à publicação",
-        }}
-      >
-        <ol
-          className="mt-10 grid gap-x-5 border-b border-rule sm:grid-cols-2 lg:mt-14 lg:grid-cols-5 lg:gap-0"
-          role="list"
-        >
-          {processSteps.map(({ title, description }, index) => (
-            <li
-              className="border-t border-rule py-5 lg:px-4 lg:not-first:border-l lg:first:pl-0 lg:last:pr-0"
-              key={title}
-            >
-              <span
-                aria-hidden="true"
-                className="font-display text-numeral text-content-subtle"
-              >
-                {String(index + 1).padStart(2, "0")}
-              </span>
-              <h3 className="mt-3 text-body font-semibold">{title}</h3>
-              <p className="mt-2 text-body text-content-muted">{description}</p>
-            </li>
-          ))}
-        </ol>
-      </ContentSection>
+      <ProcessSection />
 
       <ContentSection
         content={{

@@ -1,0 +1,160 @@
+/* The path runs down a rail beside the steps on narrow screens and across
+   them from 64rem. It stays solid until publication, then turns dashed and
+   leads into the optional care block, which it reaches across --care-gap. */
+.process {
+  --care-gap: 2rem;
+  --rail: var(--color-border-strong);
+  max-width: 40rem;
+  margin: clamp(2.5rem, 4vw, 3.5rem) auto 0;
+}
+
+.process-step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  column-gap: 1rem;
+  padding-bottom: 1.75rem;
+}
+
+.process-step:last-child {
+  padding-bottom: 0;
+}
+
+.process-index {
+  grid-row: span 2;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5rem;
+  text-align: center;
+  color: var(--color-content-muted);
+}
+
+.process-step:last-child .process-index {
+  color: var(--color-accent-text);
+}
+
+.process-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.process-description {
+  margin-top: 0.5rem;
+  max-width: 44ch;
+}
+
+/* The segment from each number to the next one. The blue fill marks the path
+   as completed and is what the entrance draws. */
+.process-line,
+.process-fill {
+  position: absolute;
+  top: 2rem;
+  bottom: 0.5rem;
+  left: calc(0.75rem - 0.5px);
+  border-left: 1px solid var(--rail);
+}
+
+.process-fill {
+  border-color: var(--color-accent);
+  transform-origin: top;
+}
+
+.process-step:last-child .process-line {
+  bottom: calc(-1 * var(--care-gap));
+  border-left-style: dashed;
+}
+
+.process-care {
+  margin-top: var(--care-gap);
+  padding: 1.25rem;
+  border: 1px dashed var(--rail);
+  border-radius: var(--radius-card);
+}
+
+.process-care-title {
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+
+@media (width >= 64rem) {
+  .process {
+    --care-gap: 2.5rem;
+    max-width: none;
+  }
+
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-rows: auto auto 1fr;
+    column-gap: 1.5rem;
+  }
+
+  /* Shares the list's rows so every description starts at the same height. */
+  .process-step {
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    grid-template-columns: none;
+    padding-bottom: 0;
+  }
+
+  .process-index {
+    grid-row: auto;
+    width: max-content;
+  }
+
+  .process-title {
+    margin-top: 1.5rem;
+  }
+
+  .process-description {
+    margin-top: 0.75rem;
+  }
+
+  .process-line,
+  .process-fill {
+    top: 0.75rem;
+    bottom: auto;
+    left: 2rem;
+    right: -0.75rem;
+    border-left: 0;
+    border-top: 1px solid var(--rail);
+  }
+
+  .process-fill {
+    border-color: var(--color-accent);
+    transform-origin: left;
+  }
+
+  /* Keeps the last description clear of the line dropping beside it. */
+  .process-step:last-child {
+    padding-right: 1.75rem;
+  }
+
+  /* Turns the corner above the care block and drops onto its border. */
+  .process-step:last-child .process-line {
+    right: 0.75rem;
+    bottom: calc(-1 * var(--care-gap));
+    border-top-style: dashed;
+    border-right: 1px dashed var(--rail);
+    border-top-right-radius: var(--radius-card);
+  }
+
+  .process-care {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 2rem;
+    align-items: center;
+    padding: 1.75rem 2rem;
+  }
+
+  .process-care-title {
+    margin-bottom: 0;
+    font-size: 1.375rem;
+  }
+}

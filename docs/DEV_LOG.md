@@ -590,3 +590,9 @@ Following an independent quality review, the owner approved a staged refinement 
 **Decisions.** Project pages moved from the professional portfolio to `/projetos/[slug]` and use the commercial shell, with a permanent redirect from the old path. The page replaces the earlier text-led case study with a three-section template; the record drops the unused technologies, decisions, results and links fields. Homepage cards now open the project page, and the live client site stays one click away.
 
 **Reuse.** Entrance timing comes from `service-entrance-timing.ts`; the presentation uses CSS so it starts with the first paint, and the description holds its CSS entrance until reached when it starts below the fold. The sharing image follows the existing service composition. `ActionLink` gained an `external` option for new-tab links.
+
+### 2026-12-11 - Homepage development process
+
+**Decisions.** The process section left the generic `ContentSection` for its own component so the five steps can share one continuous path. The line stays blue once complete, and the optional care keeps a gray dashed connection so it reads as separate from the mandatory process. Below 64rem the steps reveal as they are reached rather than with a scroll-scrubbed timeline, matching the homepage rule that entrances never replay.
+
+**Reuse.** The heading entrance and easing come from `service-entrance-timing.ts`, and the gates and settle rules follow `projects-motion.ts`.
