@@ -1,5 +1,6 @@
 import { commercialContact } from "@/config/contact";
 import { professionalProfile } from "@/config/professional-profile";
+import { projectDetailPath, type ProjectContent } from "@/config/projects";
 import type { ServiceEditorialContent } from "@/config/service-editorial";
 import { servicesOverviewHref } from "@/config/service-routes";
 import { services, type ServiceContent } from "@/config/services";
@@ -37,6 +38,18 @@ function organization() {
       areaServed: brazil,
       availableLanguage: "pt-BR",
     },
+  };
+}
+
+function breadcrumbs(trail: readonly { name: string; path: string }[]) {
+  return {
+    "@type": "BreadcrumbList",
+    itemListElement: trail.map(({ name, path }, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name,
+      item: absoluteUrl(path),
+    })),
   };
 }
 
@@ -94,15 +107,7 @@ export function buildServiceStructuredData(
           serviceUrl: commercialContact.href,
         },
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: trail.map(({ name, path }, index) => ({
-          "@type": "ListItem",
-          position: index + 1,
-          name,
-          item: absoluteUrl(path),
-        })),
-      },
+      breadcrumbs(trail),
       {
         "@type": "FAQPage",
         mainEntity: questions.map(({ title, description }) => ({
@@ -111,6 +116,37 @@ export function buildServiceStructuredData(
           acceptedAnswer: { "@type": "Answer", text: description },
         })),
       },
+    ],
+  };
+}
+
+// The client's own site is the work; only facts shown on the project page.
+export function buildProjectStructuredData(project: ProjectContent) {
+  const path = projectDetailPath(project.slug);
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CreativeWork",
+        name: project.title,
+        description: project.description,
+        genre: project.category,
+        url: absoluteUrl(path),
+        image: absoluteUrl(project.image.src),
+        inLanguage: "pt-BR",
+        creator: organization(),
+        workExample: {
+          "@type": "WebSite",
+          name: project.title,
+          url: project.url,
+        },
+      },
+      breadcrumbs([
+        { name: "Início", path: "/" },
+        { name: "Projetos", path: "/#trabalhos" },
+        { name: project.title, path },
+      ]),
     ],
   };
 }

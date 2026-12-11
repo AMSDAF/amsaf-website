@@ -2,14 +2,17 @@ import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import robots from "../src/app/robots";
 import sitemap from "../src/app/sitemap";
+import { projects } from "../src/config/projects";
 import { siteSeo } from "../src/config/seo";
 import { serviceEditorialByRoute } from "../src/config/service-editorial";
 import { services } from "../src/config/services";
 import { buildServiceMetadata } from "../src/lib/service-metadata";
 import {
   buildHomeStructuredData,
+  buildProjectStructuredData,
   buildServiceStructuredData,
 } from "../src/lib/structured-data";
+import { generateMetadata } from "../src/app/projetos/[slug]/page";
 
 describe("SEO foundation", () => {
   it("keeps indexing disabled until a real domain is configured", () => {
@@ -45,6 +48,27 @@ describe("SEO foundation", () => {
     }
   });
 
+  it("gives every project its own metadata, sharing image and screenshots", async () => {
+    for (const project of projects) {
+      const metadata = await generateMetadata({
+        params: Promise.resolve({ slug: project.slug }),
+      } as Parameters<typeof generateMetadata>[0]);
+      expect(metadata).toMatchObject({
+        title: `${project.title} | Projetos AMSAF`,
+        description: project.description,
+      });
+      expect(metadata.alternates).toBeUndefined();
+      const images = metadata.openGraph?.images as { url: string }[];
+      const files = [
+        images[0].url,
+        project.image.src,
+        project.gallery.desktop.src,
+        ...project.gallery.mobile.map(({ src }) => src),
+      ];
+      for (const file of files) expect(existsSync(`public${file}`)).toBe(true);
+    }
+  });
+
   it("publishes structured data without unverified business claims", () => {
     const published = JSON.stringify([
       buildHomeStructuredData(),
@@ -54,6 +78,7 @@ describe("SEO foundation", () => {
           serviceEditorialByRoute[service.route],
         ),
       ),
+      ...projects.map(buildProjectStructuredData),
     ]);
 
     expect(published).toContain("Recife");

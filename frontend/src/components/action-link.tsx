@@ -16,6 +16,7 @@ export type ActionVariant = keyof typeof variantStyles;
 
 export function ActionLink({
   "aria-label": ariaLabel,
+  external,
   href,
   label,
   variant = "primary",
@@ -25,6 +26,7 @@ export function ActionLink({
       aria-label={ariaLabel}
       className={`action-target justify-center text-center transition-[color,background-color,border-color] duration-150 ease-[ease] ${variantStyles[variant]}`}
       href={href}
+      {...(external && { target: "_blank", rel: "noopener noreferrer" })}
     >
       {variant === "contact" && (
         <svg
@@ -42,6 +44,24 @@ export function ActionLink({
         </svg>
       )}
       {label}
+      {external && (
+        <>
+          <span className="sr-only"> (abre em nova aba)</span>
+          <svg
+            aria-hidden="true"
+            focusable="false"
+            className="ml-2 size-4 shrink-0"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <path d="M7 17 17 7M7 7h10v10" />
+          </svg>
+        </>
+      )}
     </Link>
   );
 }

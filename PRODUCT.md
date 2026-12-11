@@ -20,7 +20,7 @@ One existing Next.js App Router application in frontend/, using React, TypeScrip
 
 ## Capabilities and Constraints
 
-Public routes: /, /servicos/landing-pages, /servicos/portfolios, /servicos/sites-institucionais, /servicos/sites-comerciais, /contato, /portfolio, and /portfolio/projetos/[slug]. /servicos/portfolios is a commercial service; /portfolio is the professional profile. Approved prices, scopes and terms come from docs/commercial-offer.md; starting prices appear only on the service pages. WhatsApp is the primary contact channel, configured centrally in frontend/src/config/contact.ts. No contact form, artificial scarcity, or manipulative sales tactics.
+Public routes: /, /servicos/landing-pages, /servicos/portfolios, /servicos/sites-institucionais, /servicos/sites-comerciais, /contato, /portfolio, and /projetos/[slug] (/portfolio/projetos/[slug] redirects there). /servicos/portfolios is a commercial service; /portfolio is the professional profile. Approved prices, scopes and terms come from docs/commercial-offer.md; starting prices appear only on the service pages. WhatsApp is the primary contact channel, configured centrally in frontend/src/config/contact.ts. No contact form, artificial scarcity, or manipulative sales tactics.
 
 Current public content is static and typed. Administrative authorization, persistent content/media editing and the providers/runtime proofs are pending AMSAF-018/019/020/042; no provider is selected by this record. Cloudflare is the target to validate, not an established deployment capability. Public indexing is disabled and the canonical domain is unset. Publication has no immediate deadline and needs explicit authorization.
 

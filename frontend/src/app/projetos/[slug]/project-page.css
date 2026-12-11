@@ -1,0 +1,216 @@
+.project-screen {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color-rule);
+  border-radius: var(--radius-card);
+}
+
+.project-presentation {
+  display: grid;
+  gap: 2rem;
+  padding-block: clamp(1.5rem, 4vw, 3.5rem) clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.project-title {
+  margin-top: 1.25rem;
+  font-size: clamp(2.25rem, 1.25rem + 3vw, 4rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  overflow-wrap: anywhere;
+}
+
+.project-subtitle {
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.project-about {
+  display: grid;
+  gap: clamp(2rem, 3vw, 2.75rem);
+  padding-block: clamp(2.75rem, 5vw, 4.5rem);
+}
+
+.project-story,
+.project-story-copy {
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* One desktop view above two mobile views; a single equal-height row from 40rem,
+   where the columns follow each screen's proportions. */
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 0.75rem;
+}
+
+.project-gallery > * {
+  aspect-ratio: 0.462;
+  object-fit: cover;
+  object-position: top;
+}
+
+.project-gallery > :first-child {
+  grid-column: 1 / -1;
+  aspect-ratio: 1.6;
+}
+
+.project-features {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.project-closing {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+  padding-block: clamp(2rem, 3.5vw, 3rem);
+}
+
+.project-closing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+}
+
+/* White label, as in the header and the service pages' closing action. */
+.project-closing-actions > :first-child {
+  background: color-mix(in srgb, var(--color-accent) 92%, black);
+  color: white;
+}
+
+.project-closing-actions > :first-child:hover {
+  background: color-mix(in srgb, var(--color-accent) 94%, black);
+}
+
+.project-closing-actions > :first-child:active {
+  background: color-mix(in srgb, var(--color-accent) 84%, black);
+}
+
+@media (width >= 40rem) {
+  .project-story-copy,
+  .project-features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2rem;
+  }
+
+  .project-gallery {
+    grid-template-columns: minmax(0, 1.6fr) repeat(2, minmax(0, 0.462fr));
+    gap: clamp(0.75rem, 2vw, 1.5rem);
+  }
+
+  .project-gallery > :first-child {
+    grid-column: auto;
+  }
+}
+
+@media (width >= 64rem) {
+  .project-presentation,
+  .project-story {
+    grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.6fr);
+    column-gap: clamp(2rem, 4vw, 3.5rem);
+  }
+
+  .project-presentation {
+    align-items: center;
+  }
+
+  .project-features {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* The presentation enters with the first paint: label, masked title, copy and
+   action in sequence, while the screen arrives alongside (homepage timing). */
+@media (prefers-reduced-motion: no-preference) {
+  .project-intro > *,
+  .project-presentation > .project-screen {
+    animation: project-rise 800ms cubic-bezier(0.38, 0, 0.28, 1) backwards;
+  }
+
+  .project-intro > :nth-child(1) {
+    --project-rise: 12px;
+    animation-duration: 600ms;
+  }
+
+  .project-intro > h1 {
+    animation-name: project-title;
+    animation-duration: 1100ms;
+    animation-delay: 80ms;
+  }
+
+  .project-intro > :nth-child(3) {
+    animation-delay: 460ms;
+  }
+
+  .project-intro > :nth-child(4) {
+    animation-duration: 750ms;
+    animation-delay: 620ms;
+  }
+
+  .project-presentation > .project-screen {
+    --project-rise: 32px;
+    animation-duration: 1000ms;
+    animation-delay: 240ms;
+  }
+
+  /* Usually visible in the first viewport, so it follows the presentation.
+     Further down the page, the script holds it until it is reached. */
+  .project-story h2 {
+    animation: project-title 1100ms cubic-bezier(0.38, 0, 0.28, 1) 700ms
+      backwards;
+  }
+
+  .project-story h2 .text-accent {
+    animation: project-accent 900ms cubic-bezier(0.38, 0, 0.28, 1) 1350ms
+      backwards;
+  }
+
+  .project-story-copy > * {
+    animation: project-rise 800ms cubic-bezier(0.38, 0, 0.28, 1) 1160ms
+      backwards;
+  }
+
+  .project-story-copy > :nth-child(2) {
+    animation-delay: 1320ms;
+  }
+
+  @media (width >= 64rem) {
+    .project-presentation > .project-screen {
+      --project-rise: 0px;
+      --project-shift: 40px;
+    }
+  }
+}
+
+@keyframes project-rise {
+  from {
+    opacity: 0;
+    transform: translate(var(--project-shift, 0px), var(--project-rise, 20px));
+  }
+}
+
+@keyframes project-accent {
+  from {
+    color: var(--color-accent-text);
+  }
+}
+
+@keyframes project-title {
+  from {
+    clip-path: inset(0 -4% 100% -4%);
+    transform: translateY(32px);
+  }
+  to {
+    clip-path: inset(-12% -4% -18% -4%);
+    transform: none;
+  }
+}

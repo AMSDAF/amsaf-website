@@ -123,7 +123,7 @@
 
   .completed-projects-card:hover .completed-projects-arrow,
   .completed-projects-card:has(:focus-visible) .completed-projects-arrow {
-    transform: translate(2px, -2px);
+    transform: translateX(3px);
   }
 }
 

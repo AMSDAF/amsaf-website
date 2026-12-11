@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { projects } from "@/config/projects";
+import Link from "next/link";
+import { projectDetailPath, projects } from "@/config/projects";
 import { ProjectsCarousel } from "./projects-carousel";
 import "./completed-projects.css";
 
@@ -21,57 +22,51 @@ export function CompletedProjects() {
           </p>
         </div>
         <ProjectsCarousel>
-          {projects.map(
-            ({ slug, title, showcase }) =>
-              showcase && (
-                <li className="completed-projects-item" key={slug}>
-                  <article className="completed-projects-card">
-                    <Image
-                      alt={showcase.image.alt}
-                      className="completed-projects-image"
-                      height={showcase.image.height}
-                      sizes="(min-width: 26rem) 384px, calc(100vw - 2rem)"
-                      src={showcase.image.src}
-                      width={showcase.image.width}
-                    />
-                    <div className="completed-projects-body">
-                      <div className="flex items-center justify-between gap-4">
-                        <p className="font-mono text-label text-content-muted">
-                          {showcase.category}
-                        </p>
-                        <svg
-                          aria-hidden="true"
-                          className="completed-projects-arrow"
-                          fill="none"
-                          focusable="false"
-                          stroke="currentColor"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          strokeWidth="1.5"
-                          viewBox="0 0 24 24"
-                        >
-                          <path d="M7 17 17 7M7 7h10v10" />
-                        </svg>
-                      </div>
-                      <h3 className="completed-projects-title font-display">
-                        <a
-                          className="completed-projects-link"
-                          href={showcase.url}
-                          rel="noopener noreferrer"
-                          target="_blank"
-                        >
-                          {title}
-                          <span className="sr-only"> (abre em nova aba)</span>
-                        </a>
-                      </h3>
-                      <p className="completed-projects-description text-content-muted">
-                        {showcase.description}
-                      </p>
-                    </div>
-                  </article>
-                </li>
-              ),
-          )}
+          {projects.map(({ slug, title, category, description, image }) => (
+            <li className="completed-projects-item" key={slug}>
+              <article className="completed-projects-card">
+                <Image
+                  alt={image.alt}
+                  className="completed-projects-image"
+                  height={image.height}
+                  sizes="(min-width: 26rem) 384px, calc(100vw - 2rem)"
+                  src={image.src}
+                  width={image.width}
+                />
+                <div className="completed-projects-body">
+                  <div className="flex items-center justify-between gap-4">
+                    <p className="font-mono text-label text-content-muted">
+                      {category}
+                    </p>
+                    <svg
+                      aria-hidden="true"
+                      className="completed-projects-arrow"
+                      fill="none"
+                      focusable="false"
+                      stroke="currentColor"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth="1.5"
+                      viewBox="0 0 24 24"
+                    >
+                      <path d="M4 12h16m-6-6 6 6-6 6" />
+                    </svg>
+                  </div>
+                  <h3 className="completed-projects-title font-display">
+                    <Link
+                      className="completed-projects-link"
+                      href={projectDetailPath(slug)}
+                    >
+                      {title}
+                    </Link>
+                  </h3>
+                  <p className="completed-projects-description text-content-muted">
+                    {description}
+                  </p>
+                </div>
+              </article>
+            </li>
+          ))}
         </ProjectsCarousel>
       </div>
     </section>

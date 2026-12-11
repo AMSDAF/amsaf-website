@@ -56,9 +56,7 @@ describe("Portfolio project catalog", () => {
 
     for (const project of projects) {
       expect(findProjectBySlug(project.slug)).toBe(project);
-      expect(projectDetailPath(project.slug)).toBe(
-        `/portfolio/projetos/${project.slug}`,
-      );
+      expect(projectDetailPath(project.slug)).toBe(`/projetos/${project.slug}`);
     }
   });
 

@@ -589,7 +589,7 @@ The specification covers each acceptance item:
 
 **Dependencies.** AMSAF-041 and approved professional patterns from AMSAF-035.
 
-**Current acceptance.** 036-A /portfolio/projetos/emilly-araujo-fotografia, including title, summary, case and return. Approve whole-page composition; render only verified available optional sections; unknown slugs remain 404.
+**Current acceptance.** 036-A /projetos/emilly-araujo-fotografia (moved from /portfolio/projetos/ with a permanent redirect), including title, summary, case and return. Approve whole-page composition; render only verified available optional sections; unknown slugs remain 404.
 
 **Independent tracking.** Each named subtask is Planned, with structure implemented, content pending final review, visual approval pending, and current quality evidence pending. Update each subtask separately using the [acceptance matrix](FRONTEND_WORKFLOW.md#acceptance-record); the parent remains open until every subtask is accepted.
 
@@ -597,7 +597,9 @@ The specification covers each acceptance item:
 
 | Subtask | Surface | Status | Final content / visual / quality |
 | --- | --- | --- | --- |
-| AMSAF-036-A | Emilly case and final project-detail page | Planned | Pending / Pending / Pending |
+| AMSAF-036-A | Commercial project page at `/projetos/emilly-araujo-fotografia` | Done | Approved / Approved 2026-12-11 / Passed |
+
+**AMSAF-036-A acceptance (2026-12-11).** The owner approved the three-section template, the final need and solution copy, the `/projetos/[slug]` routing and the motion, on the uncommitted working tree based on `ead2e38`. `/portfolio/projetos/[slug]` redirects with HTTP 308; the homepage card and `/portfolio` link to the new page; "Visitar site" opens the client site in a new tab; unknown slugs return 404. Metadata includes the project title, description, a 1200x630 sharing image and, once the domain is configured, the canonical URL; JSON-LD publishes CreativeWork and BreadcrumbList; the sitemap lists the page when indexing is enabled. Reused the earlier Edge checks at 320, 375, 768, 1024, 1280 and 1440 px (no horizontal overflow, 404, redirect, card navigation) and the motion checks (desktop, mobile, reduced motion, interruption, no replay). Final lint, types, 21 unit tests and the production build passed. Cross-browser and physical-device validation remain under AMSAF-044; canonical and absolute sharing URLs depend on the official domain under AMSAF-017 and AMSAF-022.
 
 ##### Historical delivery and evidence
 **Historical status.** Done. The project owner visually approved the project detail page on desktop and mobile on 2026-11-09.

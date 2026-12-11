@@ -23,7 +23,7 @@ M1 structure and shared foundations are delivered. The homepage Hero has final s
 
 **Status.** Done. Local verification is recorded in [AMSAF-014](BACKLOG.md#amsaf-014--verify-the-complete-m1-structure).
 
-**Scope.** Use static, typed content to deliver the [approved public route map](ARCHITECTURE.md#approved-public-routes), including the commercial homepage, four dedicated product pages, `/contato`, `/portfolio`, and dynamic project details at `/portfolio/projetos/[slug]`. Apply the approved structural inventory and reuse Foundation components where they fit. Final identity, advanced interactions, production integrations, admin, and deployment belong to later milestones.
+**Scope.** Use static, typed content to deliver the [approved public route map](ARCHITECTURE.md#approved-public-routes), including the commercial homepage, four dedicated product pages, `/contato`, `/portfolio`, and dynamic project details at `/projetos/[slug]` (moved from `/portfolio/projetos/[slug]` on 2026-12-11). Apply the approved structural inventory and reuse Foundation components where they fit. Final identity, advanced interactions, production integrations, admin, and deployment belong to later milestones.
 
 **Success criteria**
 

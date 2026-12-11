@@ -6,7 +6,6 @@ const titleStyles = {
   default: "max-w-[12ch] text-display-xl",
   contact: "max-w-[18ch] text-display-xl",
   name: "max-w-[8ch] text-display-name",
-  detail: "max-w-[18ch] text-display-lg",
 };
 
 interface HeroProps {
@@ -20,7 +19,7 @@ interface HeroProps {
 
 export function Hero({ content, children, titleStyle = "default" }: HeroProps) {
   const centered = titleStyle === "contact";
-  const splitIntroduction = titleStyle === "name" || titleStyle === "detail";
+  const splitIntroduction = titleStyle === "name";
 
   return (
     <section

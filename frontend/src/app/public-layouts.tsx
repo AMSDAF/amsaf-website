@@ -15,10 +15,6 @@ const services = { href: servicesOverviewHref, label: "Serviços" };
 const work = { href: "/#trabalhos", label: "Trabalhos" };
 const portfolio = { href: "/portfolio", label: "Portfólio profissional" };
 const returnToServices = { href: services.href, label: "Voltar aos serviços" };
-const returnToProjects = {
-  href: "/portfolio#projetos",
-  label: "Voltar aos projetos",
-};
 
 const commercialHeader = {
   brand: commercialBrand,
@@ -91,18 +87,6 @@ export function PortfolioLayout({ children }: { children: ReactNode }) {
         returnToServices,
       ]}
       footerLinks={[returnToServices]}
-    >
-      {children}
-    </SiteShell>
-  );
-}
-
-export function ProjectLayout({ children }: { children: ReactNode }) {
-  return (
-    <SiteShell
-      brand={professionalBrand}
-      returnLink={returnToProjects}
-      footerLinks={[returnToProjects]}
     >
       {children}
     </SiteShell>

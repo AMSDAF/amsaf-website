@@ -70,7 +70,7 @@ Service detail pages use the `/servicos` namespace. All four pages share `app/se
 
 ## Search and sharing metadata
 
-`lib/site-metadata.ts` builds page titles, descriptions and Open Graph data; Next.js derives the Twitter card from them. The 1200x630 images in `public/sharing/` keep the brand and headline inside the central 630px square, so they survive square cropping. `lib/structured-data.ts` emits JSON-LD for the homepage (Organization, WebSite) and service pages (Service, BreadcrumbList, FAQPage) from existing configuration. AMSAF is described as an Organization serving Recife and its metropolitan region first, with online service throughout Brazil and no implied physical presence elsewhere; registration, address, opening hours, reviews and credentials must not be added without verified facts.
+`lib/site-metadata.ts` builds page titles, descriptions and Open Graph data; Next.js derives the Twitter card from them. The 1200x630 images in `public/sharing/` keep the brand and headline inside the central 630px square, so they survive square cropping. `lib/structured-data.ts` emits JSON-LD for the homepage (Organization, WebSite) service pages (Service, BreadcrumbList, FAQPage) and project pages (CreativeWork with the client site as `workExample`, BreadcrumbList) from existing configuration. AMSAF is described as an Organization serving Recife and its metropolitan region first, with online service throughout Brazil and no implied physical presence elsewhere; registration, address, opening hours, reviews and credentials must not be added without verified facts.
 
 Absolute URLs (canonical, `og:url`, sharing images, structured-data URLs) depend on `siteSeo.siteUrl`, which stays undefined until publication. Indexing remains disabled.
 
@@ -89,9 +89,11 @@ Benefits uses `BenefitsMotion` for a finite reading sequence and a single 2400ms
 | `/servicos/sites-comerciais`                | Commercial Websites service.                                         |
 | `/contato`                   | Contact guidance and primary WhatsApp action. No contact form.       |
 | `/portfolio`                 | Antônio Marcos's professional profile and verified project listing.  |
-| `/portfolio/projetos/[slug]` | Shared project detail structure backed by a project-specific record. |
+| `/projetos/[slug]`           | Commercial project page backed by a project-specific record. `/portfolio/projetos/[slug]` redirects here permanently. |
 
-M1 uses static, typed project records with unique slugs. The portfolio listing and detail route read the same records. The build prerenders a detail page for each approved slug, and unknown slugs return HTTP 404. Each detail presents its project-specific content and renders optional technologies, decisions, results, links, and images when the record provides them. Persistence/provider decisions belong to AMSAF-018; full hosting/publication verification belongs to AMSAF-017.
+M1 uses static, typed project records with unique slugs. The portfolio listing and detail route read the same records. The build prerenders a detail page for each approved slug, and unknown slugs return HTTP 404. Each page uses one three-section template: presentation, about the project and closing. Persistence/provider decisions belong to AMSAF-018; full hosting/publication verification belongs to AMSAF-017.
+
+**Adding a commercial project.** Project pages need no structural change: add one record to `config/projects.ts` (category, description, need, solution, characteristics and the live URL, verified against the client site), three screenshots in `public/gallery/projects/` (16:9 main view, 16:10 desktop view, two 390:844 mobile views) and a 1200x630 sharing image at `public/sharing/projetos/<slug>.jpg` that follows the service sharing composition. The homepage card, page, metadata, canonical URL, sitemap entry and JSON-LD derive from the record. Unit tests check that every referenced image exists.
 
 | Location                   | Current responsibility                                                                                       |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------ |
@@ -108,7 +110,7 @@ The browser regression in `frontend/tests/browser/` checks the introduction on `
 
 Indexing is currently disabled and the canonical site URL is unset. The layout uses the indexing flag, robots disallows crawling, and the sitemap function returns no entries. When authorized for production, keep route metadata, robots, and sitemap aligned with the central policy. Include the fixed public URLs and concrete published project URLs in the production sitemap and keep previews non-indexable. Protect private resources through authorization.
 
-Each of the eight approved public route patterns uses a route layout with `SiteShell` to render the header, main landmark, and footer. The four services share a composition. Home and contact share the commercial composition. The portfolio page lives in `app/portfolio/(profile)/`. The project detail page belongs under `app/portfolio/projetos/` so their shells are siblings. The profile route group resolves to `/portfolio`.
+Each of the eight approved public route patterns uses a route layout with `SiteShell` to render the header, main landmark, and footer. The four services share a composition. Home and contact share the commercial composition. The portfolio page lives in `app/portfolio/(profile)/`. Project pages live in `app/projetos/` and use the commercial composition. The profile route group resolves to `/portfolio`.
 
 M2 uses the root layout and global styles for one dark visual foundation, with route layouts supplying distinct navigation. The mobile disclosure belongs in the shared shell. The root 404 uses the commercial composition, which supplies its single main landmark and skip link. See [EPIC-02](BACKLOG.md#epic-02--visual-identity-m2).
 
