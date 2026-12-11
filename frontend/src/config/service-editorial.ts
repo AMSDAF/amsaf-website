@@ -733,7 +733,7 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
     {
       title: "Quais funcionalidades não fazem parte do escopo inicial?",
       description:
-        "Gerenciamento de catálogo, controle de estoque, sistemas de pedidos e integrações externas não fazem parte do escopo inicial e podem ser avaliados em um orçamento personalizado. O Site Comercial não realiza vendas online: os pedidos são encaminhados para o seu WhatsApp.",
+        "Gerenciamento de catálogo, controle de estoque, sistemas de pedidos e integrações externas não fazem parte do escopo inicial e podem ser avaliados em um orçamento personalizado. O Site Comercial não possui checkout ou processamento de pagamentos integrado. As consultas e os pedidos são encaminhados para o seu WhatsApp.",
     },
     ...sharedQuestions,
     {

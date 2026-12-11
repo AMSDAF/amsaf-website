@@ -19,6 +19,7 @@ export interface ServiceContent {
 // Deliverables, boundaries and responsibilities shared by every service.
 export const commonServiceScope: readonly string[] = [
   "Design personalizado, alinhado à identidade e aos objetivos do negócio.",
+  "Redação e organização dos textos com base nas informações do seu negócio.",
   "Desenvolvimento responsivo para computadores, tablets e celulares.",
   "Otimização básica para mecanismos de busca.",
   "Configuração do domínio.",
