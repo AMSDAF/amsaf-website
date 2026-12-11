@@ -10,17 +10,34 @@ export interface ServiceContent {
   summary: string;
   audience: string;
   baseScope: readonly string[];
-  scopeNote?: string;
+  customScope: readonly string[];
   startingPriceInCentavos: number;
   monthlyMaintenanceInCentavos: number;
   contact: LinkContent;
 }
 
-export const serviceProposalNote =
-  "Uma proposta personalizada define as entregas e o valor final de acordo com o que você precisa.";
+// Deliverables, boundaries and responsibilities shared by every service.
+export const commonServiceScope: readonly string[] = [
+  "Design personalizado, alinhado à identidade e aos objetivos do negócio.",
+  "Desenvolvimento responsivo para computadores, tablets e celulares.",
+  "Otimização básica para mecanismos de busca.",
+  "Configuração do domínio.",
+  "Publicação do site.",
+];
 
-export const serviceMaintenanceNote =
-  "A manutenção mensal é opcional e cobre hospedagem, monitoramento e suporte técnico conforme combinado. Você também pode gerenciar sua própria hospedagem.";
+export const serviceScopeNote =
+  "As entregas incluídas correspondem ao escopo inicial do serviço. A quantidade de páginas, produtos, conteúdos e funcionalidades é definida na proposta personalizada, conforme as necessidades do projeto.";
+
+export const serviceExternalCostsNote =
+  "O registro e a renovação do domínio e os custos de hospedagem são separados do valor de desenvolvimento. As condições de hospedagem e manutenção opcional são definidas na proposta.";
+
+export const serviceContentNote = {
+  title: "Conteúdo desenvolvido com você",
+  description:
+    "Você não precisa entregar textos prontos. A AMSAF estrutura, escreve e adapta o conteúdo a partir das informações que você compartilha, e você revisa e aprova o resultado.",
+  boundary:
+    "Logotipo, fotografias e outros materiais existentes são enviados por você. A criação de marca ou identidade visual, a produção fotográfica profissional e os serviços especializados de conteúdo não fazem parte do escopo inicial.",
+} as const;
 
 export const landingPagesService: ServiceContent = {
   route: servicePaths.landingPages,
@@ -30,10 +47,15 @@ export const landingPagesService: ServiceContent = {
   audience:
     "Profissionais que querem divulgar um serviço, uma oferta, uma campanha, um curso ou um evento.",
   baseScope: [
-    "Uma página responsiva organizada em seções",
-    "Botão de contato direto pelo WhatsApp",
-    "Configuração do domínio e publicação",
-    "Otimização básica para mecanismos de busca.",
+    "Uma página personalizada dedicada à apresentação de uma oferta, produto ou serviço.",
+    "Seções organizadas estrategicamente para apresentar benefícios e diferenciais.",
+    "Chamadas para ação direcionadas ao WhatsApp ou a outro destino definido na proposta.",
+  ],
+  customScope: [
+    "Formulários.",
+    "Integrações externas.",
+    "Páginas adicionais.",
+    "Experiências 3D e recursos interativos avançados.",
   ],
   startingPriceInCentavos: 75000,
   monthlyMaintenanceInCentavos: 4990,
@@ -48,14 +70,17 @@ export const portfoliosService: ServiceContent = {
   audience:
     "Fotógrafos, designers, artistas, arquitetos e outros profissionais que precisam apresentar seus trabalhos.",
   baseScope: [
-    "Galeria responsiva de trabalhos",
-    "Página sobre o profissional",
-    "Informações de contato e links para redes sociais",
-    "Configuração do domínio e publicação.",
-    "Otimização básica para mecanismos de busca.",
+    "Página inicial para apresentação profissional.",
+    "Galeria organizada para exposição de trabalhos e projetos.",
+    "Página de apresentação da trajetória profissional.",
+    "Área de contato e direcionamento para redes sociais.",
   ],
-  scopeNote:
-    "Registro e renovação do domínio e custos recorrentes de hospedagem não estão incluídos no preço de desenvolvimento.",
+  customScope: [
+    "Páginas individuais de projetos.",
+    "Gerenciamento de conteúdo.",
+    "Galerias avançadas.",
+    "Experiências interativas personalizadas.",
+  ],
   startingPriceInCentavos: 109000,
   monthlyMaintenanceInCentavos: 7990,
   contact: commercialContact,
@@ -64,12 +89,23 @@ export const portfoliosService: ServiceContent = {
 export const institutionalWebsitesService: ServiceContent = {
   route: servicePaths.institutionalWebsites,
   label: "Sites Institucionais",
-  summary: "Um site para apresentar sua empresa e facilitar o contato.",
+  summary:
+    "Um espaço próprio para apresentar a história, a equipe e a atuação da sua empresa e facilitar o contato.",
   audience:
     "Empresas que precisam explicar quem são, o que fazem e como entrar em contato.",
   baseScope: [
-    "Páginas internas de serviços, equipe, localização e contato",
-    "Otimização básica para mecanismos de busca",
+    "Página inicial de apresentação institucional.",
+    "Página dedicada à história, identidade e valores da empresa.",
+    "Apresentação dos serviços e áreas de atuação.",
+    "Apresentação da equipe, quando aplicável.",
+    "Informações de localização e canais de contato.",
+  ],
+  customScope: [
+    "Páginas adicionais.",
+    "Formulários personalizados.",
+    "Integrações.",
+    "Áreas restritas.",
+    "Gerenciamento de conteúdo.",
   ],
   startingPriceInCentavos: 159000,
   monthlyMaintenanceInCentavos: 11990,
@@ -84,15 +120,18 @@ export const commercialWebsitesService: ServiceContent = {
   audience:
     "Empresas que querem apresentar produtos ou serviços e receber consultas ou pedidos.",
   baseScope: [
-    "Implementação responsiva para celulares, tablets e computadores.",
-    "Catálogo ou cardápio digital responsivo",
-    "Páginas por categoria",
+    "Página inicial de apresentação do negócio.",
+    "Catálogo de produtos, serviços ou cardápio digital.",
+    "Organização da oferta por categorias.",
     "Encaminhamento de consultas e pedidos pelo WhatsApp.",
-    "Otimização básica para mecanismos de busca.",
-    "Configuração do domínio e publicação.",
+    "Informações de localização, horários e atendimento.",
   ],
-  scopeNote:
-    "Os custos de registro e renovação do domínio e de hospedagem recorrente não estão incluídos no preço de desenvolvimento.",
+  customScope: [
+    "Gerenciamento de catálogo.",
+    "Controle de estoque.",
+    "Sistemas de pedidos.",
+    "Integrações externas.",
+  ],
   startingPriceInCentavos: 199000,
   monthlyMaintenanceInCentavos: 16990,
   contact: commercialContact,

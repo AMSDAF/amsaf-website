@@ -71,6 +71,25 @@ export interface EditorialServicePageProps {
   editorial: ServiceEditorialContent;
 }
 
+// Answers shared by every service, so commercial terms stay consistent.
+const sharedQuestions: readonly EditorialItem[] = [
+  {
+    title: "Preciso fornecer os textos e as imagens do site?",
+    description:
+      "Você não precisa entregar textos prontos. A AMSAF desenvolve e organiza os textos a partir das informações que você compartilha, e você pode revisar e solicitar ajustes durante o desenvolvimento. Materiais próprios, como logotipo e fotografias existentes, são fornecidos por você.",
+  },
+  {
+    title: "O domínio e a hospedagem estão incluídos?",
+    description:
+      "A configuração do domínio e a publicação do site estão incluídas. O registro e a renovação do domínio e os custos de hospedagem são separados do valor de desenvolvimento. As condições de hospedagem são definidas na proposta.",
+  },
+  {
+    title: "Preciso contratar a manutenção mensal?",
+    description:
+      "Não. A manutenção é opcional e suas condições são definidas na proposta. Conforme o que for combinado, ela pode incluir hospedagem, monitoramento e suporte técnico. Você também pode gerenciar sua própria hospedagem.",
+  },
+];
+
 export const institutionalServiceEditorial: ServiceEditorialContent = {
   headline: "A identidade da sua empresa merece um",
   headlineAccent: "espaço próprio.",
@@ -185,7 +204,13 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
     {
       title: "Meu site terá uma identidade visual própria?",
       description:
-        "O projeto considera a identidade, os objetivos e as particularidades da sua empresa. A proposta define a apresentação e as entregas que farão parte do desenvolvimento.",
+        "O design do site é personalizado e parte da identidade que sua empresa já possui, como logotipo, cores e linguagem. A criação de uma marca ou de uma nova identidade visual não faz parte do escopo inicial.",
+    },
+    {
+      title:
+        "Qual é a diferença entre um Site Institucional e um Site Comercial?",
+      description:
+        "O Site Institucional apresenta a empresa: sua história, seus valores, sua equipe e suas áreas de atuação. O Site Comercial apresenta a oferta: produtos ou serviços organizados em catálogo ou cardápio, com contato pelo WhatsApp. Se a prioridade é transmitir credibilidade, o institucional costuma ser o caminho. Se é mostrar o que você vende e receber consultas, o comercial atende melhor.",
     },
     {
       title: "O site funcionará em celulares e tablets?",
@@ -195,25 +220,21 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
     {
       title: "Meu site poderá aparecer no Google?",
       description:
-        "O escopo base inclui otimização básica para mecanismos de busca, como o Google e outros buscadores. Isso prepara as páginas para serem encontradas, sem garantir posições nos resultados.",
+        "O escopo inicial inclui otimização básica para mecanismos de busca, como o Google e outros buscadores. Isso prepara as páginas para serem encontradas, sem garantir posições nos resultados.",
     },
     {
       title: "Posso adicionar novas páginas e funcionalidades futuramente?",
       description:
         "Novas páginas, funcionalidades e reformulações podem ser avaliadas em uma proposta separada. As entregas e os valores são combinados antes de cada ampliação.",
     },
-    {
-      title: "Preciso contratar a manutenção mensal?",
-      description:
-        "Não. A manutenção é opcional e cobre hospedagem, monitoramento e suporte técnico conforme combinado. Você também pode gerenciar sua própria hospedagem.",
-    },
+    ...sharedQuestions,
     {
       title: "Qual é o prazo de desenvolvimento?",
       description:
         "O prazo é definido na proposta, conforme as páginas, o conteúdo e as necessidades do projeto.",
     },
     {
-      title: "Como funciona a contratação?",
+      title: "Como funciona a contratação e o pagamento?",
       description:
         "A conversa começa pelo WhatsApp. A proposta personalizada define escopo, prazo e valor final. O pagamento prevê 50% de entrada, com o saldo e possíveis parcelas negociados na proposta.",
     },
@@ -356,7 +377,7 @@ export const landingPagesEditorial: ServiceEditorialContent = {
     {
       title: "A página funcionará em celulares e tablets?",
       description:
-        "Sim. O escopo base inclui uma página responsiva, adaptada para celulares, tablets e computadores.",
+        "Sim. O escopo inicial inclui uma página responsiva, adaptada para celulares, tablets e computadores.",
     },
     {
       title: "Minha Landing Page poderá aparecer no Google?",
@@ -366,13 +387,9 @@ export const landingPagesEditorial: ServiceEditorialContent = {
     {
       title: "Posso incluir formulários ou outras integrações?",
       description:
-        "Essas necessidades são avaliadas na proposta. O escopo base inclui contato direto pelo WhatsApp; outras funcionalidades precisam ter suas entregas e valores definidos antes da contratação.",
+        "Sim, mediante orçamento personalizado. O escopo inicial inclui chamadas para ação direcionadas ao WhatsApp ou a outro destino definido na proposta; formulários, integrações e outras funcionalidades têm suas entregas e valores combinados antes da contratação.",
     },
-    {
-      title: "Preciso contratar a manutenção mensal?",
-      description:
-        "Não. A manutenção é opcional e cobre hospedagem, monitoramento e suporte técnico conforme combinado. Você também pode gerenciar sua própria hospedagem.",
-    },
+    ...sharedQuestions,
     {
       title: "Qual é o prazo de desenvolvimento?",
       description:
@@ -528,7 +545,7 @@ export const portfoliosEditorial: ServiceEditorialContent = {
     {
       title: "O Portfólio funcionará em celulares e tablets?",
       description:
-        "Sim. O escopo base inclui uma galeria responsiva, adaptada para apresentar seus trabalhos em celulares, tablets e computadores.",
+        "Sim. O escopo inicial inclui uma galeria responsiva, adaptada para apresentar seus trabalhos em celulares, tablets e computadores.",
     },
     {
       title: "Poderei adicionar novos trabalhos depois?",
@@ -543,13 +560,9 @@ export const portfoliosEditorial: ServiceEditorialContent = {
     {
       title: "Posso ter uma página para cada projeto?",
       description:
-        "Sim, essa possibilidade pode ser avaliada na proposta. O escopo base inclui a galeria de trabalhos, a página sobre o profissional e as informações de contato. Páginas individuais de projetos têm suas entregas e valores definidos separadamente.",
+        "Sim, essa possibilidade pode ser avaliada na proposta. O escopo inicial inclui a página inicial, a galeria de trabalhos, a página sobre sua trajetória e a área de contato. Páginas individuais de projetos têm suas entregas e valores definidos separadamente.",
     },
-    {
-      title: "Preciso contratar a manutenção mensal?",
-      description:
-        "Não. A manutenção é opcional e cobre hospedagem, monitoramento e suporte técnico conforme combinado. Você também pode gerenciar sua própria hospedagem.",
-    },
+    ...sharedQuestions,
     {
       title: "Qual é o prazo de desenvolvimento?",
       description:
@@ -685,7 +698,7 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
     {
       title: "Qual é a diferença entre um Site Comercial e um e-commerce?",
       description:
-        "Um Site Comercial apresenta os produtos, serviços e informações de um negócio, facilitando consultas e pedidos por canais como o WhatsApp. Já um e-commerce permite que o cliente realize compras diretamente pelo site, com recursos como carrinho, checkout e pagamentos online.\n\nEnquanto o Site Comercial aproxima o cliente do negócio e facilita o atendimento, o e-commerce oferece uma estrutura para realizar vendas diretamente pela internet.",
+        "Um Site Comercial apresenta os produtos, serviços e informações de um negócio, facilitando consultas e pedidos por canais como o WhatsApp. Já um e-commerce permite que o cliente realize compras diretamente pelo site, com recursos como carrinho, checkout e pagamentos online. No Site Comercial, o pedido chega como mensagem no WhatsApp e a venda é concluída no atendimento.\n\nEnquanto o Site Comercial aproxima o cliente do negócio e facilita o atendimento, o e-commerce oferece uma estrutura para realizar vendas diretamente pela internet.",
     },
     {
       title: "Meu negócio precisa ter um endereço físico?",
@@ -715,18 +728,14 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
     {
       title: "Poderei atualizar produtos, preços e horários depois?",
       description:
-        "Sim. Seu site pode acompanhar as mudanças do seu negócio. As formas de atualização são definidas conforme suas necessidades, podendo incluir atualizações pontuais ou uma solução personalizada de gerenciamento de conteúdo. O painel administrativo não faz parte do escopo base.",
+        "Sim. Seu site pode acompanhar as mudanças do seu negócio. As formas de atualização são definidas conforme suas necessidades, podendo incluir atualizações pontuais ou uma solução personalizada de gerenciamento de conteúdo. O gerenciamento de catálogo não faz parte do escopo inicial.",
     },
     {
-      title: "Quais funcionalidades não fazem parte do escopo base?",
+      title: "Quais funcionalidades não fazem parte do escopo inicial?",
       description:
-        "Carrinho, checkout, pagamentos online, gestão de estoque, sistemas de delivery, painel administrativo e integrações avançadas não fazem parte do escopo base. Essas necessidades exigem avaliação e proposta próprias.",
+        "Gerenciamento de catálogo, controle de estoque, sistemas de pedidos e integrações externas não fazem parte do escopo inicial e podem ser avaliados em um orçamento personalizado. O Site Comercial não realiza vendas online: os pedidos são encaminhados para o seu WhatsApp.",
     },
-    {
-      title: "Preciso contratar a manutenção mensal?",
-      description:
-        "Não. A manutenção é opcional e cobre hospedagem, monitoramento e suporte técnico conforme combinado. Você também pode gerenciar sua própria hospedagem.",
-    },
+    ...sharedQuestions,
     {
       title: "Qual é o prazo de desenvolvimento?",
       description:

@@ -451,8 +451,20 @@
   left: 0;
   right: 0;
 }
+.service-editorial-scopeBlock {
+  display: grid;
+  align-content: start;
+  gap: 2rem;
+}
 .service-editorial-scopeBlock p {
   margin-top: 1rem;
+}
+.service-editorial-scopeBlock h4 {
+  margin-top: 1.25rem;
+  font-weight: 600;
+}
+.service-editorial-scopeBlock .service-editorial-scopeNote {
+  font-size: var(--text-body-sm);
 }
 .service-editorial-scopeList {
   margin-top: 1rem;
@@ -750,6 +762,11 @@
   }
   .service-editorial-actions {
     flex-direction: column;
+  }
+}
+@media (48rem <= width < 64rem) {
+  .service-editorial-scopeBlock {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (40rem <= width < 64rem) {

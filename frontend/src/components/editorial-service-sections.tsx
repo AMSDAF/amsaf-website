@@ -12,7 +12,12 @@ import { BenefitsMotion } from "@/components/benefits-motion";
 import { ServiceDemonstration } from "@/components/service-demonstration";
 import { ServiceFaq } from "@/components/service-faq";
 import type { EditorialServicePageProps } from "@/config/service-editorial";
-import { serviceProposalNote } from "@/config/services";
+import {
+  commonServiceScope,
+  serviceContentNote,
+  serviceExternalCostsNote,
+  serviceScopeNote,
+} from "@/config/services";
 import { formatBrl } from "@/lib/format-brl";
 
 function EditorialSection({
@@ -234,22 +239,45 @@ export function ServiceScopeSection({
           aria-hidden="true"
         />
         <div className="service-editorial-scopeBlock">
-          <h3>O que está incluído</h3>
-          <ul className="service-editorial-scopeList" role="list">
-            {service.baseScope.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
-          {service.scopeNote && <p>{service.scopeNote}</p>}
+          <div>
+            <h3>O que está incluído</h3>
+            <ul className="service-editorial-scopeList" role="list">
+              {service.baseScope.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3>Em todo projeto AMSAF</h3>
+            <ul className="service-editorial-scopeList" role="list">
+              {commonServiceScope.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <p className="service-editorial-scopeNote">
+              {serviceExternalCostsNote}
+            </p>
+          </div>
         </div>
         <div className="service-editorial-scopeBlock">
-          <h3>Além do essencial</h3>
           <span className="service-editorial-scopeDivider" aria-hidden="true" />
-          <p>{serviceProposalNote}</p>
-          <p>
-            Novas páginas, funcionalidades e reformulações são avaliadas e
-            orçadas separadamente.
-          </p>
+          <div>
+            <h3>Além do essencial</h3>
+            <p>{serviceScopeNote}</p>
+            <h4>Sob orçamento personalizado</h4>
+            <ul className="service-editorial-scopeList" role="list">
+              {service.customScope.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3>{serviceContentNote.title}</h3>
+            <p>{serviceContentNote.description}</p>
+            <p className="service-editorial-scopeNote">
+              {serviceContentNote.boundary}
+            </p>
+          </div>
         </div>
         <span
           className="service-editorial-scopeRule service-editorial-scopeRuleLower"
