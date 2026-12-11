@@ -1,13 +1,13 @@
 import Link from "next/link";
 import type { LinkContent } from "@/types/content";
-import { HeaderDisclosure } from "./header-disclosure";
+import { HeaderDisclosure, type HeaderAction } from "./header-disclosure";
 
 export type SiteHeaderProps = {
   brand: LinkContent;
 } & (
   | {
       headerLinks: readonly LinkContent[];
-      headerAction?: LinkContent;
+      headerAction?: HeaderAction;
       returnLink?: never;
     }
   | { returnLink: LinkContent; headerLinks?: never; headerAction?: never }

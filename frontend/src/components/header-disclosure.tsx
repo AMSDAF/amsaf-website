@@ -2,7 +2,13 @@
 
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import type { LinkContent } from "@/types/content";
+
+export type HeaderAction = LinkContent & {
+  // Replaces `href` on the listed paths; the header outlives page navigation.
+  hrefByPath?: Readonly<Record<string, string>>;
+};
 
 const menuButton =
   "grid size-11 shrink-0 cursor-pointer place-items-center rounded-control";
@@ -64,8 +70,13 @@ export function HeaderDisclosure({
 }: {
   children: ReactNode;
   links: readonly LinkContent[];
-  action?: LinkContent;
+  action?: HeaderAction;
 }) {
+  const pathname = usePathname();
+  const contact = action && {
+    href: action.hrefByPath?.[pathname] ?? action.href,
+    label: action.label,
+  };
   const menuId = useId();
   const dialog = useRef<HTMLDialogElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
@@ -171,7 +182,7 @@ export function HeaderDisclosure({
       </button>
       <div className="hidden lg:contents">
         <NavigationLinks links={links} />
-        {action && <NavigationContact {...action} />}
+        {contact && <NavigationContact {...contact} />}
       </div>
       <dialog
         ref={dialog}
@@ -226,7 +237,7 @@ export function HeaderDisclosure({
           <div className="site-menu-panel" ref={panel}>
             <div className="site-container grid gap-4 py-4">
               <NavigationLinks links={links} />
-              {action && <NavigationContact {...action} />}
+              {contact && <NavigationContact {...contact} />}
             </div>
           </div>
         </div>

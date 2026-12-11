@@ -1,4 +1,4 @@
-import { commercialContact } from "@/config/contact";
+import { serviceContact } from "@/config/contact";
 import type { LinkContent } from "@/types/content";
 import { servicePaths, type ServiceRoute } from "./service-routes";
 
@@ -14,6 +14,7 @@ export interface ServiceContent {
   startingPriceInCentavos: number;
   monthlyMaintenanceInCentavos: number;
   contact: LinkContent;
+  proposalContact: LinkContent;
 }
 
 // Deliverables, boundaries and responsibilities shared by every service.
@@ -63,7 +64,8 @@ export const landingPagesService: ServiceContent = {
   ],
   startingPriceInCentavos: 75000,
   monthlyMaintenanceInCentavos: 4990,
-  contact: commercialContact,
+  contact: serviceContact("uma Landing Page"),
+  proposalContact: serviceContact("uma Landing Page", "proposal"),
 };
 
 export const portfoliosService: ServiceContent = {
@@ -87,7 +89,8 @@ export const portfoliosService: ServiceContent = {
   ],
   startingPriceInCentavos: 109000,
   monthlyMaintenanceInCentavos: 7990,
-  contact: commercialContact,
+  contact: serviceContact("um Portfólio"),
+  proposalContact: serviceContact("um Portfólio", "proposal"),
 };
 
 export const institutionalWebsitesService: ServiceContent = {
@@ -113,7 +116,8 @@ export const institutionalWebsitesService: ServiceContent = {
   ],
   startingPriceInCentavos: 159000,
   monthlyMaintenanceInCentavos: 11990,
-  contact: commercialContact,
+  contact: serviceContact("um Site Institucional"),
+  proposalContact: serviceContact("um Site Institucional", "proposal"),
 };
 
 export const commercialWebsitesService: ServiceContent = {
@@ -138,7 +142,8 @@ export const commercialWebsitesService: ServiceContent = {
   ],
   startingPriceInCentavos: 199000,
   monthlyMaintenanceInCentavos: 16990,
-  contact: commercialContact,
+  contact: serviceContact("um Site Comercial"),
+  proposalContact: serviceContact("um Site Comercial", "proposal"),
 };
 
 export const services: readonly ServiceContent[] = [

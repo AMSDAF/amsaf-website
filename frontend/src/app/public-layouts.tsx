@@ -3,6 +3,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteShell } from "@/components/site-shell";
 import { commercialContact } from "@/config/contact";
 import { servicesOverviewHref } from "@/config/service-routes";
+import { services as catalog } from "@/config/services";
 import { siteContent } from "@/config/site";
 
 const commercialBrand = { href: "/", label: "AMSAF" };
@@ -28,7 +29,12 @@ const commercialHeader = {
     { href: "/#sobre", label: "Sobre" },
     portfolio,
   ],
-  headerAction: commercialContact,
+  headerAction: {
+    ...commercialContact,
+    hrefByPath: Object.fromEntries(
+      catalog.map(({ route, contact }) => [route, contact.href]),
+    ),
+  },
 };
 
 export function CommercialHeader() {

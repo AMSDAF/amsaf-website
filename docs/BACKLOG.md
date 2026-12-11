@@ -690,6 +690,16 @@ The automated axe WCAG A/AA checks reported no violations or incomplete results 
 
 **Acceptance.** Confirm each homepage unit has its own explicit approval before reviewing the full scroll. Review Hero-to-presence, presence-to-offers, work, process, about, contact and footer transitions, rhythm, density, hierarchy and continuity at all six standard widths plus Hero's 820/912 px regressions. Verify all anchors, prices, contact and portfolio destinations. Record full-page captures and explicit homepage-wide owner acceptance. Shared header/footer approval is scoped to those components; confirm their integration without treating it as approval of the sections. Do not redesign or reopen Hero. This checkpoint feeds, and does not replace, AMSAF-038.
 
+### AMSAF-046 — Create the guided contact experience
+
+**Status.** Planned. Registered on 2026-12-11; design and implementation are not authorized. **Dependencies.** Owner design approval. Coordinate with AMSAF-034-B, whose current acceptance excludes a form on `/contato`.
+
+**Scope.** A lightweight guided experience that helps visitors explain what they need and generates a contextual WhatsApp message locally, in the browser. Reuse the message and URL generation in `config/contact.ts`. Avoid long conventional forms and unnecessary personal information. Direct WhatsApp contact stays available without completing any step.
+
+**Open decision.** The final interaction model is undecided and requires a separate design proposal and owner approval.
+
+**Acceptance.** To be defined with the approved design.
+
 ## Completed interaction history
 
 ## EPIC-03 — Personality and Interactivity (M3)

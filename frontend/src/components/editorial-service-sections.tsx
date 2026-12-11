@@ -336,7 +336,7 @@ export function ServiceInvestmentSection({
           <p>{editorial.investment.proposalNote}</p>
         </div>
         <ActionLink
-          href={service.contact.href}
+          href={service.proposalContact.href}
           label={editorial.investment.ctaLabel}
           variant="contact"
         />

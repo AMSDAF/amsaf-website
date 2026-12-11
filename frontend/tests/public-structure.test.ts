@@ -17,12 +17,28 @@ describe("Commercial service catalog", () => {
     ]);
   });
 
-  it("uses the configured WhatsApp link in every service record", () => {
+  it("prefills the WhatsApp message for each service and intent", () => {
     expect(commercialContact.href).toBe("https://wa.me/5581999370547");
 
-    for (const { contact } of services) {
-      expect(contact).toEqual(commercialContact);
-    }
+    const projects = [
+      "uma Landing Page",
+      "um Portfólio",
+      "um Site Institucional",
+      "um Site Comercial",
+    ];
+    services.forEach(({ contact, proposalContact }, index) => {
+      for (const [{ href, label }, request] of [
+        [contact, "conversar sobre o"],
+        [proposalContact, "solicitar uma proposta para o"],
+      ] as const) {
+        const url = new URL(href);
+        expect(label).toBe(commercialContact.label);
+        expect(url.origin + url.pathname).toBe(commercialContact.href);
+        expect(url.searchParams.get("text")).toBe(
+          `Olá! Conheci a AMSAF pelo site e gostaria de ${request} desenvolvimento de ${projects[index]}.`,
+        );
+      }
+    });
   });
 });
 
