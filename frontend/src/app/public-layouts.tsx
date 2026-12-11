@@ -2,13 +2,15 @@ import type { ReactNode } from "react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteShell } from "@/components/site-shell";
 import { commercialContact } from "@/config/contact";
+import { servicesOverviewHref } from "@/config/service-routes";
+import { siteContent } from "@/config/site";
 
 const commercialBrand = { href: "/", label: "AMSAF" };
 const professionalBrand = {
   href: "/portfolio",
   label: "amsaf — Portfólio profissional",
 };
-const services = { href: "/#servicos", label: "Serviços" };
+const services = { href: servicesOverviewHref, label: "Serviços" };
 const work = { href: "/#trabalhos", label: "Trabalhos" };
 const portfolio = { href: "/portfolio", label: "Portfólio profissional" };
 const returnToServices = { href: services.href, label: "Voltar aos serviços" };
@@ -44,6 +46,7 @@ export function CommercialLayout({
     <SiteShell
       {...commercialHeader}
       headerContent={headerContent}
+      footerStatement={siteContent.description}
       footerLinks={[services, work, portfolio]}
     >
       {children}
@@ -63,6 +66,7 @@ export function ServiceLayout({
       brand={commercialBrand}
       returnLink={returnToServices}
       headerContent={headerContent}
+      footerStatement={siteContent.description}
       footerLinks={[portfolio]}
     >
       {children}

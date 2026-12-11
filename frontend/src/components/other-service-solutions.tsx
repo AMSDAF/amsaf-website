@@ -2,7 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { RelatedSolutionsMotion } from "@/components/related-solutions-motion";
 import { servicesShowcaseContent } from "@/config/service-showcase";
-import type { ServiceRoute } from "@/config/services";
+import {
+  servicesOverviewHref,
+  type ServiceRoute,
+} from "@/config/service-routes";
 import "./other-service-solutions.css";
 
 export function OtherServiceSolutions({
@@ -64,7 +67,10 @@ export function OtherServiceSolutions({
           ))}
         </ul>
         <div className="service-solutions-action">
-          <Link href="/servicos" className="service-solutions-allLink">
+          <Link
+            href={servicesOverviewHref}
+            className="service-solutions-allLink"
+          >
             Conheça todas as soluções
             <svg
               aria-hidden="true"

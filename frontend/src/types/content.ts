@@ -19,6 +19,7 @@ export interface HeroContent {
 export interface SiteContent {
   description: string;
   hero?: HeroContent;
+  name: string;
   title: string;
 }
 

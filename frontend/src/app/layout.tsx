@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { siteSeo } from "@/config/seo";
 import { siteContent } from "@/config/site";
+import { siteOpenGraph } from "@/lib/site-metadata";
 import "./globals.css";
 
 const bricolage = localFont({
@@ -27,8 +28,10 @@ const jetbrains = localFont({
 });
 
 export const metadata: Metadata = {
+  ...(siteSeo.siteUrl ? { metadataBase: new URL(siteSeo.siteUrl) } : {}),
   title: siteContent.title,
   description: siteContent.description,
+  openGraph: siteOpenGraph,
   robots: {
     index: siteSeo.indexingEnabled,
     follow: siteSeo.indexingEnabled,

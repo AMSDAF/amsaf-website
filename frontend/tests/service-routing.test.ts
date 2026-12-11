@@ -48,10 +48,12 @@ describe("Service route migration", () => {
 
   it("uses new canonical URLs once the official domain is configured", () => {
     for (const service of services) {
-      expect(buildServiceMetadata(service)).toEqual({
+      const url = `https://amsaf.example${service.route}`;
+      expect(buildServiceMetadata(service)).toMatchObject({
         title: `${service.label} | AMSAF`,
         description: service.summary,
-        alternates: { canonical: `https://amsaf.example${service.route}` },
+        alternates: { canonical: url },
+        openGraph: { url, siteName: "AMSAF" },
       });
     }
   });

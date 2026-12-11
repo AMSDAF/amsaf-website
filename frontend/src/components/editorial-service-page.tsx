@@ -1,5 +1,7 @@
 import type { EditorialServicePageProps } from "@/config/service-editorial";
+import { JsonLd } from "@/components/json-ld";
 import { OtherServiceSolutions } from "@/components/other-service-solutions";
+import { buildServiceStructuredData } from "@/lib/structured-data";
 import {
   ServiceHeroSection,
   ServiceIdentificationSection,
@@ -18,6 +20,7 @@ export function EditorialServicePage({
 }: EditorialServicePageProps) {
   return (
     <div className="service-editorial-page" key={service.route}>
+      <JsonLd data={buildServiceStructuredData(service, editorial)} />
       <ServiceHeroSection service={service} editorial={editorial} />
       <ServiceIdentificationSection editorial={editorial} />
       <ServiceBenefitsSection editorial={editorial} />

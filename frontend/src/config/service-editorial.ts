@@ -251,6 +251,11 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
   closingAccent: "sua empresa?",
   closingDescription:
     "Conte sobre sua empresa, seus objetivos e o que deseja construir. A conversa é o primeiro passo para definir a solução que representa seu negócio.",
+  seo: {
+    title: "Sites Institucionais para empresas | AMSAF",
+    description:
+      "Apresente a história, os serviços e a equipe da sua empresa em um Site Institucional personalizado e responsivo. Projetos a partir de R$ 1.590,00.",
+  },
 };
 
 export const landingPagesEditorial: ServiceEditorialContent = {

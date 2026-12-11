@@ -5,6 +5,7 @@ import { SiteHeader, SiteWordmark, type SiteHeaderProps } from "./site-header";
 
 type SiteShellProps = SiteHeaderProps & {
   footerLinks: readonly LinkContent[];
+  footerStatement?: string;
   headerContent?: ReactNode;
   children: ReactNode;
 };
@@ -30,6 +31,7 @@ function FooterNavigation({ links }: { links: readonly LinkContent[] }) {
 
 export function SiteShell({
   footerLinks,
+  footerStatement,
   headerContent,
   children,
   ...header
@@ -44,7 +46,14 @@ export function SiteShell({
 
       <footer className="border-t border-border bg-surface">
         <div className="site-container flex flex-col items-start gap-4 py-8 md:flex-row md:items-center md:justify-between">
-          <SiteWordmark brand={header.brand} />
+          <div>
+            <SiteWordmark brand={header.brand} />
+            {footerStatement ? (
+              <p className="mt-2 max-w-[46ch] text-body-sm text-content-muted">
+                {footerStatement}
+              </p>
+            ) : null}
+          </div>
           <FooterNavigation links={footerLinks} />
         </div>
       </footer>

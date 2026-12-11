@@ -1,19 +1,26 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ActionLink } from "@/components/action-link";
 import { ContentSection } from "@/components/content-section";
+import { JsonLd } from "@/components/json-ld";
 import { HomeHero } from "./_components/hero/home-hero";
 import { DigitalPresence } from "./_components/digital-presence";
 import { ServicesShowcase } from "./_components/services-showcase";
 import { commercialContact } from "@/config/contact";
 import { professionalProfile } from "@/config/professional-profile";
 import { projectDetailPath, projects } from "@/config/projects";
+import { buildPageMetadata } from "@/lib/site-metadata";
+import { buildHomeStructuredData } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
-  title: "AMSAF | Desenvolvimento de sites",
+export const metadata = buildPageMetadata({
+  path: "/",
+  title: "Criação de sites para empresas e profissionais | AMSAF",
   description:
-    "Sites para profissionais e empresas, com escopo claro e propostas personalizadas.",
-};
+    "A AMSAF desenvolve Landing Pages, Portfólios, Sites Institucionais e Sites Comerciais em Recife e região metropolitana, com atendimento online em todo o Brasil.",
+  sharingImage: {
+    src: "/sharing/home.jpg",
+    alt: "AMSAF. Seu negócio é único. Seu site também deve ser.",
+  },
+});
 
 const processSteps = [
   {
@@ -44,6 +51,8 @@ const textLinkClass =
 export default function Home() {
   return (
     <>
+      <JsonLd data={buildHomeStructuredData()} />
+
       <HomeHero />
 
       <DigitalPresence />

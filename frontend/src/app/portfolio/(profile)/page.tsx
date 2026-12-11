@@ -4,6 +4,7 @@ import { ActionLink } from "@/components/action-link";
 import { ContentSection } from "@/components/content-section";
 import { Hero } from "@/components/hero";
 import { professionalProfile } from "@/config/professional-profile";
+import { servicesOverviewHref } from "@/config/service-routes";
 import { projectDetailPath, projects } from "@/config/projects";
 
 export const metadata: Metadata = {
@@ -127,7 +128,10 @@ export default function PortfolioPage() {
           >
             Procurando um site para o seu negócio?
           </h2>
-          <ActionLink href="/#servicos" label="Conhecer os serviços da AMSAF" />
+          <ActionLink
+            href={servicesOverviewHref}
+            label="Conhecer os serviços da AMSAF"
+          />
         </div>
       </section>
     </>

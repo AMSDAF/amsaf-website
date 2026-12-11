@@ -793,3 +793,10 @@ Validate the complete candidate in the selected Cloudflare runtime, including au
 **Acceptance.** Record launch approval and smoke checks for the public routes, approved content, WhatsApp, admin access controls, canonical URLs, robots, and sitemap behavior on the authorized production domain.
 
 Record the deployed version, smoke-test results, approved indexing state and recovery outcome. Do not infer launch permission from completion of Design, AMSAF-016, or this restructuring.
+
+## Optional future improvements
+
+Registered by the owner on 2026-12-11 during the service experience review. Neither item is scheduled, required for launch or authorized for implementation.
+
+- **`llms.txt`.** Evaluate publishing a summary file for AI-based tools if major providers confirm they use it. There is no solid evidence of benefit today.
+- **Internationalization.** Evaluate serving the site in other languages, including translated content, localized routes and `hreflang` metadata. The site is available only in Brazilian Portuguese today.

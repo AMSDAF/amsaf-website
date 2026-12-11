@@ -5,6 +5,10 @@ export const servicePaths = {
   institutionalWebsites: "/servicos/sites-institucionais",
 } as const;
 
+// Temporary destination: the homepage Services anchor stands in for the overview
+// until the reserved /servicos route is implemented.
+export const servicesOverviewHref = "/#servicos";
+
 export type ServiceRoute = (typeof servicePaths)[keyof typeof servicePaths];
 
 export const legacyServiceRedirects = [

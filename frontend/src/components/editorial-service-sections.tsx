@@ -12,6 +12,7 @@ import { BenefitsMotion } from "@/components/benefits-motion";
 import { ServiceDemonstration } from "@/components/service-demonstration";
 import { ServiceFaq } from "@/components/service-faq";
 import type { EditorialServicePageProps } from "@/config/service-editorial";
+import { servicesOverviewHref } from "@/config/service-routes";
 import {
   commonServiceScope,
   serviceContentNote,
@@ -86,7 +87,7 @@ export function ServiceHeroSection({
                 <Link href="/">Início</Link>
               </li>
               <li>
-                <Link href="/#servicos">Serviços</Link>
+                <Link href={servicesOverviewHref}>Serviços</Link>
               </li>
               <li aria-current="page">{service.label}</li>
             </ol>
