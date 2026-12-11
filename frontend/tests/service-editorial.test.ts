@@ -37,25 +37,30 @@ describe("Shared service Editorial configuration", () => {
     }
   });
 
-  it("keeps unfinished demos on existing artwork without inheriting image-overlay URLs", () => {
-    for (const { route } of services.filter(
-      ({ route }) => route === servicePaths.commercialWebsites,
-    )) {
+  it("uses four distinct published previews and the same home asset across each service", () => {
+    for (const { route } of services) {
       const editorial = serviceEditorialByRoute[route];
       const showcase = servicesShowcaseContent.services.find(
         ({ href }) => href === route,
       )!;
-      expect(editorial.demonstration.url).toBeUndefined();
-      expect(editorial.demonstration.options).toHaveLength(1);
-      expect(editorial.demonstration.options[0].preview).toEqual(
-        showcase.preview,
+      expect(editorial.demonstration.options).toHaveLength(4);
+      expect(
+        new Set(
+          editorial.demonstration.options.map(({ preview }) => preview.src),
+        ).size,
+      ).toBe(4);
+      expect(editorial.demonstration.options[0].preview).toMatchObject({
+        src: showcase.preview.src,
+        width: showcase.preview.width,
+        height: showcase.preview.height,
+      });
+      expect(editorial.demonstration.url).toBe(showcase.demoUrl);
+      expect(editorial.demonstration.url).toMatch(
+        /^https:\/\/(altera|sonora|helena|grao)\.amsaf\.com\.br\/?$/,
       );
-      expect(editorial.contentGaps?.length).toBeGreaterThan(0);
+      expect(editorial.demonstration.pendingOptions ?? []).toHaveLength(0);
+      expect(editorial.contentGaps ?? []).toHaveLength(0);
     }
-    expect(institutionalServiceEditorial.demonstration.url).toBe(
-      "https://altera.amsaf.com.br/",
-    );
-    expect(institutionalServiceEditorial.demonstration.options).toHaveLength(4);
   });
 
   it("allows SEO overrides while preserving the existing default metadata", () => {

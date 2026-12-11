@@ -194,7 +194,7 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
     titleAccent: "presença digital da sua empresa.",
     introduction:
       "Cada projeto é desenvolvido de acordo com as necessidades e os objetivos da sua empresa.",
-    label: "Investimento base",
+    label: "A partir de",
     description: "Desenvolvimento personalizado de um site institucional.",
     proposalNote:
       "O valor final é definido em uma proposta personalizada, considerando o escopo e as particularidades do projeto.",
@@ -349,9 +349,9 @@ export const landingPagesEditorial: ServiceEditorialContent = {
     titleAccent: "da sua oferta.",
     introduction:
       "Cada projeto considera o que você deseja divulgar, o público que pretende alcançar e o objetivo da página.",
-    label: "Investimento base",
+    label: "A partir de",
     description:
-      "Desenvolvimento de uma Landing Page com o escopo base apresentado.",
+      "Desenvolvimento de uma Landing Page com o escopo inicial apresentado.",
     proposalNote:
       "O valor final é definido em uma proposta personalizada, considerando o escopo e as particularidades do projeto.",
     ctaLabel: "Solicitar proposta personalizada",
@@ -519,9 +519,9 @@ export const portfoliosEditorial: ServiceEditorialContent = {
     titleAccent: "do seu trabalho.",
     introduction:
       "Cada projeto considera sua área de atuação, os trabalhos selecionados e a maneira como você deseja se apresentar.",
-    label: "Investimento base",
+    label: "A partir de",
     description:
-      "Desenvolvimento de um Portfólio digital com o escopo base apresentado.",
+      "Desenvolvimento de um Portfólio digital com o escopo inicial apresentado.",
     proposalNote:
       "O valor final é definido em uma proposta personalizada, considerando o escopo e as particularidades do projeto.",
     ctaLabel: "Solicitar proposta personalizada",
@@ -627,6 +627,7 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
       "Mesmo quando seu estabelecimento está fechado, potenciais clientes podem descobrir seu negócio, conhecer seus produtos e planejar uma visita. Seu site funciona como um canal permanente de divulgação, ampliando as possibilidades de descoberta para além das redes sociais.",
   },
   demonstration: {
+    url: "https://grao.amsaf.com.br",
     title: "Conheça um Site Comercial",
     titleAccent: "na prática.",
     description:
@@ -638,30 +639,46 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
         description:
           "Uma introdução à cafeteria, à sua identidade e ao que ela oferece.",
         preview: {
-          src: "/gallery/services/grao-afeto.webp",
-          width: 1774,
-          height: 887,
+          src: "/gallery/services/grao-home.webp",
+          width: 1600,
+          height: 800,
           alt: "Exemplo ilustrativo de Site Comercial da cafeteria Grão & Afeto, com cardápio, localização e informações de atendimento.",
         },
       },
-    ],
-    pendingOptions: [
       {
         id: "cardapio-categorias",
         title: "Cardápio e categorias",
         description:
           "Produtos organizados para facilitar a descoberta e a consulta.",
+        preview: {
+          src: "/gallery/services/grao-menu.webp",
+          width: 1600,
+          height: 800,
+          alt: "Cardápio e categorias da cafeteria fictícia Grão & Afeto.",
+        },
       },
       {
         id: "ambiente-experiencia",
         title: "Ambiente e experiência",
         description: "Uma apresentação do espaço e da proposta da cafeteria.",
+        preview: {
+          src: "/gallery/services/grao-about.webp",
+          width: 1600,
+          height: 800,
+          alt: "Apresentação do ambiente e da experiência da cafeteria fictícia Grão & Afeto.",
+        },
       },
       {
         id: "contato-visita",
         title: "Contato e visita",
         description:
           "Localização, horários de funcionamento e caminhos para conversar com o negócio.",
+        preview: {
+          src: "/gallery/services/grao-contact.webp",
+          width: 1600,
+          height: 800,
+          alt: "Localização, horários e canais de contato no site demonstrativo do Grão & Afeto.",
+        },
       },
     ],
   },
@@ -676,9 +693,9 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
     titleAccent: "do seu negócio.",
     introduction:
       "Cada projeto considera sua oferta, a organização das categorias e as informações necessárias para aproximar seu negócio dos clientes.",
-    label: "Investimento base",
+    label: "A partir de",
     description:
-      "Desenvolvimento de um Site Comercial com o escopo base apresentado.",
+      "Desenvolvimento de um Site Comercial com o escopo inicial apresentado.",
     proposalNote:
       "O valor final é definido em uma proposta personalizada, considerando o escopo e as particularidades do projeto.",
     ctaLabel: "Solicitar proposta personalizada",
@@ -756,10 +773,7 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
     description:
       "Apresente produtos, serviços, localização e horários em um Site Comercial responsivo, com contato pelo WhatsApp e SEO básico. Projetos a partir de R$ 1.990,00.",
   },
-  contentGaps: [
-    "Grão & Afeto screenshots for menu/categories, atmosphere/experience and contact/visit.",
-    "Final Grão & Afeto demonstration website URL.",
-  ],
+  contentGaps: [],
 };
 
 export const serviceEditorialByRoute: Record<

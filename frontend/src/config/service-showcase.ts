@@ -64,15 +64,15 @@ export const servicesShowcaseContent: {
       id: "commercial",
       name: "Site Comercial",
       href: servicePaths.commercialWebsites,
-      demoUrl: "/gallery/services/grao-afeto.webp", // Temporary overlay review.
+      demoUrl: "https://grao.amsaf.com.br",
       headline: "Amplie suas oportunidades de negócio.",
       headlineAccent: "oportunidades",
       description:
         "Com um Site Comercial, seu negócio ganha um canal próprio de divulgação, onde novos clientes podem encontrar seus produtos, conhecer seus serviços e entrar em contato, independentemente do horário ou das redes sociais.",
       preview: {
-        src: "/gallery/services/grao-afeto.webp",
-        width: 1774,
-        height: 887,
+        src: "/gallery/services/grao-home.webp",
+        width: 1600,
+        height: 800,
         alt: "Exemplo ilustrativo de Site Comercial da cafeteria Grão & Afeto, com cardápio, localização e informações de atendimento.",
       },
     },
