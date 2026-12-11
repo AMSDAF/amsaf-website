@@ -46,6 +46,10 @@
       color-mix(in srgb, var(--color-accent) 9%, transparent) 0%,
       transparent 100%
     );
+  /* The upper glow's ellipse extends past the layer's top edge, which would
+     cut it into a straight line; the layer fades in above the horizon's
+     30% reach so that edge is never visible, whatever the breathing scale. */
+  mask-image: linear-gradient(to bottom, transparent, #000 30%);
 }
 
 @media (prefers-reduced-motion: no-preference) {
