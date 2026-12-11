@@ -50,7 +50,7 @@ The build generates Next.js route types used by the standalone type check on a f
 
 Run `npx playwright install chromium` once, then `npm run test:e2e` from `frontend/` to check the homepage Hero introduction, shell, and anchor links under the App Router's default React Strict Mode. The browser test starts its own development server on port 3130.
 
-For a physical device on the same LAN, run `npm run dev -- --hostname 0.0.0.0` and open the workstation's LAN address on port 3000. The development config allows `192.168.0.193`; update that exact hostname in [next.config.ts](frontend/next.config.ts) locally if the workstation address changes. The allowlist is omitted from production builds and starts.
+For a physical device on the same LAN, run `npm run dev -- --hostname 0.0.0.0` and open the workstation's LAN address on port 3000. The development config allows the workstation's current IPv4 addresses, read from its active network interfaces when the server starts; virtual adapters (WSL, Hyper-V, Docker, VirtualBox, VMware) are skipped. Restart the development server after the workstation's address changes. The allowlist is omitted from production builds and starts.
 
 ## Project documentation
 

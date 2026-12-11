@@ -610,3 +610,9 @@ Following an independent quality review, the owner approved a staged refinement 
 **Reuse.** The action is the shared contact `ActionLink`, enlarged in scoped CSS, with its destination from `commercialContact`.
 
 **Motion.** The entrance reuses the About section's gates and settle rules with `service-entrance-timing.ts`. The light and horizon moved from section pseudo-elements to decorative layers: the entrance animates the layer, and the breathing cycle animates its pseudo-element, so the two compose without a jump when the entrance ends. Inside the horizon layer the line is drawn as `::after` so it stays above its bloom, as in the static version. The swell uses `filter: brightness()` on those layers, so the button itself has no continuous animation.
+
+### 2026-12-11 - Automatic LAN development origins
+
+**Decisions.** Physical iPhone testing found the opening animation, the mobile menu and every scroll-triggered entrance inactive. They shared one cause: the workstation's DHCP address no longer matched the hard-coded `allowedDevOrigins` entry, so the dev server rejected the LAN origin's HMR WebSocket and the page never hydrated. `localhost` was unaffected, and production builds never include the allowlist. The development config now reads the active IPv4 addresses from `os.networkInterfaces()` at startup, skipping loopback, link-local and virtual adapters (WSL, Hyper-V, Docker, VirtualBox, VMware). The earlier Turbopack "module not found" for `contact-invitation-motion` came from the import being written three minutes before the file existed; it was transient and unrelated.
+
+**Validation.** Typecheck and ESLint passed. The restarted dev server served chunks to the Wi-Fi origin, still rejected the WSL adapter, and hydrated the homepage over the LAN in Chromium. The owner confirmed the opening animation, mobile navigation and scroll-triggered animations on a physical iPhone.
