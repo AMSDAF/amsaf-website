@@ -804,6 +804,16 @@ Validate the complete candidate in the selected Cloudflare runtime, including au
 
 Record the deployed version, smoke-test results, approved indexing state and recovery outcome. Do not infer launch permission from completion of Design, AMSAF-016, or this restructuring.
 
+### Publication dependencies
+
+Registered on 2026-12-11 as inputs for AMSAF-017 and AMSAF-022. Nothing here is implemented or authorized, and task statuses are unchanged.
+
+- **Official domain.** Set `siteSeo.siteUrl` to activate canonical URLs, absolute sharing images and structured-data URLs.
+- **Indexing and sitemap.** Enable indexing only with explicit authorization. Review which routes the sitemap should include beyond the homepage and services, adding `/servicos` once it exists.
+- **Experiment pages.** Remove or keep blocked the `/experimentos` routes before publication.
+- **Demonstration links.** Link all four demonstrations back to AMSAF consistently. On 2026-12-11, all four credited AMSAF in the footer, but only Grão & Afeto linked to `https://amsaf.com.br/`; Sonora, Helena Duarte and Altera had no link. Changing those sites requires separate authorization.
+- **After publication.** Register the site in Search Console, test shared links on WhatsApp and social networks, and measure loading performance.
+
 ## Optional future improvements
 
 Registered by the owner on 2026-12-11 during the service experience review. Neither item is scheduled, required for launch or authorized for implementation.

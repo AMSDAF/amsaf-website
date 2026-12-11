@@ -54,7 +54,9 @@ export function ServiceFaq({
               data-expanded={expanded}
             >
               <div className="service-editorial-faqPanelInner">
-                <p>{question.description}</p>
+                {question.description.split("\n\n").map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
               </div>
             </div>
           </div>

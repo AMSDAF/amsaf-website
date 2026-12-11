@@ -12,13 +12,13 @@ The approved Institutional Websites page is the visual and behavioral reference 
 
 `config/service-editorial.ts` owns a typed per-route registry for editorial content, FAQs, independent preview options, optional demonstration URL and SEO overrides. `config/services.ts` remains the source of approved prices, scope and WhatsApp destinations. `buildServiceMetadata` accepts independent title/description overrides without changing indexing gates. No new dependency or parallel page implementation is introduced.
 
-All four services now have their own approved editorial records, FAQ entries and SEO metadata. Institutional Websites, Landing Pages and Portfolios have four final demonstration previews and approved external URLs. Commercial Websites retains one existing Grão & Afeto preview; three additional screenshots and its final demonstration URL remain pending. Structural migration alone does not constitute editorial approval.
+All four services now have their own approved editorial records, FAQ entries and SEO metadata. All four have four final demonstration previews and an approved external URL: Altera, Sonora, Helena Duarte and Grão & Afeto. Structural migration alone does not constitute editorial approval.
 
 The shared entrance profile follows the homepage: 1100ms heading, 900ms accent, 800ms copy, 900ms items, 160ms stagger and `cubic-bezier(0.38, 0, 0.28, 1)`. This supersedes historical compact timing notes below; interaction and ambient-cycle timings remain independent. The Institutional page retains its approved markup, content, geometry, styles and behavior.
 
 ## Landing Pages editorial content and Sonora demonstration
 
-The owner approved the complete nine-section Landing Pages content and Sonora integration on 2026-12-10. The service-specific record in `config/service-editorial.ts` owns its copy, nine FAQ entries and SEO title/description. The catalog retains the approved R$ 750 starting price and commercial conditions; basic search engine optimization was explicitly added to its baseline scope. Search and sales answers explain contributing factors without guaranteeing rankings or conversions.
+The owner approved the complete nine-section Landing Pages content and Sonora integration on 2026-12-10. The service-specific record in `config/service-editorial.ts` owns its copy, FAQ entries and SEO title/description. The catalog retains the approved R$ 750 starting price and commercial conditions; basic search engine optimization was explicitly added to its baseline scope. Search and sales answers explain contributing factors without guaranteeing rankings or conversions.
 
 The four Sonora previews reuse `ServiceDemonstration` and the Altera integration pattern without changing shared markup, CSS, motion or interactions. Native controls map product presentation to `sonora-home.webp`, interactive experience to `sonora-noise.webp`, benefits/differentiators to `sonora-battery.webp`, and conversion journey to `sonora-conversion.webp`. All files are 1600x800 WebP assets under `frontend/public/gallery/services/`. The homepage and dynamically related Landing Page thumbnails reuse the same home asset through `service-showcase.ts`.
 
@@ -26,7 +26,7 @@ Both homepage and service demonstration anchors use the owner-provided productio
 
 ## Portfolio editorial content and Helena Duarte demonstration
 
-The Portfolio service uses its approved nine-section editorial record, ten FAQ entries and independent SEO metadata. Its approved R$ 1,090 starting price and payment conditions are preserved. The base scope includes the responsive work gallery, professional profile page, contact/social links, domain configuration/publication and basic search engine optimization. Domain registration/renewal and recurring hosting costs are excluded from development pricing. Optional content management or individual project pages require a separately defined proposal; the demonstration does not extend the base deliverables.
+The Portfolio service uses its approved nine-section editorial record, FAQ entries and independent SEO metadata. Its approved R$ 1,090 starting price and payment conditions are preserved. The base scope includes the responsive work gallery, professional profile page, contact/social links, domain configuration/publication and basic search engine optimization. Domain registration/renewal and recurring hosting costs are excluded from development pricing. Optional content management or individual project pages require a separately defined proposal; the demonstration does not extend the base deliverables.
 
 The owner approved the completed Helena Duarte integration on 2026-12-10. Four independent 1600x800 WebP assets in `frontend/public/gallery/services/` map work selection to `helena-home.webp`, project presentation to `helena-project.webp`, professional background to `helena-about.webp`, and contact channels to `helena-contact.webp`. All four native selection controls are active with the first initially selected. No Helena screenshot or URL gaps remain.
 
@@ -38,7 +38,13 @@ The homepage Services image and related-service thumbnails reuse `helena-home.we
 
 `DemonstrationMotion` wraps server-rendered section content. Finite native WAAPI entrances coordinate the heading mask/blue emphasis, following introduction, sequential desktop controls/separators and frame. Tablet/mobile observe content in natural reading order. Reduced motion, focus, width changes, fragment navigation and document hiding settle the effects. The blue field behind the frame is static, reaches full transparency before its bounds and never moves or loops. No autoplay or automatic image switching.
 
-The approved external URL is `https://altera.amsaf.com.br/`, configured in both institutional Editorial content and the homepage Services showcase. Existing anchors open a new tab with `rel="noopener noreferrer"`; hover and entrance behavior are unchanged. Custom-domain DNS activation is pending. Domain reachability is an external activation condition, not an implementation acceptance gate; do not substitute a temporary pages.dev URL.
+The approved external URL is `https://altera.amsaf.com.br/`, configured in both institutional Editorial content and the homepage Services showcase. Existing anchors open a new tab with `rel="noopener noreferrer"`; hover and entrance behavior are unchanged. The custom domain is active (checked on 2026-12-11).
+
+Below 48rem, the same boundary shows 1080x1440 portrait captures of the published mobile sites through a `<picture>` source, with the options in a two-column grid above the preview and a single caption for the selected option. Tablet and desktop keep the 2:1 captures and their previous order.
+
+## Commercial Websites demonstration
+
+Four Grão & Afeto previews map business presentation to `grao-home.webp`, menu and categories to `grao-menu.webp`, environment to `grao-about.webp`, and contact and visit to `grao-visit.webp`. The approved external URL is `https://grao.amsaf.com.br`. Grão & Afeto is explicitly a fictional coffee shop; its features do not extend the contracted scope.
 
 ## Institutional investment
 
@@ -90,10 +96,10 @@ M1 uses static, typed project records with unique slugs. The portfolio listing a
 | Location                   | Current responsibility                                                                                       |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------ |
 | `frontend/src/app/`        | Root document and metadata, public pages and layouts, global styles, robots, and sitemap. The root sets `lang="pt-BR"`. |
-| `frontend/src/components/` | Shared site shell, hero, sections, gallery, and card. The shell receives navigation from route layouts and the card uses `next/image`. |
-| `frontend/src/config/`     | Static service, contact, professional profile, project, and scaffold content, plus centralized SEO settings. |
+| `frontend/src/components/` | Shared site shell, hero, sections and service page components. The shell receives navigation from route layouts. |
+| `frontend/src/config/`     | Static service, contact, professional profile, project, and site identity content, plus centralized SEO settings. |
 | `frontend/src/types/`      | Shared content and navigation contracts.                                                                     |
-| `frontend/public/gallery/` | Local demonstration SVGs and optimized conceptual Hero WebP screenshots.                                                                                    |
+| `frontend/public/gallery/` | Service demonstration previews and optimized conceptual Hero WebP screenshots.                                                                                    |
 | `frontend/tests/`          | Node-based Vitest checks for service and project structure, indexing, and sitemap behavior.                  |
 
 The approved cinematic homepage Hero lives in `frontend/src/app/(home)/_components/hero/`. The homepage layout reuses `CommercialLayout` and `SiteShell` through an optional `headerContent` slot, wrapping the commercial header in the Hero surface while preserving one main landmark and the existing footer. The scene is a section within that main. A resize observer reserves the approved background gradient area independently of the longer homepage, and scoped anchor scroll margins account for the sticky header. The generic `components/hero.tsx` remains shared by other pages. Optimized conceptual screenshots remain in `frontend/public/gallery/hero/`. The former `/experimentos/hero` page was retired after promotion on 2026-12-04.
@@ -112,7 +118,7 @@ The [approved visual specification](DESIGN_SYSTEM.md#m2-approved-visual-specific
 - **Tokens.** Extend the Tailwind theme in `globals.css`.
 - **Icons.** Use local inline SVG components with no icon dependency.
 
-The service catalog supplies the homepage and detail pages in the approved display order. Starting prices and optional monthly maintenance are stored as integer centavos in BRL for formatting at render time. The commercial header and service records reference the same WhatsApp link. The project collection is shared across the commercial showcase, professional portfolio, and project details. Empty collections represent unavailable professional and project material and allow the page to omit that content.
+The service catalog supplies the homepage and detail pages in the approved display order. Starting prices and optional monthly maintenance are stored as integer centavos in BRL; starting prices render only on the service pages and maintenance amounts are not rendered. `config/contact.ts` owns the WhatsApp destination and generates the encoded, prefilled message for each service and intent (general contact or proposal). On service pages, the header takes the message from `hrefByPath`; other pages open an empty conversation. The project collection is shared across the commercial showcase, professional portfolio, and project details. Empty collections represent unavailable professional and project material and allow the page to omit that content.
 
 Each service route passes its catalog record and independently configured Editorial record to `EditorialServicePage` inside the shared Editorial layout. Scope notes render when supplied; approved catalog prices and WhatsApp destinations feed the shared Investment section. The global commercial header replaces the former service selector; the Hero breadcrumb and dynamic Related Solutions provide service context and navigation.
 

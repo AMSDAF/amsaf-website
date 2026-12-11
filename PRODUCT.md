@@ -20,7 +20,7 @@ One existing Next.js App Router application in frontend/, using React, TypeScrip
 
 ## Capabilities and Constraints
 
-Public routes: /, /landing-pages, /portfolios, /institucionais, /comerciais, /contato, /portfolio, and /portfolio/projetos/[slug]. /portfolios is a commercial service; /portfolio is the professional profile. Approved prices, scopes and terms come from docs/commercial-offer.md. WhatsApp is the primary contact channel, configured centrally in frontend/src/config/contact.ts. No contact form, artificial scarcity, or manipulative sales tactics.
+Public routes: /, /servicos/landing-pages, /servicos/portfolios, /servicos/sites-institucionais, /servicos/sites-comerciais, /contato, /portfolio, and /portfolio/projetos/[slug]. /servicos/portfolios is a commercial service; /portfolio is the professional profile. Approved prices, scopes and terms come from docs/commercial-offer.md; starting prices appear only on the service pages. WhatsApp is the primary contact channel, configured centrally in frontend/src/config/contact.ts. No contact form, artificial scarcity, or manipulative sales tactics.
 
 Current public content is static and typed. Administrative authorization, persistent content/media editing and the providers/runtime proofs are pending AMSAF-018/019/020/042; no provider is selected by this record. Cloudflare is the target to validate, not an established deployment capability. Public indexing is disabled and the canonical domain is unset. Publication has no immediate deadline and needs explicit authorization.
 
@@ -32,7 +32,7 @@ Preserve AMSAF and the approved amsaf. identity. Preserve the existing approved 
 
 The owner approved the backlog reassessment and its execution on 2026-12-04. Structural M1, commercial inputs and shared foundation approvals are recorded in docs/BACKLOG.md. Emilly Araújo Fotografia is the sole approved initial project; unavailable optional technologies, decisions, results, links and images were omitted for M1. Skills, experience and education remain empty in the current profile. Do not fabricate facts, testimonials, metrics, client work, portraits or project imagery.
 
-The cinematic homepage Hero has final approval under AMSAF-016 and must remain Done. docs/HERO_CARD_DESIGN_HANDOFF.md and docs/qa/homepage-2026-12-04/ retain its implementation evidence. Conceptual Hero artwork is illustrative, not additional verified client work. The Digital Presence static composition was approved on 2026-12-07 subject to the final existing-token accent on “percebida.”, now implemented and verified. AMSAF-040 remains In progress; carousel synchronization and animation remain separately gated. Other homepage sections and pages require independent final review; their base UI and historical November captures do not establish current final approval.
+The cinematic homepage Hero has final approval under AMSAF-016 and must remain Done. docs/HERO_CARD_DESIGN_HANDOFF.md and docs/qa/homepage-2026-12-04/ retain its implementation evidence. Conceptual Hero artwork is illustrative, not additional verified client work. The Digital Presence static composition was approved on 2026-12-07 subject to the final existing-token accent on “percebida.”, now implemented and verified. AMSAF-040 is Done (2026-12-08), including its carousel and motion. Other homepage sections and pages require independent final review; their base UI and historical November captures do not establish current final approval.
 
 ## Product Principles
 

@@ -33,6 +33,8 @@ M1 structure and shared foundations are delivered. The homepage Hero has final s
 - Primary contact actions, including on `/contato`, open the approved WhatsApp destination. The public routes contain no contact forms, artificial scarcity, or manipulative sales tactics.
 - Narrow and desktop checks verify readable section order, keyboard navigation, and no unintended horizontal overflow. Lint, production build, type check, and automated structural and SEO checks pass. Record evidence and keep indexing disabled.
 
+**2026-12-11 note.** The criteria above record the M1 acceptance. Under the current approved offer, the homepage shows no prices and maintenance has no public amount. See the [commercial offer](commercial-offer.md).
+
 ## M2 — Visual Identity
 
 **Status.** In progress. The visual specification is approved and recorded in the design system. See [EPIC-02](BACKLOG.md#epic-02--visual-identity-m2) for the approval gate, implementation sequence, and validation tasks.

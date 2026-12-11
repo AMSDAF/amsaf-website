@@ -97,10 +97,10 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
   headlineAccent: "espaço próprio.",
   introduction:
     "Um Site Institucional reúne a história, os valores e a atuação da sua empresa em um ambiente que representa sua identidade, fortalece sua credibilidade e aproxima sua organização de clientes e parceiros.",
-  audienceTitle: "Quando um site institucional faz sentido para",
+  audienceTitle: "Quando um Site Institucional faz sentido para",
   audienceTitleAccent: "sua empresa?",
   audienceIntroduction:
-    "Cada empresa possui suas próprias necessidades de comunicação. Um site institucional pode ser a solução ideal quando você deseja:",
+    "Cada empresa possui suas próprias necessidades de comunicação. Um Site Institucional pode ser a solução ideal quando você deseja:",
   audience: [
     {
       title: "Apresentar sua empresa profissionalmente.",
@@ -126,7 +126,7 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
   benefitsTitle: "Mais do que apresentar sua empresa,",
   benefitsAccent: "fortalecer sua presença.",
   benefitsIntroduction:
-    "A maneira como sua empresa se apresenta também influencia a forma como ela é percebida. Um site institucional permite comunicar sua experiência, valorizar seus diferenciais e fortalecer sua credibilidade perante clientes e parceiros.",
+    "A maneira como sua empresa se apresenta também influencia a forma como ela é percebida. Um Site Institucional permite comunicar sua experiência, valorizar seus diferenciais e transmitir confiança a quem ainda não conhece sua empresa.",
   benefit: {
     title: "Sua empresa presente, mesmo quando você não está.",
     description:
@@ -134,10 +134,10 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
   },
   demonstration: {
     url: "https://altera.amsaf.com.br/",
-    title: "Conheça um site institucional",
+    title: "Conheça um Site Institucional",
     titleAccent: "na prática.",
     description:
-      "Criamos a Altera Engenharia, uma empresa fictícia, para demonstrar como a identidade, a experiência e as áreas de atuação de uma organização podem ganhar forma em um site institucional.",
+      "Criamos a Altera Engenharia, uma empresa fictícia, para demonstrar como a identidade, a experiência e as áreas de atuação de uma organização podem ganhar forma em um Site Institucional.",
     options: [
       {
         id: "apresentacao",
@@ -296,7 +296,7 @@ export const landingPagesEditorial: ServiceEditorialContent = {
   benefit: {
     title: "Sua oferta disponível, mesmo fora do horário comercial.",
     description:
-      "Sua Landing Page permanece disponível como um canal permanente de divulgação, permitindo que potenciais clientes conheçam sua oferta e deem o próximo passo no momento mais conveniente para eles.",
+      "Sua Landing Page funciona como um canal permanente de divulgação, permitindo que potenciais clientes conheçam sua oferta e deem o próximo passo no momento mais conveniente para eles.",
   },
   demonstration: {
     url: "https://sonora.amsaf.com.br",
@@ -376,9 +376,9 @@ export const landingPagesEditorial: ServiceEditorialContent = {
   questions: [
     {
       title:
-        "Qual é a diferença entre uma Landing Page e um site institucional?",
+        "Qual é a diferença entre uma Landing Page e um Site Institucional?",
       description:
-        "Uma Landing Page concentra a apresentação de uma oferta e incentiva uma ação específica. Um site institucional apresenta a empresa de forma mais ampla, com informações sobre sua atuação, serviços e canais de contato.",
+        "Uma Landing Page concentra a apresentação de uma oferta e incentiva uma ação específica. Um Site Institucional apresenta a empresa de forma mais ampla, com informações sobre sua atuação, serviços e canais de contato.",
     },
     {
       title:
@@ -554,9 +554,9 @@ export const portfoliosEditorial: ServiceEditorialContent = {
         "Fotógrafos, designers, artistas, arquitetos e outros profissionais que precisam apresentar seus trabalhos. A organização do Portfólio considera a área de atuação e o material selecionado para o projeto.",
     },
     {
-      title: "Qual é a diferença entre um Portfólio e um site institucional?",
+      title: "Qual é a diferença entre um Portfólio e um Site Institucional?",
       description:
-        "O Portfólio coloca os trabalhos e a identidade profissional no centro da apresentação. Um site institucional apresenta uma empresa de forma mais ampla, com informações sobre sua atuação, serviços e canais de contato.",
+        "O Portfólio coloca os trabalhos e a identidade profissional no centro da apresentação. Um Site Institucional apresenta uma empresa de forma mais ampla, com informações sobre sua atuação, serviços e canais de contato.",
     },
     {
       title: "Preciso apresentar todos os meus trabalhos?",
@@ -733,9 +733,9 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
     },
     {
       title:
-        "Qual é a diferença entre um Site Comercial, uma Landing Page e um site institucional?",
+        "Qual é a diferença entre um Site Comercial, uma Landing Page e um Site Institucional?",
       description:
-        "O Site Comercial organiza a oferta e as informações de atendimento de um negócio, com catálogo ou cardápio e categorias. Uma Landing Page concentra a comunicação de uma oferta ou campanha em uma ação específica. Um site institucional apresenta a empresa de forma mais ampla, com foco em sua identidade, trajetória e atuação.",
+        "O Site Comercial organiza a oferta e as informações de atendimento de um negócio, com catálogo ou cardápio e categorias. Uma Landing Page concentra a comunicação de uma oferta ou campanha em uma ação específica. Um Site Institucional apresenta a empresa de forma mais ampla, com foco em sua identidade, trajetória e atuação.",
     },
     {
       title: "Qual é a diferença entre um Site Comercial e um e-commerce?",

@@ -687,6 +687,9 @@
   padding-bottom: 1.5rem;
   color: var(--color-content-muted);
 }
+.service-editorial-faqPanelInner p:not(:last-child) {
+  padding-bottom: 0.75rem;
+}
 @media (prefers-reduced-motion: no-preference) {
   .service-editorial-faqQuestion button {
     transition: color 180ms ease;
