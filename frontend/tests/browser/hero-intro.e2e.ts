@@ -103,7 +103,9 @@ test("keeps the homepage landmarks, content sections and anchor destinations", a
     "sobre",
     "contato",
   ]);
-  await expect(page).toHaveTitle("AMSAF | Desenvolvimento de sites");
+  await expect(page).toHaveTitle(
+    "Criação de sites para empresas e profissionais | AMSAF",
+  );
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
     "content",
     "noindex, nofollow",

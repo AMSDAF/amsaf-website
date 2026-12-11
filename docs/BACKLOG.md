@@ -1,6 +1,6 @@
 # AMSAF backlog
 
-This is the source of truth for task status, dependencies, acceptance criteria, and completion evidence. The owner approved this restructuring on 2026-12-04. Existing IDs and historical evidence are preserved. Tasks are **Planned**, **In progress**, **Blocked**, or **Done**; reopened work returns to Planned until execution begins.
+This is the source of truth for task status, dependencies, acceptance criteria, and completion evidence. The owner approved this restructuring on 2026-12-04. Existing IDs and historical evidence are preserved. Tasks are **Planned**, **In progress**, **Blocked**, or **Done**; reopened work returns to Planned until execution begins. **Superseded** marks a subtask that an approved decision replaced and that will not be executed.
 
 ## Current stage and execution order
 
@@ -234,7 +234,7 @@ Reviewed rendered headings, screenshots, and copy against the approved inventory
 
 ## EPIC-02 — Visual Identity (M2)
 
-**Status.** In progress. The current visual tasks AMSAF-031 through AMSAF-038 were reopened on 2026-12-04 following owner approval. Historical approvals below are retained with their original scope and dates. Approved identity and shared foundations remain valid; complete page compositions still require individual acceptance.
+**Status.** In progress. The current visual tasks AMSAF-031 through AMSAF-038 were reopened on 2026-12-04 following owner approval; AMSAF-033 was completed on 2026-12-11. Historical approvals below are retained with their original scope and dates. Approved identity and shared foundations remain valid; complete page compositions still require individual acceptance.
 
 ### Completed foundations and historical implementation
 
@@ -415,16 +415,18 @@ The specification covers each acceptance item:
 
 **Dependencies.** AMSAF-039; approved commercial offer and shared foundations.
 
-**Current acceptance.** 031-A service comparison/cards; 031-B optional maintenance panel and association with each monthly price. Each requires independent owner visual approval; preserve all four scopes, eight prices, proposal context, details links and WhatsApp.
+**Current acceptance.** 031-A service comparison/cards, with independent owner visual approval; preserve all four scopes, proposal context, details links and WhatsApp. The homepage Services section shows no prices.
 
-**Independent tracking.** Each named subtask is Planned, with structure implemented, content pending final review, visual approval pending, and current quality evidence pending. Update each subtask separately using the [acceptance matrix](FRONTEND_WORKFLOW.md#acceptance-record); the parent remains open until every subtask is accepted.
+**2026-12-11 scope decision.** The owner approved keeping prices off the homepage Services section and publishing no maintenance amount. 031-B, the optional maintenance panel with monthly prices, is superseded and will not be implemented.
+
+**Independent tracking.** AMSAF-031-A is Planned, with structure implemented, content pending final review, visual approval pending, and current quality evidence pending. Record its acceptance using the [acceptance matrix](FRONTEND_WORKFLOW.md#acceptance-record); the parent remains open until 031-A is accepted.
 
 **Reopening reason.** Earlier implementation and November visual approvals are retained below as historical evidence. They do not constitute final approval of the current product.
 
 | Subtask | Surface | Status | Final content / visual / quality |
 | --- | --- | --- | --- |
 | AMSAF-031-A | Service cards and comparison | Planned | Pending / Pending / Pending |
-| AMSAF-031-B | Optional maintenance | Planned | Pending / Pending / Pending |
+| AMSAF-031-B | Optional maintenance | Superseded (2026-12-11) | Not applicable |
 
 ##### Historical delivery and evidence
 **Historical status.** Done. The project owner approved the desktop and mobile captures on 2026-11-09.
@@ -478,22 +480,27 @@ The specification covers each acceptance item:
 
 #### AMSAF-033 — Refine the shared service detail layout
 
-**Status.** Planned (reopened 2026-12-04 by owner approval).
+**Status.** Done (2026-12-11). Reopened 2026-12-04 by owner approval.
 
 **Dependencies.** AMSAF-031; AMSAF-027/028/029.
 
-**Current acceptance.** 033-A /landing-pages; 033-B /portfolios; 033-C /institucionais; 033-D /comerciais. Review and approve each route independently, including selector state, scope, price, maintenance, contact and commercial-only exclusions.
+**Current acceptance.** 033-A `/servicos/landing-pages`; 033-B `/servicos/portfolios`; 033-C `/servicos/sites-institucionais`; 033-D `/servicos/sites-comerciais`. The former addresses redirect permanently. Review and approve each route independently, including selector state, scope, price, maintenance, contact and commercial-only exclusions.
 
-**Independent tracking.** Each named subtask is Planned, with structure implemented, content pending final review, visual approval pending, and current quality evidence pending. Update each subtask separately using the [acceptance matrix](FRONTEND_WORKFLOW.md#acceptance-record); the parent remains open until every subtask is accepted.
+**Acceptance record (2026-12-11).** The owner approved the staged review of the four service pages (Stages 1 through 10) and authorized closing 033-A through 033-D.
+
+- **Structure and content.** Commercial scope, FAQ, starting prices, demonstration notes and previews match the approved decisions in the [commercial offer](commercial-offer.md). Maintenance is presented without a public amount, which replaces the earlier maintenance-price requirement. The Commercial Website keeps its e-commerce exclusion.
+- **Visual approval.** Each visual change was individually approved by the owner, on the version ending in commit `5ba1926`.
+- **Quality.** The production build was checked in Edge from 320 to 1440 px: first-viewport visibility, hero type scale, all 16 demonstration previews, 20 WhatsApp links, metadata and structured data, internal links, images, console errors and horizontal overflow. Build, lint, typecheck, 19 Vitest tests and the three homepage Hero browser tests passed. Keyboard, contrast, focus, target and reduced-motion results were reused from the preceding audit and earlier validation.
+- **Limitations.** Safari and physical devices were not tested and remain under AMSAF-044. Indexing stays disabled.
 
 **Reopening reason.** Earlier implementation and November visual approvals are retained below as historical evidence. They do not constitute final approval of the current product.
 
 | Subtask | Surface | Status | Final content / visual / quality |
 | --- | --- | --- | --- |
-| AMSAF-033-A | /landing-pages | Planned | Pending / Pending / Pending |
-| AMSAF-033-B | /portfolios | Planned | Pending / Pending / Pending |
-| AMSAF-033-C | /institucionais | Planned | Pending / Pending / Pending |
-| AMSAF-033-D | /comerciais | Planned | Pending / Pending / Pending |
+| AMSAF-033-A | `/servicos/landing-pages` | Done (2026-12-11) | Accepted / Accepted / Accepted |
+| AMSAF-033-B | `/servicos/portfolios` | Done (2026-12-11) | Accepted / Accepted / Accepted |
+| AMSAF-033-C | `/servicos/sites-institucionais` | Done (2026-12-11) | Accepted / Accepted / Accepted |
+| AMSAF-033-D | `/servicos/sites-comerciais` | Done (2026-12-11) | Accepted / Accepted / Accepted |
 
 ##### Historical delivery and evidence
 **Historical status.** Done. The project owner visually approved all four service pages on desktop and mobile on 2026-11-09.
@@ -686,9 +693,9 @@ The automated axe WCAG A/AA checks reported no violations or incomplete results 
 
 ### AMSAF-045 — Consolidate the complete homepage visual experience
 
-**Status.** Planned. **Dependencies.** AMSAF-040; AMSAF-031-A/B; AMSAF-032-A/B/C; AMSAF-034-A. AMSAF-016 remains Done.
+**Status.** Planned. **Dependencies.** AMSAF-040; AMSAF-031-A; AMSAF-032-A/B/C; AMSAF-034-A. AMSAF-016 remains Done.
 
-**Acceptance.** Confirm each homepage unit has its own explicit approval before reviewing the full scroll. Review Hero-to-presence, presence-to-offers, work, process, about, contact and footer transitions, rhythm, density, hierarchy and continuity at all six standard widths plus Hero's 820/912 px regressions. Verify all anchors, prices, contact and portfolio destinations. Record full-page captures and explicit homepage-wide owner acceptance. Shared header/footer approval is scoped to those components; confirm their integration without treating it as approval of the sections. Do not redesign or reopen Hero. This checkpoint feeds, and does not replace, AMSAF-038.
+**Acceptance.** Confirm each homepage unit has its own explicit approval before reviewing the full scroll. Review Hero-to-presence, presence-to-offers, work, process, about, contact and footer transitions, rhythm, density, hierarchy and continuity at all six standard widths plus Hero's 820/912 px regressions. Verify all anchors, contact and portfolio destinations, and that the homepage shows no prices. Record full-page captures and explicit homepage-wide owner acceptance. Shared header/footer approval is scoped to those components; confirm their integration without treating it as approval of the sections. Do not redesign or reopen Hero. This checkpoint feeds, and does not replace, AMSAF-038.
 
 ### AMSAF-046 — Create the guided contact experience
 
@@ -699,6 +706,14 @@ The automated axe WCAG A/AA checks reported no violations or incomplete results 
 **Open decision.** The final interaction model is undecided and requires a separate design proposal and owner approval.
 
 **Acceptance.** To be defined with the approved design.
+
+### AMSAF-047 — Create the services overview page
+
+**Status.** Planned. Registered on 2026-12-11; design and implementation are not authorized. **Dependencies.** Owner content and design approval.
+
+**Scope.** A services overview at `/servicos`, which currently returns 404. On delivery, update `servicesOverviewHref` in `config/service-routes.ts`, temporarily `/#servicos`, and add the route to the sitemap.
+
+**Acceptance.** To be defined with the approved content and design.
 
 ## Completed interaction history
 
@@ -809,7 +824,7 @@ Record the deployed version, smoke-test results, approved indexing state and rec
 Registered on 2026-12-11 as inputs for AMSAF-017 and AMSAF-022. Nothing here is implemented or authorized, and task statuses are unchanged.
 
 - **Official domain.** Set `siteSeo.siteUrl` to activate canonical URLs, absolute sharing images and structured-data URLs.
-- **Indexing and sitemap.** Enable indexing only with explicit authorization. Review which routes the sitemap should include beyond the homepage and services, adding `/servicos` once it exists.
+- **Indexing and sitemap.** Enable indexing only with explicit authorization. Review which routes the sitemap should include beyond the homepage and services, adding `/servicos` once AMSAF-047 is delivered.
 - **Experiment pages.** Remove or keep blocked the `/experimentos` routes before publication.
 - **Demonstration links.** Link all four demonstrations back to AMSAF consistently. On 2026-12-11, all four credited AMSAF in the footer, but only Grão & Afeto linked to `https://amsaf.com.br/`; Sonora, Helena Duarte and Altera had no link. Changing those sites requires separate authorization.
 - **After publication.** Register the site in Search Console, test shared links on WhatsApp and social networks, and measure loading performance.
