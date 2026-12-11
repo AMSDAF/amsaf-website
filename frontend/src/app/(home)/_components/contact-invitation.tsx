@@ -1,5 +1,6 @@
 import { ActionLink } from "@/components/action-link";
 import { commercialContact } from "@/config/contact";
+import { ContactInvitationMotion } from "./contact-invitation-motion";
 import "./contact-invitation.css";
 
 /* The homepage's closing statement. The single action reuses the commercial
@@ -12,6 +13,8 @@ export function ContactInvitation() {
       className="contact-invitation"
       id="contato"
     >
+      <div aria-hidden="true" className="contact-invitation-light" />
+      <div aria-hidden="true" className="contact-invitation-horizon" />
       <div className="site-container contact-invitation-content">
         <h2
           className="contact-invitation-heading font-display"
@@ -39,6 +42,7 @@ export function ContactInvitation() {
           Sem compromisso. O primeiro passo é entender seu negócio.
         </p>
       </div>
+      <ContactInvitationMotion />
     </section>
   );
 }

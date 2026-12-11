@@ -1,5 +1,7 @@
 /* The homepage's closing light: a blue horizon rising from beneath the
-   section, brighter than any earlier section, landing on the footer edge. */
+   section, brighter than any earlier section, landing on the footer edge.
+   The light and horizon are their own layers so the entrance can animate
+   them; at rest they are the approved composition. */
 .contact-invitation {
   /* The horizon spans most of a narrow screen and narrows on wide ones. */
   --contact-light-width: 120%;
@@ -9,6 +11,28 @@
   overflow-x: clip;
   padding-block: clamp(5rem, 3rem + 6vw, 8.5rem)
     clamp(5.5rem, 3rem + 7vw, 9.5rem);
+  background: var(--color-canvas);
+}
+
+.contact-invitation-light,
+.contact-invitation-horizon {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.contact-invitation-light {
+  inset: 0;
+  transform-origin: 50% 100%;
+}
+
+/* The gradient breathes on its own layer, so the entrance never competes
+   with the cycle. */
+.contact-invitation-light::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform-origin: 50% 100%;
   background:
     radial-gradient(
       ellipse var(--contact-light-width) 82% at 50% 112%,
@@ -21,37 +45,41 @@
       ellipse 55% 60% at 50% 34%,
       color-mix(in srgb, var(--color-accent) 9%, transparent) 0%,
       transparent 100%
-    ),
-    var(--color-canvas);
+    );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .contact-invitation-light::before {
+    animation: contact-invitation-breathe 8s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes contact-invitation-breathe {
+  from {
+    opacity: 0.86;
+    transform: scale(1, 0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.03, 1.04);
+  }
 }
 
 /* The horizon line covers the centre of the footer's top border and fades
    into it at both ends; its bloom stays within the footer's top padding. */
-.contact-invitation::before,
-.contact-invitation::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  pointer-events: none;
-  transform: translateX(-50%);
-}
-
-.contact-invitation::before {
-  bottom: -1.25rem;
-  width: min(56rem, 92%);
-  height: 2.5rem;
-  background: radial-gradient(
-    closest-side,
-    color-mix(in srgb, var(--color-accent) 38%, transparent),
-    transparent
-  );
-  filter: blur(6px);
-}
-
-.contact-invitation::after {
+.contact-invitation-horizon {
+  inset-inline: 0;
   bottom: -1px;
   width: min(72rem, 100%);
   height: 1px;
+  margin-inline: auto;
+}
+
+/* The line paints over its bloom. */
+.contact-invitation-horizon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
   background: linear-gradient(
     90deg,
     transparent,
@@ -60,6 +88,22 @@
     color-mix(in srgb, var(--color-accent-hover) 70%, transparent) 70%,
     transparent
   );
+}
+
+.contact-invitation-horizon::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: calc(-1.25rem + 1px);
+  width: min(56rem, 92%);
+  height: 2.5rem;
+  margin-inline: auto;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--color-accent) 38%, transparent),
+    transparent
+  );
+  filter: blur(6px);
 }
 
 .contact-invitation-content {
