@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, type ComponentPropsWithoutRef } from "react";
 
+import { isInViewport } from "@/lib/is-in-viewport";
 import { serviceEntranceTiming as timing } from "./service-entrance-timing";
 
 const entranceEase = timing.easing;
@@ -136,89 +137,115 @@ export function IdentificationMotion({
         return;
       }
       try {
-        const title = prepare(
-          heading,
-          [
-            {
-              opacity: 0.3,
-              transform: `translateY(${shift}px)`,
-              clipPath: "inset(0 -4% 100% -4%)",
-            },
-            {
-              opacity: 1,
-              transform: "none",
-              clipPath: "inset(-12% -4% -18% -4%)",
-            },
-          ],
-          timing.heading,
-          0,
-          "heading",
-        );
-        const copy = prepare(
-          paragraph,
-          [
-            {
-              opacity: 0,
-              transform: `translateY(${shift * 0.65}px)`,
-              clipPath: "inset(0 -2% 100% -2%)",
-            },
-            {
-              opacity: 1,
-              transform: "none",
-              clipPath: "inset(-8% -2% -8% -2%)",
-            },
-          ],
-          timing.copy,
-          desktop ? 100 : 60,
-          "introduction",
-        );
+        // Anything painted in the first viewport stays readable. Only content
+        // still below the fold is prepared for its scroll entrance.
+        const introduction = heading.parentElement!;
+        const animateIntroduction = !isInViewport(introduction);
+        const animateList = !isInViewport(list);
+        const hiddenRows = rows.filter((row) => !isInViewport(row));
+        // The desktop chapter needs the whole section below the fold; otherwise
+        // the remaining blocks enter on their own, as on narrower screens.
+        const chapter =
+          desktop &&
+          animateIntroduction &&
+          animateList &&
+          hiddenRows.length === rows.length;
+
+        const introductionAnimations = animateIntroduction
+          ? [
+              prepare(
+                heading,
+                [
+                  {
+                    opacity: 0.3,
+                    transform: `translateY(${shift}px)`,
+                    clipPath: "inset(0 -4% 100% -4%)",
+                  },
+                  {
+                    opacity: 1,
+                    transform: "none",
+                    clipPath: "inset(-12% -4% -18% -4%)",
+                  },
+                ],
+                timing.heading,
+                0,
+                "heading",
+              ),
+              prepare(
+                paragraph,
+                [
+                  {
+                    opacity: 0,
+                    transform: `translateY(${shift * 0.65}px)`,
+                    clipPath: "inset(0 -2% 100% -2%)",
+                  },
+                  {
+                    opacity: 1,
+                    transform: "none",
+                    clipPath: "inset(-8% -2% -8% -2%)",
+                  },
+                ],
+                timing.copy,
+                desktop ? 100 : 60,
+                "introduction",
+              ),
+            ]
+          : [];
         // Fading the list with its first row includes the existing top rule.
-        const topRule = prepare(
-          list,
-          [{ opacity: 0 }, { opacity: 1 }],
-          timing.ruleFade,
-          desktop ? 100 : 0,
-          "top-rule",
-        );
-        const itemAnimations = rows.map((row, index) =>
+        const topRuleAnimations = animateList
+          ? [
+              prepare(
+                list,
+                [{ opacity: 0 }, { opacity: 1 }],
+                timing.ruleFade,
+                chapter ? 100 : 0,
+                "top-rule",
+              ),
+            ]
+          : [];
+        const rowAnimations = hiddenRows.map((row, index) =>
           prepare(
             row,
             [
               {
                 opacity: 0,
                 transform: `translateY(${shift}px)`,
-                ...(desktop && { clipPath: "inset(0 -2px 100% -2px)" }),
+                ...(chapter && { clipPath: "inset(0 -2px 100% -2px)" }),
               },
               {
                 opacity: 1,
                 transform: "none",
-                ...(desktop && { clipPath: "inset(-2px)" }),
+                ...(chapter && { clipPath: "inset(-2px)" }),
               },
             ],
             timing.item,
-            desktop ? 160 + index * timing.stagger : 0,
-            `item-${index + 1}`,
+            chapter ? 160 + index * timing.stagger : 0,
+            `item-${rows.indexOf(row) + 1}`,
           ),
         );
 
-        if (desktop) {
-          groups.set(heading.parentElement!, [
-            title,
-            copy,
-            topRule,
-            ...itemAnimations,
+        if (chapter) {
+          groups.set(introduction, [
+            ...introductionAnimations,
+            ...topRuleAnimations,
+            ...rowAnimations,
           ]);
         } else {
           // Observe the unmasked block, not the heading's initially empty clip.
-          groups.set(heading.parentElement!, [title, copy]);
-          rows.forEach((row, index) =>
+          if (animateIntroduction)
+            groups.set(introduction, introductionAnimations);
+          hiddenRows.forEach((row, index) =>
             groups.set(
               row,
               index === 0
-                ? [topRule, itemAnimations[index]]
-                : [itemAnimations[index]],
+                ? [...topRuleAnimations, rowAnimations[index]]
+                : [rowAnimations[index]],
             ),
           );
+        }
+        if (!groups.size) {
+          finish();
+          return;
         }
         observer = new IntersectionObserver(
           (entries) => {

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, type ComponentPropsWithoutRef } from "react";
 
+import { isInViewport } from "@/lib/is-in-viewport";
 import { serviceEntranceTiming as timing } from "./service-entrance-timing";
 
 const entranceEase = timing.easing;
@@ -148,7 +149,12 @@ export function RelatedSolutionsMotion({
     void document.fonts.ready.then(() => {
       if (disposed || retired) return;
       // Restored/deep navigation and late initialization retain readable content.
-      if (window.scrollY > 0 || location.hash || document.hidden) {
+      if (
+        window.scrollY > 0 ||
+        location.hash ||
+        document.hidden ||
+        isInViewport(section.querySelector(".site-container") ?? section)
+      ) {
         finish();
         return;
       }
