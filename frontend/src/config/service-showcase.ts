@@ -73,7 +73,7 @@ export const servicesShowcaseContent: {
         src: "/gallery/services/grao-home.webp",
         width: 1600,
         height: 800,
-        alt: "Exemplo ilustrativo de Site Comercial da cafeteria Grão & Afeto, com cardápio, localização e informações de atendimento.",
+        alt: "Página inicial do site demonstrativo da Grão & Afeto, com uma xícara de café e acessos ao cardápio e à visita.",
       },
     },
     {
@@ -89,7 +89,7 @@ export const servicesShowcaseContent: {
         src: "/gallery/services/altera-home.webp",
         width: 1600,
         height: 800,
-        alt: "Exemplo ilustrativo de Site Institucional da Altera Engenharia, com apresentação da empresa, áreas de atuação e valores.",
+        alt: "Página inicial do site demonstrativo da Altera Engenharia, com apresentação da empresa e acessos às áreas de atuação e aos projetos.",
       },
     },
   ],

@@ -161,24 +161,25 @@ export const institutionalServiceEditorial: ServiceEditorialContent = {
       },
       {
         id: "historia",
-        title: "História e valores",
-        description: "O que orienta a trajetória da organização.",
+        title: "Missão, visão e valores",
+        description: "O que orienta as decisões da organização.",
         preview: {
           src: "/gallery/services/altera-about.webp",
           width: 1600,
           height: 800,
-          alt: "Página sobre a história e os valores da Altera Engenharia no site demonstrativo.",
+          alt: "Missão, visão e valores da Altera Engenharia no site demonstrativo.",
         },
       },
       {
         id: "contato",
-        title: "Canais de contato",
-        description: "Formas diretas de iniciar uma conversa.",
+        title: "Contato",
+        description:
+          "Um formulário para apresentar o projeto e iniciar a conversa.",
         preview: {
           src: "/gallery/services/altera-contact.webp",
           width: 1600,
           height: 800,
-          alt: "Página de contato do site demonstrativo da Altera Engenharia.",
+          alt: "Página de contato do site demonstrativo da Altera Engenharia, com formulário de mensagem.",
         },
       },
     ],
@@ -497,14 +498,14 @@ export const portfoliosEditorial: ServiceEditorialContent = {
       },
       {
         id: "canais-contato",
-        title: "Canais de contato",
+        title: "Contato",
         description:
-          "Caminhos para iniciar uma conversa e acompanhar outros trabalhos.",
+          "Um formulário em formato de carta para iniciar a conversa.",
         preview: {
           src: "/gallery/services/helena-contact.webp",
           width: 1600,
           height: 800,
-          alt: "Canais de contato no Portfólio demonstrativo de Helena Duarte.",
+          alt: "Página de contato do Portfólio demonstrativo de Helena Duarte, com formulário em formato de carta.",
         },
       },
     ],
@@ -632,7 +633,7 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
     title: "Conheça um Site Comercial",
     titleAccent: "na prática.",
     description:
-      "Criamos o Grão & Afeto, uma cafeteria brasileira fictícia de cafés especiais, para demonstrar como um Site Comercial pode apresentar produtos, transmitir a personalidade de um negócio e facilitar o contato e a visita de novos clientes.",
+      "Criamos a Grão & Afeto, uma cafeteria brasileira fictícia de cafés especiais, para demonstrar como um Site Comercial pode apresentar produtos, transmitir a personalidade de um negócio e facilitar o contato e a visita de novos clientes.",
     options: [
       {
         id: "apresentacao-negocio",
@@ -643,7 +644,7 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
           src: "/gallery/services/grao-home.webp",
           width: 1600,
           height: 800,
-          alt: "Exemplo ilustrativo de Site Comercial da cafeteria Grão & Afeto, com cardápio, localização e informações de atendimento.",
+          alt: "Página inicial do site demonstrativo da Grão & Afeto, com uma xícara de café e acessos ao cardápio e à visita.",
         },
       },
       {
@@ -673,12 +674,12 @@ export const commercialWebsitesEditorial: ServiceEditorialContent = {
         id: "contato-visita",
         title: "Contato e visita",
         description:
-          "Localização, horários de funcionamento e caminhos para conversar com o negócio.",
+          "Horários de funcionamento e caminhos para chegar ou conversar com o negócio.",
         preview: {
-          src: "/gallery/services/grao-contact.webp",
+          src: "/gallery/services/grao-visit.webp",
           width: 1600,
           height: 800,
-          alt: "Localização, horários e canais de contato no site demonstrativo do Grão & Afeto.",
+          alt: "Página de visita do site demonstrativo da Grão & Afeto, com horários por dia da semana e acessos para chegar e conversar.",
         },
       },
     ],
