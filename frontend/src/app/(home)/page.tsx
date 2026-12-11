@@ -7,8 +7,8 @@ import { DigitalPresence } from "./_components/digital-presence";
 import { ServicesShowcase } from "./_components/services-showcase";
 import { CompletedProjects } from "./_components/completed-projects";
 import { ProcessSection } from "./_components/process-section";
+import { AboutSection } from "./_components/about-section";
 import { commercialContact } from "@/config/contact";
-import { professionalProfile } from "@/config/professional-profile";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { buildHomeStructuredData } from "@/lib/structured-data";
 
@@ -41,24 +41,7 @@ export default function Home() {
 
       <ProcessSection />
 
-      <ContentSection
-        content={{
-          id: "sobre",
-          title: `Sobre ${professionalProfile.name}`,
-        }}
-        headingLayout="beside-content"
-      >
-        <p className="max-w-[38ch] text-lede text-content-muted">
-          {professionalProfile.introduction}
-        </p>
-        <div className="mt-8">
-          <ActionLink
-            href="/portfolio"
-            label="Ver portfólio profissional"
-            variant="secondary"
-          />
-        </div>
-      </ContentSection>
+      <AboutSection />
 
       <ContentSection
         content={{

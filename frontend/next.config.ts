@@ -4,6 +4,8 @@ import { legacyProjectRedirects } from "./src/config/projects";
 import { legacyServiceRedirects } from "./src/config/service-routes";
 
 const nextConfig = (phase: string): NextConfig => ({
+  // 90 is reserved for portraits, where faces show compression first.
+  images: { qualities: [75, 90] },
   redirects: () => [...legacyServiceRedirects, ...legacyProjectRedirects],
   ...(phase === PHASE_DEVELOPMENT_SERVER && {
     allowedDevOrigins: ["192.168.0.193"],

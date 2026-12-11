@@ -460,7 +460,7 @@ The specification covers each acceptance item:
 | --- | --- | --- | --- |
 | AMSAF-032-A | Completed projects | Done | Approved / Approved 2026-12-11 / Passed |
 | AMSAF-032-B | Process (`#como-funciona`) | Done | Approved / Approved 2026-12-11 / Passed |
-| AMSAF-032-C | Developer introduction | Planned | Pending / Pending / Pending |
+| AMSAF-032-C | About (`#sobre`): AMSAF principles and founder | In progress | Owner-supplied copy and portrait / Static structure and portrait quality approved 2026-12-11; motion pending / Lint, types, unit tests and 320-1440 px captures pass |
 
 **AMSAF-032-B acceptance (2026-12-11).** The owner approved the static path composition and its motion, on the working tree based on `375a701`. The section uses the owner-supplied title, description, five steps and separate optional care note. Five numbered steps share one path: horizontal from 64rem, vertical beside the steps below it. The path is solid and blue from 01 to 05 in its final state, then gray and dashed into the optional care block, which stays outside the ordered list. The one-time entrance reveals each step as the blue line reaches it (one sequence on desktop, per step as the visitor scrolls below 64rem), emphasizes publication, then draws the dashed connection and the care block. Reduced motion, keyboard focus, resize, hash navigation, hidden documents and skipped steps settle to the final state. Evidence: lint, types, 21 unit tests, Edge captures at 320, 375, 768, 1024 and 1440 px without horizontal overflow, and motion checks on desktop, mobile and reduced motion. Cross-browser and physical-device validation remain under AMSAF-044.
 

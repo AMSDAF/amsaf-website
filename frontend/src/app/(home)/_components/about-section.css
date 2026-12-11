@@ -1,0 +1,118 @@
+/* Each sentence keeps its own line. */
+.about-heading .text-accent {
+  display: block;
+}
+
+/* Open principles: a row of icon and statement on narrow screens, three
+   centered columns from 40rem. */
+.about-principles {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 22rem;
+  margin: clamp(2.5rem, 4vw, 3.5rem) auto 0;
+}
+
+.about-principle {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.about-icon {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  color: var(--color-accent);
+}
+
+.about-principle-label {
+  text-wrap: balance;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.about-founder {
+  display: grid;
+  max-width: 64rem;
+  margin: clamp(3rem, 6vw, 4.5rem) auto 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.about-portrait {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+.about-founder-body {
+  padding: 1.5rem 1.25rem 1.75rem;
+}
+
+.about-name {
+  margin-top: 0.5rem;
+  font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.about-bio {
+  max-width: 46ch;
+  margin-top: 1.25rem;
+}
+
+@media (width >= 40rem) {
+  .about-principles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    max-width: 64rem;
+  }
+
+  .about-principle {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .about-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .about-founder {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+  }
+
+  /* Fills the container's height whatever the length of the text beside it. */
+  .about-portrait {
+    height: 100%;
+    aspect-ratio: auto;
+    min-height: 100%;
+    object-position: 50% 25%;
+  }
+
+  .about-founder-body {
+    padding: 2rem;
+  }
+}
+
+@media (width >= 64rem) {
+  .about-principle-label {
+    font-size: 1.25rem;
+  }
+
+  .about-founder {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+
+  .about-founder-body {
+    padding: 3rem 3.5rem;
+  }
+}
