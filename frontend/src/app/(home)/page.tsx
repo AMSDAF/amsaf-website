@@ -1,6 +1,3 @@
-import Link from "next/link";
-import { ActionLink } from "@/components/action-link";
-import { ContentSection } from "@/components/content-section";
 import { JsonLd } from "@/components/json-ld";
 import { HomeHero } from "./_components/hero/home-hero";
 import { DigitalPresence } from "./_components/digital-presence";
@@ -8,7 +5,7 @@ import { ServicesShowcase } from "./_components/services-showcase";
 import { CompletedProjects } from "./_components/completed-projects";
 import { ProcessSection } from "./_components/process-section";
 import { AboutSection } from "./_components/about-section";
-import { commercialContact } from "@/config/contact";
+import { ContactInvitation } from "./_components/contact-invitation";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { buildHomeStructuredData } from "@/lib/structured-data";
 
@@ -22,9 +19,6 @@ export const metadata = buildPageMetadata({
     alt: "AMSAF. Seu negócio é único. Seu site também deve ser.",
   },
 });
-
-const textLinkClass =
-  "inline-flex min-h-6 items-center rounded-control font-medium underline decoration-content-subtle underline-offset-4 hover:text-accent-text hover:decoration-accent-text active:text-accent-text active:decoration-accent-text";
 
 export default function Home() {
   return (
@@ -43,23 +37,7 @@ export default function Home() {
 
       <AboutSection />
 
-      <ContentSection
-        content={{
-          id: "contato",
-          title: "Vamos conversar sobre seu site?",
-          description:
-            "Me conte sobre seu negócio e o que você precisa apresentar no site.",
-        }}
-        headingLayout="centered"
-        headingSize="display-xl"
-      >
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-3 text-center">
-          <ActionLink {...commercialContact} variant="contact" />
-          <Link className={textLinkClass} href="/contato">
-            Veja como iniciar a conversa
-          </Link>
-        </div>
-      </ContentSection>
+      <ContactInvitation />
     </>
   );
 }

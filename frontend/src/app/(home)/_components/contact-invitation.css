@@ -1,0 +1,139 @@
+/* The homepage's closing light: a blue horizon rising from beneath the
+   section, brighter than any earlier section, landing on the footer edge. */
+.contact-invitation {
+  /* The horizon spans most of a narrow screen and narrows on wide ones. */
+  --contact-light-width: 120%;
+
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+  padding-block: clamp(5rem, 3rem + 6vw, 8.5rem)
+    clamp(5.5rem, 3rem + 7vw, 9.5rem);
+  background:
+    radial-gradient(
+      ellipse var(--contact-light-width) 82% at 50% 112%,
+      color-mix(in srgb, var(--color-accent) 48%, var(--color-canvas)) 0%,
+      color-mix(in srgb, var(--color-accent) 27%, var(--color-canvas)) 30%,
+      color-mix(in srgb, var(--color-accent) 11%, var(--color-canvas)) 62%,
+      transparent 100%
+    ),
+    radial-gradient(
+      ellipse 55% 60% at 50% 34%,
+      color-mix(in srgb, var(--color-accent) 9%, transparent) 0%,
+      transparent 100%
+    ),
+    var(--color-canvas);
+}
+
+/* The horizon line covers the centre of the footer's top border and fades
+   into it at both ends; its bloom stays within the footer's top padding. */
+.contact-invitation::before,
+.contact-invitation::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.contact-invitation::before {
+  bottom: -1.25rem;
+  width: min(56rem, 92%);
+  height: 2.5rem;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--color-accent) 38%, transparent),
+    transparent
+  );
+  filter: blur(6px);
+}
+
+.contact-invitation::after {
+  bottom: -1px;
+  width: min(72rem, 100%);
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--color-accent-hover) 70%, transparent) 30%,
+    var(--color-accent-hover) 50%,
+    color-mix(in srgb, var(--color-accent-hover) 70%, transparent) 70%,
+    transparent
+  );
+}
+
+.contact-invitation-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.contact-invitation-heading {
+  max-width: 15ch;
+  font-size: clamp(2.25rem, 0.9rem + 5.6vw, 5.25rem);
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+/* The highlight and the closing sentence each keep their own line. */
+.contact-invitation-heading .text-accent,
+.contact-invitation-closing {
+  display: block;
+}
+
+.contact-invitation-description {
+  max-width: 50ch;
+  text-wrap: balance;
+  margin-top: clamp(1.5rem, 1rem + 1vw, 2rem);
+}
+
+.contact-invitation-action {
+  margin-top: clamp(2.25rem, 1.5rem + 2vw, 3rem);
+}
+
+/* The single action is larger than the shared contact button and carries
+   the section's light. Its white label and icon follow the Hero and header
+   commercial actions (4.59:1 or more in every state). */
+.contact-invitation-action > a {
+  min-height: 3.5rem;
+  gap: 0.625rem;
+  padding-inline: 1.75rem;
+  font-size: 1.0625rem;
+  background-color: color-mix(in srgb, var(--color-accent) 92%, black);
+  color: #fff;
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--color-accent-hover) 60%, transparent),
+    0 1rem 3rem -1rem color-mix(in srgb, var(--color-accent) 70%, transparent);
+}
+
+.contact-invitation-action > a:hover {
+  background-color: color-mix(in srgb, var(--color-accent) 94%, black);
+}
+
+.contact-invitation-action > a:active {
+  background-color: color-mix(in srgb, var(--color-accent) 84%, black);
+}
+
+.contact-invitation-action > a svg {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.contact-invitation-note {
+  margin-top: 1.25rem;
+  text-wrap: balance;
+}
+
+@media (width >= 40rem) {
+  .contact-invitation {
+    --contact-light-width: 90%;
+  }
+}
+
+@media (width >= 64rem) {
+  .contact-invitation {
+    --contact-light-width: 72%;
+  }
+}

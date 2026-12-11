@@ -536,8 +536,10 @@ The specification covers each acceptance item:
 
 | Subtask | Surface | Status | Final content / visual / quality |
 | --- | --- | --- | --- |
-| AMSAF-034-A | Homepage contact invitation | Planned | Pending / Pending / Pending |
+| AMSAF-034-A | Homepage contact invitation | In progress | Approved / Static approved 2026-12-11; motion pending / Static checks passed |
 | AMSAF-034-B | /contato | Planned | Pending / Pending / Pending |
+
+**AMSAF-034-A static composition (2026-12-11; approved by the owner).** The owner supplied the closing heading, description, single action and supporting note, and asked for one prominent call to action with a stronger blue atmosphere and no motion yet. The route-local `ContactInvitation` replaces the generic `ContentSection` and keeps `#contato` as the last homepage section. "algo único." uses `text-accent` on its own line. The blue light rises from below the section and ends in a horizon line that replaces the center of the footer's top border. The action reuses `commercialContact` (WhatsApp) with the label "Vamos conversar" and the accessible name "Vamos conversar pelo WhatsApp", so the guided experience (AMSAF-046) can replace the destination in `config/contact.ts`. At the owner's request, its label and icon are white on the accent mixed 92% with black, like the Hero and header commercial actions (4.75:1; hover 4.59:1, active 5.68:1). **Scope change.** The owner approved a single action, which removes the earlier guidance link to `/contato` that this task's acceptance preserved; `/contato` stays reachable. Evidence: lint, types, 21 unit tests, production build, Prettier and `git diff --check`; Edge captures at 320, 375, 768, 1024 and 1440 px without horizontal overflow; muted text contrast of at least 5.36:1 over the light; visible keyboard focus; unchanged section order. Not run: the Playwright suite, physical devices and other engines. Motion is not implemented.
 
 ##### Historical delivery and evidence
 **Historical status.** Done. The project owner visually approved the contact page and homepage invitation on desktop and mobile on 2026-11-09.

@@ -602,3 +602,9 @@ Following an independent quality review, the owner approved a staged refinement 
 **Decisions.** The About section left `ContentSection` for its own component. The first composition (left-aligned statement, founder band) was replaced at the owner's request by a centered statement, iconographic principles and a portrait card. The portrait looked soft because the stored copy was 800 px and recompressed at quality 75, while its rendered side exceeded the declared `sizes`; serving the 1254 px original at quality 90 with corrected `sizes` fixed it without sharpening. The owner explicitly approved a slow breathing glow behind the founder card, an exception to the homepage's otherwise one-time motion.
 
 **Reuse.** The entrance engine follows `process-motion.tsx` (ordered groups, gates and settle rules) with the shared `service-entrance-timing.ts` values.
+
+### 2026-12-11 - Homepage contact invitation
+
+**Decisions.** The closing section left `ContentSection` for its own component so its light can reach the footer. The light rises from below the section rather than sitting behind the text, so the page ends on a horizon instead of a centered spot. A 1px gradient line replaces the center of the footer's top border, and a small bloom stays inside the footer's top padding, clear of its text. A `max()` width inside the gradient invalidated the whole background in Edge; the width now comes from a custom property per breakpoint.
+
+**Reuse.** The action is the shared contact `ActionLink`, enlarged in scoped CSS, with its destination from `commercialContact`.
