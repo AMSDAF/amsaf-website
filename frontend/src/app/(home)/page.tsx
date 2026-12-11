@@ -5,9 +5,9 @@ import { JsonLd } from "@/components/json-ld";
 import { HomeHero } from "./_components/hero/home-hero";
 import { DigitalPresence } from "./_components/digital-presence";
 import { ServicesShowcase } from "./_components/services-showcase";
+import { CompletedProjects } from "./_components/completed-projects";
 import { commercialContact } from "@/config/contact";
 import { professionalProfile } from "@/config/professional-profile";
-import { projectDetailPath, projects } from "@/config/projects";
 import { buildPageMetadata } from "@/lib/site-metadata";
 import { buildHomeStructuredData } from "@/lib/structured-data";
 
@@ -59,40 +59,7 @@ export default function Home() {
 
       <ServicesShowcase />
 
-      <ContentSection
-        content={{ id: "trabalhos", title: "Trabalhos selecionados" }}
-      >
-        <ul className="mt-10 space-y-4 lg:mt-14" role="list">
-          {projects.map((project) => (
-            <li key={project.slug}>
-              <Link
-                className="group grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-2 rounded-card border border-border bg-surface p-5 transition-[color,background-color,border-color] duration-150 ease-[ease] hover:border-border-strong hover:bg-surface-muted active:bg-surface-muted sm:p-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)_auto] lg:gap-x-6"
-                href={projectDetailPath(project.slug)}
-              >
-                <h3 className="max-w-[18ch] font-display text-title group-hover:text-accent-text group-active:text-accent-text">
-                  {project.title}
-                </h3>
-                <p className="col-start-1 row-start-2 text-content-muted lg:col-start-2 lg:row-start-1">
-                  {project.summary}
-                </p>
-                <svg
-                  aria-hidden="true"
-                  className="col-start-2 row-span-2 row-start-1 size-5 text-accent lg:col-start-3 lg:row-span-1"
-                  fill="none"
-                  focusable="false"
-                  stroke="currentColor"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="2"
-                  viewBox="0 0 24 24"
-                >
-                  <path d="M4 12h15m-6-6 6 6-6 6" />
-                </svg>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </ContentSection>
+      <CompletedProjects />
 
       <ContentSection
         content={{

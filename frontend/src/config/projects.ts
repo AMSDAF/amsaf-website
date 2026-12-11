@@ -1,5 +1,13 @@
 import type { ImageReference, LinkContent } from "@/types/content";
 
+// Homepage card. Only real client work aligned with the service catalog has one.
+export interface ProjectShowcase {
+  category: string;
+  description: string;
+  url: string;
+  image: ImageReference & { width: number; height: number };
+}
+
 export interface ProjectContent {
   slug: string;
   title: string;
@@ -10,6 +18,7 @@ export interface ProjectContent {
   results: readonly string[];
   links: readonly LinkContent[];
   images: readonly ImageReference[];
+  showcase?: ProjectShowcase;
 }
 
 export const projects: readonly ProjectContent[] = [
@@ -24,6 +33,18 @@ export const projects: readonly ProjectContent[] = [
     results: [],
     links: [],
     images: [],
+    showcase: {
+      category: "Portfólio",
+      description:
+        "Um espaço digital dedicado à apresentação de trabalhos fotográficos e à conexão com novos clientes.",
+      url: "https://emillyaraujofotografia.com.br",
+      image: {
+        src: "/gallery/projects/emilly-home.webp",
+        width: 1280,
+        height: 720,
+        alt: "Página inicial do site da Emilly Araújo Fotografia, com a frase “Os dias que passam rápido merecem ficar para sempre.” ao lado do retrato de uma gestante na praia.",
+      },
+    },
   },
 ];
 

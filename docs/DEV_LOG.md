@@ -578,3 +578,9 @@ Following an independent quality review, the owner approved a staged refinement 
 **Consolidation.** Restored the paragraph break in the e-commerce FAQ answer, capitalized "Site Institucional" consistently and reduced two repeated expressions. After confirming that no direct or dynamic reference remained, removed five superseded demonstration images and the inherited template's gallery, card, sample content and three illustrations. Reconciled the current documentation with approved decisions; dated evidence remains unchanged. Publication dependencies, AMSAF-046 and optional future improvements are registered in the [backlog](BACKLOG.md).
 
 **Final validation.** The production build passed the focused Edge checks from 320 to 1440 px without site defects. The homepage Hero browser test still expected the previous page title and was updated. With owner approval, AMSAF-033-A through D are Done, AMSAF-031-B is superseded, AMSAF-031-A and AMSAF-045 no longer require homepage prices, and AMSAF-047 registers the future `/servicos` page. See the [AMSAF-033 acceptance record](BACKLOG.md#amsaf-033--refine-the-shared-service-detail-layout).
+
+### 2026-12-11 - Homepage completed projects
+
+**Reuse.** The section follows the Services heading motion through `service-entrance-timing.ts` and the Digital Presence hover border. The project record gained an optional `showcase` entry; only records with it appear on the homepage.
+
+**Decisions.** Card links go to the live client site instead of the internal project page, which remains available from `/portfolio`. Duplicated cards were used only for temporary validation. Individual project pages are deferred.

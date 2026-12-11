@@ -458,9 +458,11 @@ The specification covers each acceptance item:
 
 | Subtask | Surface | Status | Final content / visual / quality |
 | --- | --- | --- | --- |
-| AMSAF-032-A | Selected work | Planned | Pending / Pending / Pending |
+| AMSAF-032-A | Completed projects | Done | Approved / Approved 2026-12-11 / Passed |
 | AMSAF-032-B | Process | Planned | Pending / Pending / Pending |
 | AMSAF-032-C | Developer introduction | Planned | Pending / Pending / Pending |
+
+**AMSAF-032-A acceptance (2026-12-11).** The owner approved the static layout, adaptive navigation and animations in sequence, on the uncommitted working tree based on `a8a60d1`. The section replaces the text-led selected work card and keeps `#trabalhos`. Edge checks covered one card at 320, 375, 768, 1024, 1280 and 1440 px without horizontal overflow; temporary 1, 2, 3, 4 and 15-card collections; arrows, keyboard, emulated touch and resizing; the one-time entrance; and reduced motion. Lint, types, 19 unit tests and the production build passed. Not tested: a physical mobile device and other browser engines.
 
 ##### Historical delivery and evidence
 **Historical status.** Done. The project owner visually approved the desktop and mobile captures on 2026-11-09.
