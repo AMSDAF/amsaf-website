@@ -7,10 +7,18 @@ export type SiteHeaderProps = {
 } & (
   | {
       headerLinks: readonly LinkContent[];
+      headerSecondaryLinks?: readonly LinkContent[];
       headerAction?: HeaderAction;
+      fullScreenMenu?: boolean;
       returnLink?: never;
     }
-  | { returnLink: LinkContent; headerLinks?: never; headerAction?: never }
+  | {
+      returnLink: LinkContent;
+      headerLinks?: never;
+      headerSecondaryLinks?: never;
+      headerAction?: never;
+      fullScreenMenu?: never;
+    }
 );
 
 export function SiteWordmark({ brand }: { brand: LinkContent }) {
@@ -30,7 +38,9 @@ export function SiteWordmark({ brand }: { brand: LinkContent }) {
 export function SiteHeader({
   brand,
   headerLinks,
+  headerSecondaryLinks,
   headerAction,
+  fullScreenMenu,
   returnLink,
 }: SiteHeaderProps) {
   return (
@@ -68,7 +78,12 @@ export function SiteHeader({
             </nav>
           </div>
         ) : (
-          <HeaderDisclosure links={headerLinks} action={headerAction}>
+          <HeaderDisclosure
+            links={headerLinks}
+            secondaryLinks={headerSecondaryLinks}
+            action={headerAction}
+            fullScreen={fullScreenMenu}
+          >
             <SiteWordmark brand={brand} />
           </HeaderDisclosure>
         )}

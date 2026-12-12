@@ -611,6 +611,12 @@ Following an independent quality review, the owner approved a staged refinement 
 
 **Motion.** The entrance reuses the About section's gates and settle rules with `service-entrance-timing.ts`. The light and horizon moved from section pseudo-elements to decorative layers: the entrance animates the layer, and the breathing cycle animates its pseudo-element, so the two compose without a jump when the entrance ends. Inside the horizon layer the line is drawn as `::after` so it stays above its bloom, as in the static version. The swell uses `filter: brightness()` on those layers, so the button itself has no continuous animation.
 
+### 2026-12-11 - Commercial header and footer structure
+
+**Decisions.** The commercial and professional headers share `HeaderDisclosure`, so the full-screen menu is an opt-in variant rather than a new component: dialog, focus, Escape, scroll lock and close-on-navigation stay in one place. The menu's contact area is part of the scrolling panel, pushed to the bottom with an auto margin, so it can never cover the links on short screens. The copyright year uses `useSyncExternalStore` with the build year as the server snapshot, which corrects a stale prerendered year without a hydration mismatch.
+
+**Reuse.** Footer service links come from the service catalog, and contact links from `commercialContact`. The header contact fill is shared by the desktop action, the menu action and the new mobile icon. The LinkedIn and Instagram URLs sit beside `commercialContact` as `socialProfiles`, and the footer's external links follow `ActionLink`'s new-tab convention; the brand icons are inline SVG like the rest of the interface, with no icon dependency.
+
 ### 2026-12-11 - Automatic LAN development origins
 
 **Decisions.** Physical iPhone testing found the opening animation, the mobile menu and every scroll-triggered entrance inactive. They shared one cause: the workstation's DHCP address no longer matched the hard-coded `allowedDevOrigins` entry, so the dev server rejected the LAN origin's HMR WebSocket and the page never hydrated. `localhost` was unaffected, and production builds never include the allowlist. The development config now reads the active IPv4 addresses from `os.networkInterfaces()` at startup, skipping loopback, link-local and virtual adapters (WSL, Hyper-V, Docker, VirtualBox, VMware). The earlier Turbopack "module not found" for `contact-invitation-motion` came from the import being written three minutes before the file existed; it was transient and unrelated.

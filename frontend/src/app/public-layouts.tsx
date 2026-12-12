@@ -1,10 +1,10 @@
 import type { ReactNode } from "react";
+import { CommercialFooter } from "@/components/commercial-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SiteShell } from "@/components/site-shell";
 import { commercialContact } from "@/config/contact";
 import { servicesOverviewHref } from "@/config/service-routes";
 import { services as catalog } from "@/config/services";
-import { siteContent } from "@/config/site";
 
 const commercialBrand = { href: "/", label: "AMSAF" };
 const professionalBrand = {
@@ -23,8 +23,9 @@ const commercialHeader = {
     work,
     { href: "/#como-funciona", label: "Como funciona" },
     { href: "/#sobre", label: "Sobre" },
-    portfolio,
   ],
+  headerSecondaryLinks: [portfolio],
+  fullScreenMenu: true,
   headerAction: {
     ...commercialContact,
     hrefByPath: Object.fromEntries(
@@ -48,8 +49,7 @@ export function CommercialLayout({
     <SiteShell
       {...commercialHeader}
       headerContent={headerContent}
-      footerStatement={siteContent.description}
-      footerLinks={[services, work, portfolio]}
+      footerContent={<CommercialFooter brand={commercialBrand} />}
     >
       {children}
     </SiteShell>
@@ -68,8 +68,7 @@ export function ServiceLayout({
       brand={commercialBrand}
       returnLink={returnToServices}
       headerContent={headerContent}
-      footerStatement={siteContent.description}
-      footerLinks={[portfolio]}
+      footerContent={<CommercialFooter brand={commercialBrand} />}
     >
       {children}
     </SiteShell>

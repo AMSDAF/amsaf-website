@@ -5,6 +5,19 @@ export const commercialContact = {
   label: "Falar pelo WhatsApp",
 } as const satisfies LinkContent;
 
+export const socialProfiles = {
+  linkedin: {
+    href: "https://www.linkedin.com/in/antonio-m-29aa4a3b0",
+    label: "LinkedIn",
+    external: true,
+  },
+  instagram: {
+    href: "https://www.instagram.com/aantoniomarcos__",
+    label: "Instagram",
+    external: true,
+  },
+} as const satisfies Record<string, LinkContent>;
+
 const serviceRequests = {
   contact: "conversar sobre o desenvolvimento de",
   proposal: "solicitar uma proposta para o desenvolvimento de",

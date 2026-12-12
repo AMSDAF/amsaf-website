@@ -194,3 +194,23 @@ header:has(.site-menu[open]:modal) {
   overflow-y: auto;
   overscroll-behavior: contain;
 }
+
+/* The commercial menu fills the screen over an opaque canvas, with a faint
+   echo of the homepage's closing horizon light at its base. */
+.site-menu-full {
+  height: 100dvh;
+  background:
+    radial-gradient(
+      ellipse 130% 34% at 50% 108%,
+      color-mix(in srgb, var(--color-accent) 22%, var(--color-canvas)),
+      transparent 75%
+    ),
+    var(--color-canvas);
+  backdrop-filter: none;
+
+  .site-menu-panel {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+}

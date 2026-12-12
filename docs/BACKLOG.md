@@ -8,7 +8,7 @@ Structural M1 is Done. Shared foundations are delivered. **The homepage Hero and
 
 | Phase | Task allocation | Exit gate |
 | --- | --- | --- |
-| Design | AMSAF-039 (Done), AMSAF-040 (Done), AMSAF-031 through AMSAF-038, AMSAF-041, AMSAF-045 | Individual content and visual approvals, homepage checkpoint, then global consolidation |
+| Design | AMSAF-039 (Done), AMSAF-040 (Done), AMSAF-031 through AMSAF-038, AMSAF-041, AMSAF-045, AMSAF-048 | Individual content and visual approvals, homepage checkpoint, then global consolidation |
 | Functionality | AMSAF-018, AMSAF-042, AMSAF-019, AMSAF-020 | Authorized, persistent content and media workflows |
 | Quality Assurance | AMSAF-043, AMSAF-044, AMSAF-021 | Integrated version validated; no critical/high defects open |
 | Publication | AMSAF-017, AMSAF-022 | Reproducible preview, deployment/rollback rehearsal, then explicit launch approval |
@@ -728,6 +728,22 @@ The automated axe WCAG A/AA checks reported no violations or incomplete results 
 **Scope.** A services overview at `/servicos`, which currently returns 404. On delivery, update `servicesOverviewHref` in `config/service-routes.ts`, temporarily `/#servicos`, and add the route to the sitemap.
 
 **Acceptance.** To be defined with the approved content and design.
+
+### AMSAF-048 — Refine the commercial header and footer
+
+**Status.** In progress. Registered on 2026-12-11 with the owner's approval of the design direction. The static structure is approved and committed; motion is not started and waits for its own visual approval. **Dependencies.** AMSAF-027 and AMSAF-028 (historical foundations). Coordinate with AMSAF-034-B (`/contato`), AMSAF-046 (guided contact) and AMSAF-047 (`/servicos`).
+
+**Scope.** The commercial header and mobile menu on every commercial route (homepage, services, projects, `/contato`, 404) and the commercial footer on those routes. The professional portfolio keeps its own header and footer unchanged.
+
+**Approved direction.**
+- Desktop: wordmark, centered links and a permanently visible "Falar pelo WhatsApp" action. On the homepage, the link of the section in view is marked.
+- Collapsed mobile header: wordmark, a WhatsApp icon action and the menu button.
+- Full-screen mobile menu: numbered section links with an active-section indicator, the professional portfolio as a separate link with a horizontal arrow, and a bottom contact area that never overlaps the links on short screens.
+- Four-column footer (brand and statement, services, navigation, contact) with a responsive composition, a dynamic copyright year, a back-to-top link, a working `/contato` link and LinkedIn and Instagram profile links (added at the owner's request on 2026-12-11). No phone number.
+
+**Acceptance.** Owner visual approval of the static structure at desktop, tablet and mobile widths, then of its motion. Existing navigation, keyboard, focus, Escape, scroll lock and close-on-navigation behavior are preserved. The professional portfolio header and footer are unchanged.
+
+**Static structure (2026-12-11; owner-approved; committed as `feat(layout): implement commercial header and footer`).** `HeaderDisclosure` gains an opt-in full-screen menu and a secondary link group, used only by the commercial header; the portfolio keeps the dropdown panel. On the homepage, an IntersectionObserver marks the linked section crossing a band above the middle of the viewport (`aria-current="location"`): an accent underline on wide screens, an accent dot in the menu. In the menu, the contact area sits in the scrolling panel after the links, so short screens scroll it below them. `CommercialFooter` serves every commercial route through a new `SiteShell` `footerContent` slot. The year is rendered at build time and corrected in the browser (`useSyncExternalStore`). "Voltar ao topo" targets `#main-content`, which gained a scroll margin for the sticky headers. `/contato` exists and returns 200. The existing menu panel entrance is kept; no new animation. Evidence: lint, types, 21 unit tests, production build, scoped Prettier and `git diff --check`; Edge at 320, 375, 768, 1024 and 1440 px without horizontal overflow or console errors; menu at 375×480 and 667×375 with the contact area after the links; focus moves to the close button and Escape returns it to the menu button; a menu link closes the menu and navigates; the portfolio header, menu and footer are unchanged. The footer's contact column adds LinkedIn and Instagram with monochrome brand icons; their URLs live in `socialProfiles` (`config/contact.ts`) and open in a new tab with an announced "(abre em nova aba)". Edge at 375 and 1280 px showed the icons aligned with their labels, 44 px mobile targets and no horizontal overflow; types, lint and scoped Prettier passed. The owner confirmed mobile navigation on a physical iPhone after the development-origin fix. Not run: the Playwright suite and other engines.
 
 ## Completed interaction history
 
